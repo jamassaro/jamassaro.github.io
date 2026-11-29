@@ -1,40 +1,42 @@
 {
-  "executiveSummary": "Major trends in technology news include AI/ML advancements, product releases, and pricing changes, with a focus on Apple and gaming industry shifts. Apple's AirPods Max 2 are on sale, and the company is exploring repair options for cracked iPhone screens. Gaming industry developments include a new sports app for women's sports and Xbox pricing changes.",
+  "executiveSummary": "Cyber Monday deals and tech news, with a focus on AI, hardware, and industry shifts, highlight the importance of staying up-to-date with the latest developments in tech.",
   "takeaways": [
     {
-      "title": "AI/ML advancements",
-      "description": "OpenAI's new countersuit accuses Apple of 'unlawfully pressuring vendors' on AI development, citing article 19. Anthropic denies that its chatbot Claude is 'trained to sabotage work', article 11."
+      "title": "AI in wearables",
+      "description": "Startups are exploring the integration of electronics into the human body, with examples of smart contact lenses and smart bandages mentioned in articles."
     },
     {
-      "title": "Product releases",
-      "description": "Apple's AirPods Max 2 are on sale for $399, article 1. BMW explains why it's skipping CarPlay Ultra, article 7. Anker's MagGo Pro 2 power bank is discounted for Black Friday, article 8."
+      "title": "Nvidia and Cybersecurity",
+      "description": "Nvidia CEO Jensen Huang is set to testify before Congress, while a recent breach of RuneScape exposed millions of player email addresses and potentially hashed passwords and authenticator information."
     },
     {
-      "title": "Pricing changes",
-      "description": "AirPods Pro 3 are $100 off, article 28. MacBook Air is $599, article 28. iPhone Duo is repaired rather than replaced with cracked screens, article 6."
+      "title": "Hardware and pricing",
+      "description": "Cyber Monday deals offer discounts on laptops, TVs, and other hardware, with the Dell XPS 13 starting at $500 and the Sony Bravia 8 II OLED TV over 50% off."
     }
   ],
   "trends": [
     "AI",
-    "Product Releases",
-    "Pricing Changes",
-    "Apple",
-    "Gaming Industry"
+    "Cybersecurity",
+    "Hardware",
+    "Pricing",
+    "Gaming"
   ],
   "worthWatching": [
-    "The emergence of Sakana AI's homegrown models for Japan's national security, article 27."
+    "The rise of AI in wearables is a promising area of research and development.",
+    "The impact of cyberbreaches on companies like RuneScape highlights the importance of robust cybersecurity measures."
   ],
   "engineeringPerspective": [
-    "The technical aspect of Apple's repair options for cracked iPhone screens, article 6. The impact of AI/ML advancements on software development, article 19."
+    "The integration of AI in wearables requires careful consideration of user experience, comfort, and safety.",
+    "Cybersecurity breaches can have significant financial and reputational consequences for companies, emphasizing the need for robust security measures."
   ],
   "statistics": {
     "totalArticles": 30,
     "totalSources": 4,
     "mostMentionedTopics": [
-      "Apple",
+      "Cybersecurity",
       "AI",
-      "Product Releases"
+      "Gaming"
     ]
   },
-  "generatedAt": "2026-11-29T14:40:42.480Z"
+  "generatedAt": "2026-11-29T23:29:21.237Z"
 }
