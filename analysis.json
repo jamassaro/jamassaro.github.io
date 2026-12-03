@@ -1,32 +1,13 @@
 {
-  "executiveSummary": "OpenAI's Dots AI agents are now available on ChatGPT's $20-per-month Plus tier, with a focus on AI/ML developments and industry shifts towards AI adoption. Meanwhile, Apple wins an appeal in a patent case, and Amazon offers a massive discount on MacBook Pro. The Verge and TechCrunch cover emerging trends in AI, hardware, and supply chain issues.",
-  "takeaways": [
-    {
-      "title": "Apple's Patent Appeal",
-      "description": "Apple has won an appeal in a patent case, demonstrating the company's commitment to protecting its intellectual property. This is a notable development for tech professionals, particularly those working in areas where patents are a critical factor."
-    }
-  ],
-  "trends": [
-    "AI Adoption",
-    "Patent Cases",
-    "Hardware Discounts"
-  ],
-  "worthWatching": [
-    "Motional launches driverless robotaxi service in Las Vegas, expanding the use of autonomous vehicles.",
-    "BOE starts making OLED iPad Air displays without waiting for Apple's approval, indicating supply chain challenges."
-  ],
-  "engineeringPerspective": [
-    "Anthropic's Claude AI agent is now available on-premises for the first time, highlighting the growing importance of AI infrastructure. This development is significant for software engineers and tech professionals as it showcases the need for robust AI infrastructure in various industries.",
-    "Amazon's massive discount on MacBook Pro highlights the ongoing competition in the tech industry, with a focus on hardware and pricing."
-  ],
+  "generatedAt": "2026-12-03T19:09:26.977Z",
+  "executiveSummary": "AI analysis is temporarily unavailable. Please check back later.",
+  "takeaways": [],
+  "trends": [],
+  "worthWatching": [],
+  "engineeringPerspective": [],
   "statistics": {
-    "totalArticles": 30,
-    "totalSources": 4,
-    "mostMentionedTopics": [
-      "AI",
-      "Patents",
-      "Hardware"
-    ]
-  },
-  "generatedAt": "2026-12-02T14:43:15.443Z"
+    "totalArticles": 0,
+    "totalSources": 0,
+    "mostMentionedTopics": []
+  }
 }
