@@ -1,297 +1,299 @@
 {
   "articles": [
     {
-      "id": "45e950b3fb935cc3",
-      "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
-      "description": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
-      "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
-      "source": "TechCrunch",
+      "id": "885336d0987a7799",
+      "title": "The Kindle is finally a great gadget",
+      "description": "The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three.\t\n\nI don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly succ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+      "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T19:02:41.000Z"
+      "publishedAt": "2026-12-04T14:00:00.000Z"
     },
     {
-      "id": "d487beb5a0ac282a",
-      "title": "iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works",
-      "description": "iOS 27.2 introduced two main changes for Apple Photos, including a new feature that adds an invisible watermark when you use certain editing tools. Here’s how it works.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/",
+      "id": "1e4f0018ad9ab640",
+      "title": "DoorDash systems were hacked using ‘automated AI tools’",
+      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have b",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T13:57:34.000Z"
+    },
+    {
+      "id": "4ebffd6170a3dea8",
+      "title": "BBC iPlayer for Apple TV finally supports 4K",
+      "description": "The BBC iPlayer app for Apple TV is getting a long-awaited update today that finally brings support for 4K playback. It also includes a handful of other changes to the user interface and navigation.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-bbc-iplayer.jpg?quality=82&#038;strip=all&#038;w=1405",
+      "url": "https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T18:25:11.000Z"
+      "publishedAt": "2026-12-04T13:29:06.000Z"
     },
     {
-      "id": "1a895b228150ee3b",
-      "title": "Google’s newest app is a collaborative game builder, Pillowfort",
-      "description": "Pillowfort will be available users aged 18 and above at launch",
-      "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+      "id": "39d6fd2e7179478c",
+      "title": "WhatsApp Strengthens Built-In Spam Protections for Usernames",
+      "description": "As part of improvements to its relatively new usernames feature, WhatsApp is strengthening a key verification process that adds extra spam protection.\r\n\r\n\r\nWhatsApp began rolling out usernames earlier this year as a way to allow users to contact each other without sharing phone numbers.\r\n\r\nThe featu",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-strengthens-spam-protection-usernames/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T13:08:55.000Z"
+    },
+    {
+      "id": "dc152741c63d93d7",
+      "title": "The biggest obstacle to runaway AI is paying for compute",
+      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
+      "publishedAt": "2026-12-04T13:00:00.000Z"
     },
     {
-      "id": "b39b3ec8df2cc0c0",
-      "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-      "description": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it.\nThe new Google Labs web tool, called Pillowfort, is designed to let people build, iterate on, and publish 2D and 3D games, and it's designed for \"co-creation with AI,\" accor",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_28221.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "id": "b18b6f59a44e5826",
+      "title": "Valve’s canceled indie showcase has left some developers scrambling",
+      "description": "A screenshot from Jigsaw Panic, a game affected by Steam’s Next Fest cancelation.\t\n\nSebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest eve",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T18:00:00.000Z"
+      "publishedAt": "2026-12-04T13:00:00.000Z"
     },
     {
-      "id": "07dc9f7db3b54b16",
-      "title": "9to5Mac Daily: December 3, 2026 – App Store Award winners, iPhone Duo",
-      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Backblaze: Backup you can rely on. Save 20% with code 9to",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/daily-december-3-2026/",
+      "id": "c7bb093d28e04b42",
+      "title": "Jon Prosser Pushes for Year-Long Delay in iOS 26 Leaks Case",
+      "description": "YouTuber Jon Prosser is seeking an approximately one-year delay in Apple's trade secrets lawsuit against him over leaks about iOS 26.\r\n\r\n\r\nIn a joint status report filed on December 2, Prosser's lawyers argued that Apple's proposed January 2027 deadline for fact discovery would leave them with insuf",
+      "image": "https://images.macrumors.com/article-new/2025/10/Jon-Prosser-Rainbow.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T12:26:06.000Z"
+    },
+    {
+      "id": "321399ede4084fa4",
+      "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
+      "description": "You can now score the current-generation set of AirPods 5 with ANC at under $100. \nI seriously love AirPods Pro 3, and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price with ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/airpods5.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T17:43:34.000Z"
+      "publishedAt": "2026-12-04T12:16:54.000Z"
     },
     {
-      "id": "ce7567eeb341a364",
-      "title": "My AI shopping agent failed me on Black Friday",
-      "description": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their behalf. The promise is that AI could search for items, go through the checkout process on retailers' sites, and autono",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS539_AI_AGENTS_SHOPPING_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "id": "c6e9e919204fefe9",
+      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "description": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also present",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T17:42:52.000Z"
+      "publishedAt": "2026-12-04T12:00:00.000Z"
     },
     {
-      "id": "f85b5363e05fdd4e",
-      "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
-      "description": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
-      "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T17:40:44.000Z"
-    },
-    {
-      "id": "0b9730b72a23035a",
-      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
-      "description": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
-      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T17:36:34.000Z"
-    },
-    {
-      "id": "df4416ac06df7f95",
-      "title": "LinkedIn still has a ton of AI posts",
-      "description": "The AI content detection company GPTZero says its results show the percentage of LinkedIn posts it detected as written entirely with AI jumped from about 30 percent in March to 42 percent in July, reports Bloomberg. That's despite a policy announced in May to limit the visibility of AI slop posts, c",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS533_AI_AGENTS_HACKING_D_54a015.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049640/linkedin-ai-generated-posts-increase",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T17:30:05.000Z"
-    },
-    {
-      "id": "1346dc496c7fdd43",
-      "title": "Aura’s best digital photo frame is cheaper than ever ahead of the holidays",
-      "description": "The Aura Carver starts at just $119 right now, which is a new low price. | Image: Aura\t\n\nIf you and your siblings are struggling to figure out what to get mom or dad for the holidays, the Aura Carver is a gift you can all help make special. The 10.1-inch digital photo frame lets multiple people remo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/07/Aura-Carver-Mat-Lifestyle-Image.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1049415/aura-carver-digital-photo-frame-deal-sale",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T17:30:00.000Z"
-    },
-    {
-      "id": "d1c762507b7be3e5",
-      "title": "Backbone expands into PC gaming and debuts its new PlayStation-style controller",
-      "description": "The company adds PC gaming and a $99.99 Backbone Neo, designed with Sony, to bring familiar PlayStation controls to its device.",
-      "url": "https://techcrunch.com/2026/12/03/backbone-expands-into-pc-gaming-and-debuts-its-new-playstation-style-controller/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T17:25:40.000Z"
-    },
-    {
-      "id": "5f73355ef453f9bb",
-      "title": "Apple's Former Software Design Chief Alan Dye on Why He Joined Meta",
-      "description": "On the latest episode of his Power On podcast, Bloomberg's Mark Gurman interviewed Alan Dye, who stepped down as Apple's software design chief last year to become Meta's design chief. On the podcast, Dye explained why he made this career change. \r\n\r\n\r\nDye said he was recruited by Meta's CEO Mark Zuc",
-      "image": "https://images.macrumors.com/article-new/2026/12/Alan-Dye-WWDC-2025.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/alan-dye-on-why-he-left-apple-for-meta/",
+      "id": "1e87404cb713daa4",
+      "title": "BBC iPlayer App Gains UHD Streaming Support on Apple TV 4K",
+      "description": "The BBC has finally updated the Apple TV version of its iPlayer app to support Ultra High Definition (UHD) streaming. The support will be available for a \"wide range of programs\" on the service, says the broadcaster, but some older Apple TV 4K models will miss out.\r\n\r\n\r\nAccording to the company's he",
+      "image": "https://images.macrumors.com/article-new/2026/12/bbc-iplayer-apple-tv.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/bbc-iplayer-uhd-streaming-apple-tv-4k/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T17:06:59.000Z"
+      "publishedAt": "2026-12-04T11:03:53.000Z"
     },
     {
-      "id": "c335f09fc5460266",
-      "title": "Xbox’s next Halo game is being built by Fortnite and Call of Duty veterans",
-      "description": "Master Chief during the Halo 4 launch on Xbox 360. | Image: Getty Images\t\n\nActivision is revealing the new studio that will create the next flagship installment in the Halo franchise. Methodical Games is now joining Activision as a dedicated Halo studio, after originally being founded in 2022 to bui",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-155038075.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/news/1049267/activision-next-halo-game-methodical-games-xbox",
+      "id": "39fdb8e04f627903",
+      "title": "Googlebooks now let you remap Caps Lock",
+      "description": "The Quick Insert key cohabits the usual Caps Lock button on Googlebooks, but now you can ramap it for a traditional Caps key experience. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nGoogle has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T17:05:00.000Z"
+      "publishedAt": "2026-12-04T11:02:49.000Z"
     },
     {
-      "id": "5759ea1f5541be02",
-      "title": "YouTube TV’s base plan now costs $89.99 per month after a price hike",
-      "description": "YouTube is increasing the cost of YouTube TV's base plan by $7 per month, meaning the price of the subscription is going up from $82.99 to $89.99 per month, Variety reports. \n\"We're updating the price of our most comprehensive YouTube TV plan to support the rising costs of content while allowing us ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK092_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/streaming/1049530/youtube-tv-price-increase",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:45:45.000Z"
-    },
-    {
-      "id": "a0f1add99312b6d0",
-      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
-      "description": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
-      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:40:08.000Z"
-    },
-    {
-      "id": "f172920aeddb7059",
-      "title": "Meta Considers iPhone Rival and Revives Smartwatch Plans",
-      "description": "Meta is reviving plans for a smartwatch and is open to developing an iPhone-style device as it builds its hardware strategy around Muse.\r\n\r\n\r\nIn an interview on Bloomberg's \"Power On\" podcast, Meta Chief Technology Officer Andrew Bosworth said the company would \"consider\" building a larger, rectangu",
-      "image": "https://images.macrumors.com/article-new/2026/12/muse-charm.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/meta-considers-iphone-rival-and-smartwatch/",
+      "id": "e1f998795b0c6105",
+      "title": "iPhone 18 Delays Linked to Memory Costs and Ternus Decisions",
+      "description": "Rising memory prices and strategic decisions by Apple CEO John Ternus are reportedly behind repeated delays to iPhone 18 production, according to the Weibo leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nPreviously, the leaker claimed that mass production of the iPhone 18 and iPhone 18e had been postpon",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T16:39:04.000Z"
+      "publishedAt": "2026-12-04T10:09:49.000Z"
     },
     {
-      "id": "bb42822c01988364",
-      "title": "Sonos brings Home Screen widgets to its iPhone app, here’s how they work",
-      "description": "Sonos is finally bringing Home Screen widgets to its iPhone app, making it easier to control playback and access your favorite music. The new feature offers a more convenient way to interact with your Sonos system directly from your Home Screen. Here’s how the new Sonos widgets work and what you nee",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sonos-widgets.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/sonos-brings-home-screen-widgets-to-its-iphone-app-heres-how-they-work/",
+      "id": "9435eb694ae350f1",
+      "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
+      "description": "WhatsApp users in the European Economic Area (EEA) can now participate in group conversations with people using a different messaging app for the first time. Balsio (formerly BirdyChat) today became the first service to offer group messaging interoperability with WhatsApp under the EU's Digital Mark",
+      "image": "https://images.macrumors.com/article-new/2026/12/balsio-whatsapp-group-chats-16x9-1-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T10:00:00.000Z"
+    },
+    {
+      "id": "9e26be5d9e4030cf",
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T08:50:43.000Z"
+    },
+    {
+      "id": "36041f26ec699324",
+      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
+      "description": "Apple's marketing chief Greg Joswiak today announced that more than 400,000 apps are now optimized for the iPhone Duo, up from 200,000 a few weeks ago. This refers to apps built with the iOS 27.1 SDK or later, which fill the full width of the iPhone Duo's inner and outer displays and have vertical c",
+      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Apps-feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T02:03:43.000Z"
+    },
+    {
+      "id": "a37b23ebeea43215",
+      "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
+      "description": "Just weeks after the debut of “Snoopy Presents: 12 Days of Snoopy,” Apple TV is now streaming its second new holiday special of the season with “Fraggle Rock: A Holiday Gift.” Watch the trailer below.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fraggle-2026.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T16:35:59.000Z"
+      "publishedAt": "2026-12-04T02:00:22.000Z"
     },
     {
-      "id": "10d11da85daf2e59",
-      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
-      "description": "Aikido's revenue has grown 400% in 10 months to about $100 million.",
-      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:27:49.000Z"
-    },
-    {
-      "id": "85e4634927e38ca8",
-      "title": "Amazon bans AI toys that taught kids about bondage and finding knives",
-      "description": "Amazon is cracking down on the sale of AI-enabled toys after researchers found that several examples didn't have appropriate guardrails for interacting with children. The retail giant says sellers of AI toys will now be required to proactively obtain its approval before listing the products, and the",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:24:27.000Z"
-    },
-    {
-      "id": "acc1580245039435",
-      "title": "Deals: PROLED MacBook Pro $1,000 off, iPad Pro $350 off, MacBook Air $400 off, Apple Sport Band $12, more",
-      "description": "Update: The PROLED XDR MacBook Pro deal is going in and out of stock – we have already seen it come back a couple times today, so stay tuned (the 9to5Toys X feed will have live updates). \nIf you want a chance to score the new PROLED XDR MacBook Pro at an insane $1,000 off, you better move quick beca",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-MacBook-PROLED-iPad-Pro.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/deals-proled-macbook-pro-ipad-pro-macbook-air/",
+      "id": "87faceb8421dc8d0",
+      "title": "WhatsApp will make it harder for strangers to contact you by username",
+      "description": "WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T16:22:31.000Z"
+      "publishedAt": "2026-12-04T01:34:48.000Z"
     },
     {
-      "id": "62df882657245e04",
-      "title": "Alan Dye talks to Mark Gurman about Apple tenure, why he left for Meta, more",
-      "description": "Mark Gurman’s Power On podcast today features two special guests from Meta: Chief Design Officer Alan Dye and Chief Technology Officer Andrew Bosworth. Here’s what Dye had to say about his time at Apple.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/alan-dye-apple-wwdc.jpg?quality=82&#038;strip=all&#038;w=1500",
-      "url": "https://9to5mac.com/2026/12/03/alan-dye-talks-to-mark-gurman-about-apple-tenure-why-he-left-for-meta-more/",
+      "id": "0bfe1f323ad53e2f",
+      "title": "Report: Apple’s global shipment share grew across three major product categories in Q3",
+      "description": "Counterpoint Research’s updated breakdown of Apple’s global market share shows the company gained ground in three of the five hardware categories tracked in Q3 2026. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-store-the-Exchange-TRX-launch.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T16:16:57.000Z"
+      "publishedAt": "2026-12-04T01:05:01.000Z"
     },
     {
-      "id": "6e266c8b0d439ecb",
-      "title": "Flock is laying off 28 percent of its workers after ‘challenging’ year",
-      "description": "Flock is laying off 28 percent of its employees as its automated license plate readers (ALPRs) face backlash across the US. In an email to staff, Flock CEO Garrett Langley and chief people officer Paige Todd say the past year \"has been the most challenging we've faced,\" as reported earlier by 404 Me",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/STKS532_ALPRs_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1049496/flock-is-laying-off-28-percent-of-its-workers-after-challenging-year",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:16:41.000Z"
-    },
-    {
-      "id": "9ce8812f018cbac0",
-      "title": "EA shows off first trailer for Iron Man, launching in 2027",
-      "description": "EA published a reveal trailer today for Marvel's Iron Man, a new single-player action-adventure title from Dead Space remake developer Motive Studio. The game is set to launch sometime in 2027 on PC, PS5, and Xbox Series X / S.\nThe 3-minute trailer shows that the game will include a lot of Iron Man ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_30457.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1048807/ea-marvels-iron-man-reveal-trailer",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T16:11:16.000Z"
-    },
-    {
-      "id": "ab41c22c1e7de203",
-      "title": "iPhone 20 Pro Titanium Rumors Grow as Material Orders Rise",
-      "description": "Apple's 20th-anniversary iPhone could bring titanium back to the Pro lineup, with a leaker reporting a sharp rise in titanium powder orders for next year.\r\n\r\n\r\nIn a new post on Weibo, the leaker known as \"Fixed Focus Digital\" claimed that orders for titanium powder scheduled for delivery in 2027 hav",
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/iphone-20-pro-titanium-rumors-grow/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-03T15:59:02.000Z"
-    },
-    {
-      "id": "0491097954c1e11c",
-      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
-      "description": "Sen. Elizabeth Warren (D-MA)slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
-      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "id": "74a1cf68e14ea09a",
+      "title": "T. Rowe Price raises $880M for late-stage startups",
+      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T15:48:02.000Z"
+      "publishedAt": "2026-12-04T00:38:56.000Z"
     },
     {
-      "id": "a6126865cae00d29",
-      "title": "Apple’s iPhone App of the Year is a playful camera app that shuns AI",
-      "description": "The 2026 App Store Awards highlight Not Boring's camera app that embraces the foldable iPhone Duo, filmlike photography, and playful design -- but not AI.",
-      "url": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+      "id": "f8f6a89a944e351c",
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T15:44:54.000Z"
+      "publishedAt": "2026-12-04T00:35:52.000Z"
     },
     {
-      "id": "f6b9304d753b8a14",
-      "title": "Snap&#8217;s $2,195 augmented reality glasses are here — who wants some Specs?",
-      "description": "Snap announced preorders for its $2,195 Specs AR smart glasses are starting to ship today, with a \"limited number\" available immediately at its LA pop-up store. They pack an entire computing platform directly into the glasses themselves, capable of projecting a color display with control possible vi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SPECS_CORE_267693.avif?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1049387/snap-specs-ar-smart-glasses-shipping",
+      "id": "7bc8ca7583f6a195",
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T00:14:12.000Z"
+    },
+    {
+      "id": "f921e79b012d17ca",
+      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+      "description": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T15:21:54.000Z"
+      "publishedAt": "2026-12-04T00:06:25.000Z"
     },
     {
-      "id": "3ec12c001908dce0",
-      "title": "Apple Announces 'The Morning Show' Season 5 Release Date",
-      "description": "Apple today announced that \"The Morning Show\" will return to Apple TV for a fifth and final season starting March 31, 2027. \"Under attack by the wealthy and powerful, the journalists of UBN discover just how much the truth really costs,\" said Apple.\r\n\r\nTag: Apple TV Service\nThis article, \"Apple Anno",
-      "image": "https://images.macrumors.com/article-new/2026/07/The-Morning-Show-Hero.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/apple-tv-the-morning-show-season-5-release-date/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-03T15:19:12.000Z"
-    },
-    {
-      "id": "a32ac2fbe8b22e23",
-      "title": "Dew’s new web browser is an Arc alternative with AI agents",
-      "description": "Dew's new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
-      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "id": "eb3021e04fa74ab0",
+      "title": "Inference startup Baseten raises $3B at $30B valuation",
+      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T15:17:42.000Z"
+      "publishedAt": "2026-12-03T23:49:46.000Z"
     },
     {
-      "id": "a5055ff6e5eeef88",
-      "title": "Apple Pay Promo Offers $25 Gift Card at Gorjana",
-      "description": "Apple's latest Apple Pay promotion offers a $25 gift card with purchases of $150 or more from jewelry retailer gorjana ahead of the holidays.\r\n\r\n\r\nThe offer is available through December 14 on gorjana's website, in its app, and at its retail stores. Online and in-app shoppers must enter the promo co",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-pay-holiday-promo.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/apple-pay-promo-offers-gift-card-at-gorjana/",
+      "id": "92c084b6f4b5d58f",
+      "title": "Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo",
+      "description": "Apple today shared its picks for app and game of the year across platforms like the iPhone, iPad, Mac, and Apple TV. It turns out the iPhone Game of the Year, BALL x PIT, hasn't been updated for the iPhone Duo.\r\n\r\nBALL x PIT's default appearance on ‌iPhone Duo‌\n\r\nThe game runs on the Duo and was bui",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-ball-x-pit-default-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T15:10:42.000Z"
+      "publishedAt": "2026-12-03T23:38:05.000Z"
+    },
+    {
+      "id": "de1ac7ae104fe510",
+      "title": "Silicon Valley, is this your king?",
+      "description": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals n",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-03T23:15:00.000Z"
+    },
+    {
+      "id": "dd0e0f691a59b502",
+      "title": "Rumors of the encryption AI apocalypse keep coming",
+      "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-03T22:59:14.000Z"
+    },
+    {
+      "id": "7ad8f321caba92a5",
+      "title": "LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app",
+      "description": "LM Studio Bionic users can now connect their Google accounts and use local or cloud-based AI models to manage their emails, schedule meetings, look up documents, and more. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lmstudio-bionic.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-03T22:47:05.000Z"
+    },
+    {
+      "id": "c8de28563c1b3a08",
+      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+      "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-03T22:46:02.000Z"
+    },
+    {
+      "id": "79aa896cb5ac936e",
+      "title": "Four New Apple Arcade Games Available Today",
+      "description": "Four new games are available on Apple Arcade starting today, including Plants vs. Zombies: Replanted, Solitaire(ish), Prince of Persia: The Lost Crown+, and LEGO DUPLO Playtime. \r\n\r\n\r\nPlants vs. Zombies: Replanted features the characters and gameplay of the original, but with new levels, fresh modes",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-arcade-plants-vs-zombies-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/03/apple-arcade-plants-vs-zombies/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-03T22:34:44.000Z"
+    },
+    {
+      "id": "ca2f1a781ba5b868",
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-03T22:22:38.000Z"
     }
   ],
-  "lastUpdated": "2026-12-03T19:08:07.728Z",
+  "lastUpdated": "2026-12-04T14:08:27.682Z",
   "sources": [
     "TechCrunch",
     "The Verge",
