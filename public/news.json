@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "54e04cb192e429f7",
+      "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
+      "description": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week.\r\n\r\n\r\nWe're also looking ahead to 2027, with abundant iPhone rumors giving us an idea of what we might expect over the",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-05.jpg",
+      "url": "https://www.macrumors.com/2026/12/05/top-stories-five-new-red-apple-products/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T14:00:12.000Z"
+    },
+    {
+      "id": "ef03c29e4822aefb",
+      "title": "Solitaire is having a moment",
+      "description": "At the same time that I've been immersed in the most realistic virtual world ever created, I've also been spending a lot of time with a much simpler game: humble old solitaire. The card game is ubiquitous, which makes it familiar in any form but also prime for reinvention. Over the last few weeks th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/solitaireish_Key-Art.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/entertainment/1050453/solitaire-games-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "id": "23163ee30efc87ea",
+      "title": "A great new app for saving almost anything",
+      "description": "Hi, friends! Welcome to Installer No. 154, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy Wrapped Week, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Warren Buffett and Sarah Guo and Aaron Rodg",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/installer-154.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050578/basicclips-bookmarking-ray-gunn-installer",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T13:00:00.000Z"
+    },
+    {
+      "id": "e994e4aa08eef7ca",
+      "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
+      "description": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off. \nYou still have a fleeting chance to land  1TB at $300 off, and the return of ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T12:47:10.000Z"
+    },
+    {
+      "id": "16519fb9faeb2505",
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T01:29:08.000Z"
+    },
+    {
+      "id": "88afcbe02289eab4",
+      "title": "Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way",
+      "description": "Apple TV celebrated multiple nominations today for the 32nd Annual Critics Choice Awards, with “Margo’s Got Money Troubles,” “Shrinking,” and “Widow’s Bay” accounting for 10 of its 15 nods. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/apple-tv-new-logo-large.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T01:29:02.000Z"
+    },
+    {
+      "id": "aae9ea2b0bce41b7",
+      "title": "9to5Mac Overtime 093: There’s something to be said about leaving it to the professionals",
+      "description": "Siri AI finally arrives on HomePod mini 2, and it’s a big upgrade. This week on 9to5Mac Overtime, we test natural follow-up conversations and personal context with 27.3. We also share a few days of impressions of the HomeView, compare our Apple Music Replay and Spotify Wrapped results, and look at A",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-093.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/9to5mac-overtime-093-theres-something-to-be-said-about-leaving-it-to-the-professionals/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T01:26:27.000Z"
+    },
+    {
       "id": "d1962cd8d46bdbcb",
       "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
       "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
@@ -224,77 +293,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-04T19:00:00.000Z"
-    },
-    {
-      "id": "0400cba511b295f4",
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T18:52:15.000Z"
-    },
-    {
-      "id": "50ad633ab718b825",
-      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
-      "description": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Commit",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T18:45:03.000Z"
-    },
-    {
-      "id": "f5787b80b45a81b6",
-      "title": "iOS 27.3: New features, release date, more",
-      "description": "iOS 27.3 is currently in beta testing with developers and public beta users, with Apple releasing the third beta this week. The update includes multiple new features for iPhone users, including the redesigned Health app, iPhone Duo updates, and much more. Here’s everything you need to know about wha",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iOS-27-Guide-LG.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T18:36:59.000Z"
-    },
-    {
-      "id": "bf7386c3982ade3d",
-      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
-      "description": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed you",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T17:53:03.000Z"
-    },
-    {
-      "id": "bad837e1d6bf4fac",
-      "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off",
-      "description": "Apple launched the new line of (RED) products earlier this week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon, you can now get this model for $449.00, down from $549.00, now the first major discount on this version of the AirPods Max 2.\r\n\r\nNote: MacRumors is an affiliate partner ",
-      "image": "https://images.macrumors.com/article-new/2026/12/airpods-max-2-red.jpeg",
-      "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T17:36:00.000Z"
-    },
-    {
-      "id": "f4df7aeb3abb7099",
-      "title": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
-      "description": "On this week's episode of The MacRumors Show, we talk through Apple's new (RED) collection, our latest experiences with Siri AI, and the arrival of this year's \"Replay\" features.\r\n\r\nSubscribe to The MacRumors Show YouTube channel for more videos\n\r\n\r\nnew collection marks 20 years of its partnership w",
-      "url": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T17:17:41.000Z"
-    },
-    {
-      "id": "1e9049d0dce2fd99",
-      "title": "Disney+ App Now Optimized for iPhone Duo",
-      "description": "Disney+ is one of the more than 400,000 apps that are now optimized for the iPhone Duo, meaning the app fills the entire width of the device's two displays.\r\n\r\n\r\niPhone Duo optimization arrived with version 5.23.0 of the Disney+ app, released on Thursday.\r\n\r\nRelated Roundup: iPhone Duo\nTag: Disney P",
-      "image": "https://images.macrumors.com/article-new/2026/12/Disney-App-Now-Optimized-for-iPhone-Duo-Feature-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T16:59:37.000Z"
     }
   ],
-  "lastUpdated": "2026-12-05T00:18:49.179Z",
+  "lastUpdated": "2026-12-05T14:47:26.834Z",
   "sources": [
     "TechCrunch",
     "The Verge",
