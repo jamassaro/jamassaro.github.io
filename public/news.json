@@ -1,6 +1,210 @@
 {
   "articles": [
     {
+      "id": "dace38bdea1c9b76",
+      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
+      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T22:46:47.000Z"
+    },
+    {
+      "id": "1a500c4dbf325141",
+      "title": "Yo, one of the most pointless apps ever, is back",
+      "description": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but that wasn't enough",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T20:55:57.000Z"
+    },
+    {
+      "id": "5c666c7c12493c67",
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "description": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shoc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T20:33:04.000Z"
+    },
+    {
+      "id": "1aa952b1a300faac",
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T20:22:40.000Z"
+    },
+    {
+      "id": "5d70eef1e321724b",
+      "title": "HomeView is great, but its widgets have room for improvement",
+      "description": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04430-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T20:06:09.000Z"
+    },
+    {
+      "id": "27c75c7988f9ae4b",
+      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T19:49:32.000Z"
+    },
+    {
+      "id": "8c260db743c202d3",
+      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
+      "description": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros, HomeView, MacBook Neo, and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and thos",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T18:53:27.000Z"
+    },
+    {
+      "id": "73531127a4bca466",
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T18:51:03.000Z"
+    },
+    {
+      "id": "4185ae6b0400ec4d",
+      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
+      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T18:00:48.000Z"
+    },
+    {
+      "id": "2839f4780e5e1626",
+      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
+      "description": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
+      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "id": "61514c7336400649",
+      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
+      "description": "more…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/16_9_holiday_newsletter_4.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T17:00:00.000Z"
+    },
+    {
+      "id": "98dcf41480a89dd2",
+      "title": "Jensen Huang does not recall",
+      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T16:45:11.000Z"
+    },
+    {
+      "id": "4ca3d32eb3dcd8b9",
+      "title": "Apple's (RED) AirPods Max 2 Drop $100 as MacBook and iPhone Black Friday Deals Stick Around",
+      "description": "MacBook deals have remained strong even after the end of Black Friday and Cyber Monday, with all-time low prices still available on M6 MacBook Pro, M5 MacBook Air, and PROLED MacBook Pro. You can also find great deals on the new (RED) AirPods Max 2 and iPhone Duo below.\r\n\r\nNote: MacRumors is an affi",
+      "image": "https://images.macrumors.com/article-new/2026/12/best-apple-deals-new-red.jpg",
+      "url": "https://www.macrumors.com/2026/12/05/best-apple-deals-of-the-week-12-5-26/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T16:33:39.000Z"
+    },
+    {
+      "id": "b5667dfd0faf7284",
+      "title": "Amazon Just Beat Black Friday: M6 MacBook Pro Drops to New Record Low",
+      "description": "Amazon has introduced a new record low price on the 14-inch M6 MacBook Pro with 24GB RAM and 1TB SSD, now available for $1,929.00 with an on-page coupon, down from $2,199.00. This beats the Black Friday price by $20 and is only available in Silver as of writing.\r\n\r\nNote: MacRumors is an affiliate pa",
+      "image": "https://images.macrumors.com/article-new/2026/12/m6-macbook-pro-red.jpeg",
+      "url": "https://www.macrumors.com/2026/12/05/m6-macbook-pro-new-record-low/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T16:23:23.000Z"
+    },
+    {
+      "id": "f5ff4cbf525cd2c7",
+      "title": "Apple Wallet Driver's Licenses Coming to These U.S. States",
+      "description": "Starting next year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple Watch. The digital ID can be used to display proof of identity or age at TSA checkpoints in select airports, at select businesses, and in select iPhone ",
+      "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
+      "url": "https://www.macrumors.com/2026/12/05/apple-wallet-ids-coming-to-these-states/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T16:20:00.000Z"
+    },
+    {
+      "id": "4e5cc3bd8d7948b8",
+      "title": "Pebble’s $75 ring puts AI agents at your fingertips",
+      "description": "Pebble's Index 01 can take good notes and reminders, even if you don't use AI.",
+      "url": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T16:15:00.000Z"
+    },
+    {
+      "id": "92f228b5270e99ca",
+      "title": "Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google",
+      "description": "Charl Laubscher doesn't have the name recognition of Tame Impala's Kevin Parker. But without him, the viral sensation that is the Orchid synth would not exist. Fourteen years ago, Laubscher founded the design firm Love and Money, which eventually led him to become a cofounder of Telepathic Instrumen",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Charl-Laubscher-Co-founder-and-CEO-Telepathic-Instruments-Credit_-Adam-Katz-Sinding.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T16:00:00.000Z"
+    },
+    {
+      "id": "7df90d3e3e23d6ff",
+      "title": "Hallmark’s PlayStation ornament is a great console replica for just $20",
+      "description": "Who doesn’t want to put Sony’s infamous boot sound on their Christmas tree? | Image: Cameron Faulkner / The Verge\t\n\nAs a child of the ’90s, I admittedly have a soft spot for Sony’s original PlayStation console, which hit store shelves in the halcyon days of ’95. That’s probably why Hallmark’s new-is",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/psornament.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1050844/hallmark-keepsake-sony-playstation-console-ornament-deal-sale",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T15:58:00.000Z"
+    },
+    {
+      "id": "528b9af54d37b6f7",
+      "title": "8 more iPhone Duo apps that put its foldable screen to good use",
+      "description": "With 400,000 apps now optimized for the iPhone Duo, indie developers continue to surprise us with creative uses for Apple's foldable.",
+      "url": "https://techcrunch.com/2026/12/05/8-more-iphone-duo-apps-that-put-its-foldable-screen-to-good-use/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T15:18:36.000Z"
+    },
+    {
+      "id": "be0027d0102d8087",
+      "title": "How to train your robot, with Odyssey CEO Oliver Cameron",
+      "description": "We have a fun episode of Decoder today — a live taping we did at the AWS re:Invent conference with Oliver Cameron. He’s the CEO of Odyssey, an AI company building what are known as world models that can control robots and other mechanical devices in the real world.\nOliver spent years working on self",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DCD-Odyssey_Oliver-Cameron.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/podcast/1049436/odyssey-ceo-oliver-cameron-ai-world-models-robotics-self-driving-cars-automation",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-05T15:00:00.000Z"
+    },
+    {
+      "id": "dffaf30c8b5ed940",
+      "title": "Apple @ Work: Claris brings AI agents to FileMaker, and that’s how most businesses will actually use AI",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/FileMaker.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/05/claris-brings-ai-agents-to-filemaker/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-05T14:10:16.000Z"
+    },
+    {
       "id": "54e04cb192e429f7",
       "title": "Top Stories: Five New (RED) Apple Products, iPhone Rumors, and More",
       "description": "2026 is rapidly drawing to a close, with Black Friday and Cyber Week now in the rearview mirror and Apple seemingly having released its final hardware products of the year this week.\r\n\r\n\r\nWe're also looking ahead to 2027, with abundant iPhone rumors giving us an idea of what we might expect over the",
@@ -33,7 +237,7 @@
     {
       "id": "e994e4aa08eef7ca",
       "title": "Weekend Apple deals: AirPods 5 $99 all-time low, Silver (RED) Max 2 $100 off, MacBook Air $400 off, more",
-      "description": "This weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 price drop on the brand new Silver (RED) AirPods Max 2 at $100 off. \nYou still have a fleeting chance to land  1TB at $300 off, and the return of ",
+      "description": "Update 12/5: As we previously warned folks about over at 9to5Toys, the AirPods 5 price has now jumped back up – we will keep a close eye on it. \nThis weekend’s Apple deals start with the best price ever on AirPods 5 at $99 to join the $50 price drop on AirPods Pro 3 and a surprisingly notable $100 p",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/This-week-Apple-deals-AirPods-MacBook.jpg?quality=82&#038;strip=all&#038;w=1600",
       "url": "https://9to5mac.com/2026/12/05/weekend-apple-deals-airpods-silver-red-max-2-macbook/",
       "source": "9to5Mac",
@@ -87,215 +291,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-04T23:32:35.000Z"
-    },
-    {
-      "id": "6d9c457eedf3eba2",
-      "title": "15 More iPhone Duo Apps Worth Trying",
-      "description": "Apple says more than 400,000 apps are now optimized for the iPhone Duo, and there are clever new experiences coming out regularly. We're still waiting on many existing apps to add support, but in the meantime, there's plenty new to try.\r\n\r\n\r\nWe've rounded up some more interesting ‌iPhone Duo‌ apps t",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
-      "url": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T23:20:06.000Z"
-    },
-    {
-      "id": "a2f83fdf33d6cb3e",
-      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
-      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Backblaze: Backup you can rely on. Save 20% with code 9to",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T22:58:39.000Z"
-    },
-    {
-      "id": "4b1a369a6f2d756f",
-      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-      "description": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\t\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T22:57:28.000Z"
-    },
-    {
-      "id": "14af54112bb9daaf",
-      "title": "Drugs aren’t good for everyone",
-      "description": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T22:57:14.000Z"
-    },
-    {
-      "id": "879c37acac30dda0",
-      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
-      "description": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T22:54:59.000Z"
-    },
-    {
-      "id": "a58eb822022201bd",
-      "title": "Yo is back to remind us of a time when the internet was fun",
-      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
-      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T22:22:13.000Z"
-    },
-    {
-      "id": "08e5407e43243f58",
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "description": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T22:07:35.000Z"
-    },
-    {
-      "id": "b16c7b98c4c7fd69",
-      "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
-      "description": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/tim-cook-apple-park-rainbow-4.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T21:50:32.000Z"
-    },
-    {
-      "id": "fa224c53dac1fad1",
-      "title": "Apple Raises AppleCare+ Prices for Several Macs",
-      "description": "Apple this week adjusted the price of some of its AppleCare+ for Mac plans, changing monthly, yearly, and fixed-term pricing options. While some prices went up, others went down, though most decreases are for fixed-term plans.\r\n\r\n\r\nAll subscription plans that went up in price have increased $0.50 pe",
-      "image": "https://images.macrumors.com/article-new/2026/07/AppleCare-Bright-Red.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T21:48:28.000Z"
-    },
-    {
-      "id": "029ed25742483add",
-      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
-      "description": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T21:42:36.000Z"
-    },
-    {
-      "id": "26bc2f3d98a8a3bf",
-      "title": "Three new Apple Home Collection accessories now available to order",
-      "description": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, and now three more are available for the first time.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Home-Collection-LG-Floodlight-Cam-Plug-In-261013_big.jpg.large_2x.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T21:37:31.000Z"
-    },
-    {
-      "id": "2192288b3c4da457",
-      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
-      "description": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-pink-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T21:10:39.000Z"
-    },
-    {
-      "id": "1fa53b3e4b0fa277",
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T21:02:42.000Z"
-    },
-    {
-      "id": "7d30a1e53093df32",
-      "title": "Review: BMX's SolidSafe Duo is a Power Bank Tailor-Made for the iPhone Duo",
-      "description": "The new form factor of the iPhone Duo has posed challenges for accessory makers looking to offer magnetic power banks that fit on the much smaller profile of the device, but at least one manufacturer was ready to go at the phone's launch, Better Mobile Xperience (BMX).\r\n\r\n\r\nLaunched alongside the Se",
-      "image": "https://images.macrumors.com/article-new/2026/12/solidsafe-duo-box.jpg",
-      "url": "https://www.macrumors.com/review/bmx-solidsafe-duo-power-bank/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T20:58:30.000Z"
-    },
-    {
-      "id": "91c5b535dc9dc0bc",
-      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
-      "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
-      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T20:51:06.000Z"
-    },
-    {
-      "id": "fc2278eaa167a57b",
-      "title": "Grok Bot adding Apple Health integration in latest update",
-      "description": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T20:47:51.000Z"
-    },
-    {
-      "id": "e6d61c03ca6528c0",
-      "title": "CarPlay gains a new app in an uncommon category",
-      "description": "While music, maps, and messaging are familiar uses for CarPlay, checking in at a pharmacy is a more unexpected addition. However, CVS now has an app for your car’s display.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cvs-carplay.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T20:26:07.000Z"
-    },
-    {
-      "id": "545eb4e348b15076",
-      "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
-      "description": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their iPhones. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/whatsapp-hacked.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T20:15:29.000Z"
-    },
-    {
-      "id": "3c5504b8a655d97e",
-      "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
-      "description": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-Watch-Series-11-display-250909_big.jpg.large_2x.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T19:36:24.000Z"
-    },
-    {
-      "id": "f91411cb6eda8ac3",
-      "title": "The Verge’s 2026 holiday gift guide",
-      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T19:27:07.000Z"
-    },
-    {
-      "id": "335f3de345e543b8",
-      "title": "HomeKit Weekly: SwitchBot’s Permanent Outdoor Lights bring Matter and real white LEDs to the outside of your house",
-      "description": "If you love to hang lights for Christmas, you know the drill: drag the ladder out in November, hang the Christmas lights, drag the ladder out again in January, and put them back in a box in the attic. I personally hate climbing ladders at any height. Permanent outdoor lights fix that by staying up a",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/SwitchBot-Lights-2.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/switchbots-permanent-outdoor-lights-bring-matter-and-real-white-leds-to-the-outside-of-your-house/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T19:00:00.000Z"
     }
   ],
-  "lastUpdated": "2026-12-05T14:47:26.834Z",
+  "lastUpdated": "2026-12-05T23:32:38.224Z",
   "sources": [
     "TechCrunch",
     "The Verge",
