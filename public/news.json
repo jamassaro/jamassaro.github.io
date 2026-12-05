@@ -1,299 +1,300 @@
 {
   "articles": [
     {
-      "id": "885336d0987a7799",
-      "title": "The Kindle is finally a great gadget",
-      "description": "The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three.\t\n\nI don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly succ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0031.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
-      "source": "The Verge",
+      "id": "d1962cd8d46bdbcb",
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-04T14:00:00.000Z"
+      "publishedAt": "2026-12-05T00:14:47.000Z"
     },
     {
-      "id": "1e4f0018ad9ab640",
-      "title": "DoorDash systems were hacked using ‘automated AI tools’",
-      "description": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have b",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23999787/acastro_STK073_01.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "id": "f373d71421c8d973",
+      "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+      "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do anything it likes with what it sees. \nOn January 6th, 2027, it's overhauling its",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-04T13:57:34.000Z"
+      "publishedAt": "2026-12-04T23:32:35.000Z"
     },
     {
-      "id": "4ebffd6170a3dea8",
-      "title": "BBC iPlayer for Apple TV finally supports 4K",
-      "description": "The BBC iPlayer app for Apple TV is getting a long-awaited update today that finally brings support for 4K playback. It also includes a handful of other changes to the user interface and navigation.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-bbc-iplayer.jpg?quality=82&#038;strip=all&#038;w=1405",
-      "url": "https://9to5mac.com/2026/12/04/bbc-iplayer-for-apple-tv-finally-supports-4k/",
+      "id": "6d9c457eedf3eba2",
+      "title": "15 More iPhone Duo Apps Worth Trying",
+      "description": "Apple says more than 400,000 apps are now optimized for the iPhone Duo, and there are clever new experiences coming out regularly. We're still waiting on many existing apps to add support, but in the meantime, there's plenty new to try.\r\n\r\n\r\nWe've rounded up some more interesting ‌iPhone Duo‌ apps t",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-blue-holiday.jpeg",
+      "url": "https://www.macrumors.com/2026/12/04/iphone-duo-app-list-part-3/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T23:20:06.000Z"
+    },
+    {
+      "id": "a2f83fdf33d6cb3e",
+      "title": "9to5Mac Daily: December 4, 2026 – Apple’s agentic plans, more",
+      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Backblaze: Backup you can rely on. Save 20% with code 9to",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/daily-december-4-2026/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-04T13:29:06.000Z"
+      "publishedAt": "2026-12-04T22:58:39.000Z"
     },
     {
-      "id": "39d6fd2e7179478c",
-      "title": "WhatsApp Strengthens Built-In Spam Protections for Usernames",
-      "description": "As part of improvements to its relatively new usernames feature, WhatsApp is strengthening a key verification process that adds extra spam protection.\r\n\r\n\r\nWhatsApp began rolling out usernames earlier this year as a way to allow users to contact each other without sharing phone numbers.\r\n\r\nThe featu",
-      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/whatsapp-strengthens-spam-protection-usernames/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T13:08:55.000Z"
-    },
-    {
-      "id": "dc152741c63d93d7",
-      "title": "The biggest obstacle to runaway AI is paying for compute",
-      "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
-      "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T13:00:00.000Z"
-    },
-    {
-      "id": "b18b6f59a44e5826",
-      "title": "Valve’s canceled indie showcase has left some developers scrambling",
-      "description": "A screenshot from Jigsaw Panic, a game affected by Steam’s Next Fest cancelation.\t\n\nSebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest eve",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_b932bafa13abb017ca4f82191ab5e56e0377e078.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+      "id": "4b1a369a6f2d756f",
+      "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+      "description": "President Donald Trump and TSMC CEO C.C. Wei during the groundbreaking ceremony in Phoenix. | Photo by Alex Wong/Getty Images\t\n\nTaiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-04T13:00:00.000Z"
+      "publishedAt": "2026-12-04T22:57:28.000Z"
     },
     {
-      "id": "c7bb093d28e04b42",
-      "title": "Jon Prosser Pushes for Year-Long Delay in iOS 26 Leaks Case",
-      "description": "YouTuber Jon Prosser is seeking an approximately one-year delay in Apple's trade secrets lawsuit against him over leaks about iOS 26.\r\n\r\n\r\nIn a joint status report filed on December 2, Prosser's lawyers argued that Apple's proposed January 2027 deadline for fact discovery would leave them with insuf",
-      "image": "https://images.macrumors.com/article-new/2025/10/Jon-Prosser-Rainbow.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/jon-prosser-year-long-delay-ios-26-leaks-case/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T12:26:06.000Z"
+      "id": "14af54112bb9daaf",
+      "title": "Drugs aren’t good for everyone",
+      "description": "I blame Burning Man. | Photo: Andrew Harnik / Getty Images\t\n\nYou know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls left. So, fine, I will ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T22:57:14.000Z"
     },
     {
-      "id": "321399ede4084fa4",
-      "title": "AirPods 5 with ANC just dropped to under $100 for the first time",
-      "description": "You can now score the current-generation set of AirPods 5 with ANC at under $100. \nI seriously love AirPods Pro 3, and they are clearly the best AirPods (earbuds) you can buy, but the new AirPods 5 feature ANC this time around to deliver some serious value, and are now literally half the price with ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/airpods5.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/04/airpods-5-with-anc-just-dropped-to-under-100-for-the-first-time/",
+      "id": "879c37acac30dda0",
+      "title": "AppleCare+ for Mac gets multiple price hikes, but some plans are getting cheaper",
+      "description": "Apple has revised its AppleCare+ pricing for several Mac models, with monthly and annual plans seeing price increases of up to $5, while several fixed-term plans are now more affordable. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/m6-mac-mini-lifestyle.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/applecare-for-mac-gets-multiple-price-hikes-but-some-plans-are-getting-cheaper/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-04T12:16:54.000Z"
+      "publishedAt": "2026-12-04T22:54:59.000Z"
     },
     {
-      "id": "c6e9e919204fefe9",
-      "title": "AI video can now reframe reality, making it harder than ever to tell what’s real",
-      "description": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge\t\n\nAI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also present",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/bo-moore-higgsfield-angle.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T12:00:00.000Z"
-    },
-    {
-      "id": "1e87404cb713daa4",
-      "title": "BBC iPlayer App Gains UHD Streaming Support on Apple TV 4K",
-      "description": "The BBC has finally updated the Apple TV version of its iPlayer app to support Ultra High Definition (UHD) streaming. The support will be available for a \"wide range of programs\" on the service, says the broadcaster, but some older Apple TV 4K models will miss out.\r\n\r\n\r\nAccording to the company's he",
-      "image": "https://images.macrumors.com/article-new/2026/12/bbc-iplayer-apple-tv.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/bbc-iplayer-uhd-streaming-apple-tv-4k/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T11:03:53.000Z"
-    },
-    {
-      "id": "39fdb8e04f627903",
-      "title": "Googlebooks now let you remap Caps Lock",
-      "description": "The Quick Insert key cohabits the usual Caps Lock button on Googlebooks, but now you can ramap it for a traditional Caps key experience. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nGoogle has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268755_HP_Googlebook_14_laptop_review_ADiBenedetto_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T11:02:49.000Z"
-    },
-    {
-      "id": "e1f998795b0c6105",
-      "title": "iPhone 18 Delays Linked to Memory Costs and Ternus Decisions",
-      "description": "Rising memory prices and strategic decisions by Apple CEO John Ternus are reportedly behind repeated delays to iPhone 18 production, according to the Weibo leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nPreviously, the leaker claimed that mass production of the iPhone 18 and iPhone 18e had been postpon",
-      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/iphone-18-delays-memory-costs-ternus-decisions/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T10:09:49.000Z"
-    },
-    {
-      "id": "9435eb694ae350f1",
-      "title": "WhatsApp Group Chats Now Work With Third-Party App in Europe",
-      "description": "WhatsApp users in the European Economic Area (EEA) can now participate in group conversations with people using a different messaging app for the first time. Balsio (formerly BirdyChat) today became the first service to offer group messaging interoperability with WhatsApp under the EU's Digital Mark",
-      "image": "https://images.macrumors.com/article-new/2026/12/balsio-whatsapp-group-chats-16x9-1-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/04/whatsapp-group-chats-balsio-europe/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T10:00:00.000Z"
-    },
-    {
-      "id": "9e26be5d9e4030cf",
-      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
-      "description": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
-      "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "id": "a58eb822022201bd",
+      "title": "Yo is back to remind us of a time when the internet was fun",
+      "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+      "url": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-04T08:50:43.000Z"
+      "publishedAt": "2026-12-04T22:22:13.000Z"
     },
     {
-      "id": "36041f26ec699324",
-      "title": "Apple Says More Than 400,000 Apps Now Optimized for iPhone Duo",
-      "description": "Apple's marketing chief Greg Joswiak today announced that more than 400,000 apps are now optimized for the iPhone Duo, up from 200,000 a few weeks ago. This refers to apps built with the iOS 27.1 SDK or later, which fill the full width of the iPhone Duo's inner and outer displays and have vertical c",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Apps-feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/400k-apps-optimized-for-iphone-duo/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T02:03:43.000Z"
+      "id": "08e5407e43243f58",
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "description": "You want chips? TSMC is going to pour another $100 billion into its  new Arizona chip factory.",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T22:07:35.000Z"
     },
     {
-      "id": "a37b23ebeea43215",
-      "title": "Apple TV’s new Fraggle Rock holiday special now available to stream",
-      "description": "Just weeks after the debut of “Snoopy Presents: 12 Days of Snoopy,” Apple TV is now streaming its second new holiday special of the season with “Fraggle Rock: A Holiday Gift.” Watch the trailer below.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fraggle-2026.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/apple-tvs-new-fraggle-rock-holiday-special-now-available-to-stream/",
+      "id": "b16c7b98c4c7fd69",
+      "title": "Tim Cook touts Apple’s US chip production as TSMC breaks ground on Arizona expansion",
+      "description": "Tim Cook attended the groundbreaking ceremony for TSMC’s latest expansion in Arizona today and highlighted Apple’s growing use of US-made chips as part of the company’s American Manufacturing Program. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/tim-cook-apple-park-rainbow-4.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/tim-cook-touts-apples-us-chip-production-as-tsmc-breaks-ground-on-arizona-expansion/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-04T02:00:22.000Z"
+      "publishedAt": "2026-12-04T21:50:32.000Z"
     },
     {
-      "id": "87faceb8421dc8d0",
-      "title": "WhatsApp will make it harder for strangers to contact you by username",
-      "description": "WhatsApp is now testing improvements to a privacy feature that lets users control who can contact them without knowing their phone number. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T01:34:48.000Z"
-    },
-    {
-      "id": "0bfe1f323ad53e2f",
-      "title": "Report: Apple’s global shipment share grew across three major product categories in Q3",
-      "description": "Counterpoint Research’s updated breakdown of Apple’s global market share shows the company gained ground in three of the five hardware categories tracked in Q3 2026. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-store-the-Exchange-TRX-launch.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-04T01:05:01.000Z"
-    },
-    {
-      "id": "74a1cf68e14ea09a",
-      "title": "T. Rowe Price raises $880M for late-stage startups",
-      "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
-      "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T00:38:56.000Z"
-    },
-    {
-      "id": "f8f6a89a944e351c",
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T00:35:52.000Z"
-    },
-    {
-      "id": "7bc8ca7583f6a195",
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T00:14:12.000Z"
-    },
-    {
-      "id": "f921e79b012d17ca",
-      "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
-      "description": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX.\nThe reason they avoided the",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-04T00:06:25.000Z"
-    },
-    {
-      "id": "eb3021e04fa74ab0",
-      "title": "Inference startup Baseten raises $3B at $30B valuation",
-      "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
-      "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T23:49:46.000Z"
-    },
-    {
-      "id": "92c084b6f4b5d58f",
-      "title": "Apple's iPhone Game of the Year Isn't Optimized for iPhone Duo",
-      "description": "Apple today shared its picks for app and game of the year across platforms like the iPhone, iPad, Mac, and Apple TV. It turns out the iPhone Game of the Year, BALL x PIT, hasn't been updated for the iPhone Duo.\r\n\r\nBALL x PIT's default appearance on ‌iPhone Duo‌\n\r\nThe game runs on the Duo and was bui",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-duo-ball-x-pit-default-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/iphone-game-of-the-year-not-optimized/",
+      "id": "fa224c53dac1fad1",
+      "title": "Apple Raises AppleCare+ Prices for Several Macs",
+      "description": "Apple this week adjusted the price of some of its AppleCare+ for Mac plans, changing monthly, yearly, and fixed-term pricing options. While some prices went up, others went down, though most decreases are for fixed-term plans.\r\n\r\n\r\nAll subscription plans that went up in price have increased $0.50 pe",
+      "image": "https://images.macrumors.com/article-new/2026/07/AppleCare-Bright-Red.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/applecare-price-increase-macs/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T23:38:05.000Z"
+      "publishedAt": "2026-12-04T21:48:28.000Z"
     },
     {
-      "id": "de1ac7ae104fe510",
-      "title": "Silicon Valley, is this your king?",
-      "description": "This guy is a genius? Him? | Bloomberg via Getty Images\t\n\nYou know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals n",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "id": "029ed25742483add",
+      "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+      "description": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of Texas. The wheel Garcia stole was from NASA's Volatiles Investigating Polar Explor",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T23:15:00.000Z"
+      "publishedAt": "2026-12-04T21:42:36.000Z"
     },
     {
-      "id": "dd0e0f691a59b502",
-      "title": "Rumors of the encryption AI apocalypse keep coming",
-      "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's mo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-03T22:59:14.000Z"
-    },
-    {
-      "id": "7ad8f321caba92a5",
-      "title": "LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app",
-      "description": "LM Studio Bionic users can now connect their Google accounts and use local or cloud-based AI models to manage their emails, schedule meetings, look up documents, and more. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/lmstudio-bionic.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/",
+      "id": "26bc2f3d98a8a3bf",
+      "title": "Three new Apple Home Collection accessories now available to order",
+      "description": "In October, Apple announced the Apple Home Collection curated set of smart home accessories developed in partnership with LG and Schneider. The first of those products went up for order last month, and now three more are available for the first time.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Home-Collection-LG-Floodlight-Cam-Plug-In-261013_big.jpg.large_2x.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/three-new-apple-home-collection-accessories-now-available-to-order/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T22:47:05.000Z"
+      "publishedAt": "2026-12-04T21:37:31.000Z"
     },
     {
-      "id": "c8de28563c1b3a08",
-      "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
-      "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
-      "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+      "id": "2192288b3c4da457",
+      "title": "Apple TV has strong lineup of TV shows for 2027, here’s what’s coming",
+      "description": "Apple TV has an exciting lineup of new and returning shows set for 2027, including many that are just a few weeks away. Here’s an overview of Apple TV’s lineup of 2027 shows so far.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-fi-pink-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/apple-tv-has-strong-lineup-of-tv-shows-for-2027-heres-whats-coming/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T21:10:39.000Z"
+    },
+    {
+      "id": "1fa53b3e4b0fa277",
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T22:46:02.000Z"
+      "publishedAt": "2026-12-04T21:02:42.000Z"
     },
     {
-      "id": "79aa896cb5ac936e",
-      "title": "Four New Apple Arcade Games Available Today",
-      "description": "Four new games are available on Apple Arcade starting today, including Plants vs. Zombies: Replanted, Solitaire(ish), Prince of Persia: The Lost Crown+, and LEGO DUPLO Playtime. \r\n\r\n\r\nPlants vs. Zombies: Replanted features the characters and gameplay of the original, but with new levels, fresh modes",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-arcade-plants-vs-zombies-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/03/apple-arcade-plants-vs-zombies/",
+      "id": "7d30a1e53093df32",
+      "title": "Review: BMX's SolidSafe Duo is a Power Bank Tailor-Made for the iPhone Duo",
+      "description": "The new form factor of the iPhone Duo has posed challenges for accessory makers looking to offer magnetic power banks that fit on the much smaller profile of the device, but at least one manufacturer was ready to go at the phone's launch, Better Mobile Xperience (BMX).\r\n\r\n\r\nLaunched alongside the Se",
+      "image": "https://images.macrumors.com/article-new/2026/12/solidsafe-duo-box.jpg",
+      "url": "https://www.macrumors.com/review/bmx-solidsafe-duo-power-bank/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-03T22:34:44.000Z"
+      "publishedAt": "2026-12-04T20:58:30.000Z"
     },
     {
-      "id": "ca2f1a781ba5b868",
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "id": "91c5b535dc9dc0bc",
+      "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+      "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+      "url": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-03T22:22:38.000Z"
+      "publishedAt": "2026-12-04T20:51:06.000Z"
+    },
+    {
+      "id": "fc2278eaa167a57b",
+      "title": "Grok Bot adding Apple Health integration in latest update",
+      "description": "Grok Bot is gaining the ability to connect to Apple Health on iPhone, letting its AI agents answer questions using health and fitness data you allow it to read.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/grokbot.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/04/grok-bot-adding-apple-health-integration-in-latest-update/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T20:47:51.000Z"
+    },
+    {
+      "id": "e6d61c03ca6528c0",
+      "title": "CarPlay gains a new app in an uncommon category",
+      "description": "While music, maps, and messaging are familiar uses for CarPlay, checking in at a pharmacy is a more unexpected addition. However, CVS now has an app for your car’s display.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/cvs-carplay.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/04/carplay-gains-a-new-app-in-an-uncommon-category/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T20:26:07.000Z"
+    },
+    {
+      "id": "545eb4e348b15076",
+      "title": "WhatsApp is urging iPhone users to update iOS amid ongoing security threats",
+      "description": "Just days after Telegram CEO Pavel Durov urged iPhone users to update their devices, WhatsApp is now advising its users to make sure they’re running the latest version of iOS available for their iPhones. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/08/whatsapp-hacked.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/whatsapp-is-urging-iphone-users-to-update-ios-amid-ongoing-security-threats/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T20:15:29.000Z"
+    },
+    {
+      "id": "3c5504b8a655d97e",
+      "title": "watchOS 27.2 adds new Apple Watch trick that’s very convenient",
+      "description": "watchOS 27.2 debuted earlier this fall with a variety of Siri AI upgrades for Apple Watch, but it also introduced a convenient new trick for switching quickly between apps.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-Watch-Series-11-display-250909_big.jpg.large_2x.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/watchos-27-2-adds-new-apple-watch-trick-thats-very-convenient/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T19:36:24.000Z"
+    },
+    {
+      "id": "f91411cb6eda8ac3",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T19:27:07.000Z"
+    },
+    {
+      "id": "335f3de345e543b8",
+      "title": "HomeKit Weekly: SwitchBot’s Permanent Outdoor Lights bring Matter and real white LEDs to the outside of your house",
+      "description": "If you love to hang lights for Christmas, you know the drill: drag the ladder out in November, hang the Christmas lights, drag the ladder out again in January, and put them back in a box in the attic. I personally hate climbing ladders at any height. Permanent outdoor lights fix that by staying up a",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/SwitchBot-Lights-2.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/switchbots-permanent-outdoor-lights-bring-matter-and-real-white-leds-to-the-outside-of-your-house/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T19:00:00.000Z"
+    },
+    {
+      "id": "0400cba511b295f4",
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T18:52:15.000Z"
+    },
+    {
+      "id": "50ad633ab718b825",
+      "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "description": "President Donald Trump greets Nvidia CEO Jensen Huang during an AI briefing outside the White House in September. | Photo: Getty Images\t\n\nPresident Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Commit",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T18:45:03.000Z"
+    },
+    {
+      "id": "f5787b80b45a81b6",
+      "title": "iOS 27.3: New features, release date, more",
+      "description": "iOS 27.3 is currently in beta testing with developers and public beta users, with Apple releasing the third beta this week. The update includes multiple new features for iPhone users, including the redesigned Health app, iPhone Duo updates, and much more. Here’s everything you need to know about wha",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iOS-27-Guide-LG.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T18:36:59.000Z"
+    },
+    {
+      "id": "bf7386c3982ade3d",
+      "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+      "description": "The AirPods 5 aren’t our usual recommendation; however, at this price, Apple users would be hard-pressed to find a better set of buds. | Photo: Amelia Holowaty Krales / The Verge\t\n\nBlack Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed you",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-04T17:53:03.000Z"
+    },
+    {
+      "id": "bad837e1d6bf4fac",
+      "title": "Apple's New (RED) AirPods Max 2 Now Available for $100 Off",
+      "description": "Apple launched the new line of (RED) products earlier this week, including a Silver AirPods Max 2 with (RED) detailing. On Amazon, you can now get this model for $449.00, down from $549.00, now the first major discount on this version of the AirPods Max 2.\r\n\r\nNote: MacRumors is an affiliate partner ",
+      "image": "https://images.macrumors.com/article-new/2026/12/airpods-max-2-red.jpeg",
+      "url": "https://www.macrumors.com/2026/12/04/red-airpods-max-2-100-off/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T17:36:00.000Z"
+    },
+    {
+      "id": "f4df7aeb3abb7099",
+      "title": "The MacRumors Show: Apple's New (RED) Products and Siri AI Problems",
+      "description": "On this week's episode of The MacRumors Show, we talk through Apple's new (RED) collection, our latest experiences with Siri AI, and the arrival of this year's \"Replay\" features.\r\n\r\nSubscribe to The MacRumors Show YouTube channel for more videos\n\r\n\r\nnew collection marks 20 years of its partnership w",
+      "url": "https://www.macrumors.com/2026/12/04/the-macrumors-show-new-red-products/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T17:17:41.000Z"
+    },
+    {
+      "id": "1e9049d0dce2fd99",
+      "title": "Disney+ App Now Optimized for iPhone Duo",
+      "description": "Disney+ is one of the more than 400,000 apps that are now optimized for the iPhone Duo, meaning the app fills the entire width of the device's two displays.\r\n\r\n\r\niPhone Duo optimization arrived with version 5.23.0 of the Disney+ app, released on Thursday.\r\n\r\nRelated Roundup: iPhone Duo\nTag: Disney P",
+      "image": "https://images.macrumors.com/article-new/2026/12/Disney-App-Now-Optimized-for-iPhone-Duo-Feature-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/04/disney-plus-app-now-optimized-for-iphone-duo/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-04T16:59:37.000Z"
     }
   ],
-  "lastUpdated": "2026-12-04T14:08:27.682Z",
+  "lastUpdated": "2026-12-05T00:18:49.179Z",
   "sources": [
     "TechCrunch",
     "The Verge",
