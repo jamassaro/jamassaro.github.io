@@ -1,297 +1,298 @@
 {
   "articles": [
     {
-      "id": "3c448482c37a866f",
-      "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
-      "description": "Anything is recommending that its app-building customers migrate to rival Replit.",
-      "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "id": "603fc90beae9576c",
+      "title": "The plummeting price of bitcoin has put Trump Media in a difficult spot",
+      "description": "TMTG borrowed $450 million from Coinbase and Blockchain.com earlier this year, backed by the company's bitcoin stockpile. Now, the price of Bitcoin has fallen far enough to trigger a margin call — essentially forcing TMTG to pay up.",
+      "url": "https://techcrunch.com/2026/12/07/the-plummeting-price-of-bitcoin-has-put-trump-media-in-a-difficult-spot/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-06T21:42:49.000Z"
+      "publishedAt": "2026-12-07T17:00:03.000Z"
     },
     {
-      "id": "5662a610c78b9179",
-      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
-      "description": "This was probably inevitable.",
-      "url": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "id": "e3a0d588a0a0fb87",
+      "title": "Reddit tightens teens’ access to chat, mature content, and more",
+      "description": "The social platform is disabling teens' access to public profiles and followers, and will now only allow teens to initiate chat requests and prevent them from receiving requests from other users.",
+      "url": "https://techcrunch.com/2026/12/07/reddit-tightens-teens-access-to-certain-features-and-mature-content/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-06T21:03:40.000Z"
+      "publishedAt": "2026-12-07T17:00:00.000Z"
     },
     {
-      "id": "b61f07b02e17abc5",
-      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
-      "description": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
-      "url": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T20:29:22.000Z"
-    },
-    {
-      "id": "181ea5248c0c9b68",
-      "title": "Apple could build an App Store for AI agents",
-      "description": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company m",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "id": "1963d202bf677028",
+      "title": "Reddit is now using age prediction globally",
+      "description": "Reddit is expanding restrictions on its platform for users it estimates are between 13 and 17 years old that block access to mature content, disable public profiles and followers, disable the option to turn off Safe Search, and restrict chat capabilities, among other things. The predictions are base",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK115_Reddit_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1051315/reddit-age-prediction-teen-restrictions",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-06T19:11:59.000Z"
+      "publishedAt": "2026-12-07T17:00:00.000Z"
     },
     {
-      "id": "459d7730f81ccfb4",
-      "title": "The uncredited father of the CD has died",
-      "description": "There’s some real gems in there. | Photo: Terrence O’Brien / The Verge\t\n\nJames T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process that could go back over digitally encode",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/DSCF1155-EDIT.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
-      "source": "The Verge",
+      "id": "f6b89396a3619a10",
+      "title": "Kindle books are getting their own version of a director’s commentary with ‘Author Notes’",
+      "description": "Colleen Hoover is among the authors embracing Kindle’s new Author Notes feature, which offers readers insights into their favorite books.",
+      "url": "https://techcrunch.com/2026/12/07/kindle-books-are-getting-their-own-version-of-a-directors-commentary-with-author-notes/",
+      "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-06T18:25:27.000Z"
+      "publishedAt": "2026-12-07T16:46:51.000Z"
     },
     {
-      "id": "81bda09ec1cff4e7",
-      "title": "AirPods Pro 3 Back in Stock at $149 All-Time Low Price, Plus AirPods 5 Hit $89",
-      "description": "AirPods Pro 3 returned to the all-time low holiday price of $149.00 today on Amazon, down from $249.00. This is the same great deal we tracked during Black Friday, and it's been a few days now since we've seen it stable at this low price on Amazon.\r\n\r\nNote: MacRumors is an affiliate partner with som",
-      "image": "https://images.macrumors.com/article-new/2026/12/airpods-holiday.jpeg",
-      "url": "https://www.macrumors.com/2026/12/06/airpods-pro-3-back-in-stock/",
+      "id": "a7d10d9eb72053b2",
+      "title": "iOS 27.3 upgrades dark mode with new feature I’ve been really loving",
+      "description": "iOS 27.3 is expected to launch very soon, adding lots of iPhone features including one of my personal favorites: Adaptive Dark Mode.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/ios-27-3-upgrades-dark-mode-with-new-feature-ive-been-really-loving/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T16:31:20.000Z"
+    },
+    {
+      "id": "241bb2291aa77d2c",
+      "title": "Best Buy Holiday Sale Introduces Big Savings on Apple Products, TVs, and More",
+      "description": "Best Buy this week has kicked off a new Holiday savings event, which includes notable discounts on a collection of Apple products like the AirPods Max 2, iPad Air, MacBook Neo, and more. This sale will last through Thursday, December 10.\r\n\r\nNote: MacRumors is an affiliate partner with some of these ",
+      "image": "https://images.macrumors.com/article-new/2023/11/best-buy-new-blue-holiday-2.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/best-buy-holiday-sale-2/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-06T17:52:00.000Z"
+      "publishedAt": "2026-12-07T16:29:13.000Z"
     },
     {
-      "id": "b6f5d8ae88f7257c",
-      "title": "Apple Working on New Material Following 'FineWoven' and 'TechWoven'",
-      "description": "In 2023, Apple stopped selling leather accessories and introduced a replacement material called \"FineWoven,\" but iPhone cases using this fabric were prone to scratches and stains. Apple went back to the drawing board and introduced a more durable \"TechWoven\" fabric a few years later, and now it is w",
-      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-pro-max-techwoven.jpeg",
-      "url": "https://www.macrumors.com/2026/12/06/apple-working-on-techwoven-replacement/",
+      "id": "3b016cfdf877f293",
+      "title": "Deals: AirPods Pro 3 $100 off, AirPods 5 $90, Magic Mouse $50, Trackpad all-time low, more",
+      "description": "The AirPods deals are soaring to kick off the week with AirPods Pro 3 back down at the wild $100 off and AirPods 5 at the $89 Amazon all-time low, but we are also still tracking the all-time low on new Silver (RED) AirPods Max 2 at $100 off. On top of that, there are still a few M5 MacBook Air confi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-AirPods-Silver-RED-MacBook-Magic.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/deals-airpods-pro-3-airpods-5-magic-mouse-trackpad/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T16:28:04.000Z"
+    },
+    {
+      "id": "37c08cf0ba20f31a",
+      "title": "Apple Investigating Display Flickering Sensitivity on New MacBook Pro",
+      "description": "Last month, we reported that some owners of Apple's new MacBook Pro with the PROLED XDR display said they were experiencing eye strain, headaches, and/or dizziness when using the laptop, and the company is apparently investigating the issue.\r\n\r\n\r\nA few customers in the MacRumors Forums mentioned rec",
+      "image": "https://images.macrumors.com/article-new/2026/10/MacBook-Pro-PROLED-XDR-Display.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/apple-investigating-macbook-proled-pwm-sensitivity/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-06T17:49:42.000Z"
+      "publishedAt": "2026-12-07T16:22:58.000Z"
     },
     {
-      "id": "031a8c5dcaefee5c",
-      "title": "TechCrunch Mobility: Motional CEO on Zoox, AI, and Hyundai’s role in scaling robotaxis",
-      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "url": "https://techcrunch.com/2026/12/06/techcrunch-mobility-motional-ceo-on-zoox-ai-and-hyundais-role-in-scaling-robotaxis/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T17:05:00.000Z"
-    },
-    {
-      "id": "da9bc6ca33dfc478",
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "description": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T16:32:36.000Z"
-    },
-    {
-      "id": "014f69633e9e7a62",
-      "title": "YouTube is demonetizing AI music",
-      "description": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully AI-generated music from their royalty pools. It's also launching a new likeness detection tool for flagging AI imitators th",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T16:21:15.000Z"
-    },
-    {
-      "id": "3af5d1867690eda4",
-      "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
-      "description": "Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.",
-      "url": "https://techcrunch.com/2026/12/06/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T16:00:00.000Z"
-    },
-    {
-      "id": "9ea9f95785553dea",
-      "title": "Apple developing new fake leather material to replace TechWoven: report",
-      "description": "Bloomberg’s Mark Gurman today reports that Apple is developing a new material to potentially replace its current lineup of TechWoven iPhone cases and other accessories.\nThe new fake leather material is based on mycelium; fungal fibers found in mushrooms. This material apparently can be made to be a ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Apple-TechWoven-iPhone-18-Pro.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/06/techwoven-apple-cases-iphone/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-06T15:21:36.000Z"
-    },
-    {
-      "id": "6ad434cb4e5a9e13",
-      "title": "Apple Watch Series 12 Returns to Black Friday Lows at $100 Off",
-      "description": "Amazon's big $100 Black Friday discounts on the Apple Watch Series 12 have returned today, with prices starting at $299.00 for the 42mm GPS device, down from $399.00. All of these models have guaranteed Christmas delivery, with many available for same-day shipping in select locations.\r\n\r\nNote: MacRu",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-red.jpeg",
-      "url": "https://www.macrumors.com/2026/12/06/apple-watch-12-black-friday/",
+      "id": "eb631a203bc2f6dd",
+      "title": "Apple Welcomes UK Ruling Rejecting $700 Million Demand",
+      "description": "Apple has welcomed a UK court decision rejecting Powermat's request for a roughly $700 million upfront payment in a dispute over wireless charging patents.\r\n\r\n\r\nThe case concerns Qi, the technology that lets iPhones and other devices charge on compatible wireless charging pads. Powermat owns patents",
+      "image": "https://images.macrumors.com/article-new/2023/11/Apple-Logo-16x9.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/apple-welcomes-ruling-rejecting-demand/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-06T15:01:00.000Z"
+      "publishedAt": "2026-12-07T16:16:18.000Z"
     },
     {
-      "id": "97a27ebd3d33143c",
-      "title": "Apple Watch SE 3 vs Series 12: Which should you buy this holiday season?",
-      "description": "The holiday shopping season is here, and Apple Watch is always a popular gift. Apple’s lineup includes the affordable Apple Watch SE 3 and the more advanced Apple Watch Series 12.\nHere’s how those two Apple Watch models stack up…\nApple Watch SE 3 GPS 40mm: from $199 (Reg. $249)\nApple Watch SE 3 GPS ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-watch-holiday-red.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/06/apple-watch-se-3-vs-series-12-which-should-you-buy-this-holiday-season/",
+      "id": "aa83ce684c78b758",
+      "title": "Meta’s Muse AI agent expands to the EU following US Charm hardware release",
+      "description": "Meta is bringing its Muse personal AI agent to the European Union today. The expansion follows Muse’s U.S. debut in September, when Meta launched the service to handle tasks on your behalf.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/07/metas-muse-ai-agent-expands-to-the-eu-following-us-charm-hardware-release/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-06T14:17:15.000Z"
+      "publishedAt": "2026-12-07T16:14:57.000Z"
     },
     {
-      "id": "c929bbedccb42f50",
-      "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-      "description": "Linux is a wide open playground. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nFrom the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows 11. Windows is fine, and still ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268894_Framework_Laptop_12_2026_Fedora_Linux_ADiBenedetto_0026.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+      "id": "dba71de9dc131689",
+      "title": "The Light Phone is getting its own kind of app store",
+      "description": "A new radio tool on the Light Phone III. | Image: Light\t\n\nLight, the company behind the minimalist Light Phone, is officially launching its new app store-like Tool Library that lets users add more capabilities to their devices for free. The hub offers more than 40 open-source tools built on LightOS,",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Radio.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1051256/light-phone-app-store-tool-library",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-06T14:00:00.000Z"
+      "publishedAt": "2026-12-07T16:00:00.000Z"
     },
     {
-      "id": "19642c4816281b75",
-      "title": "AirPods Pro 3 return to $149 ($100 off), AirPods 5 drop even lower to $89",
-      "description": "The Black Friday deals on AirPods aren’t slowing down. Today, AirPods Pro 3 have returned to their all-time low pricing at $149, an incredible $100 off their usual price. Meanwhile, after dropping below $100 for the first time ever a few days ago, AirPods 5 are now down to $89.\nWe recommend acting q",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/airpods-5-vs-airpods-pro-holiday.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/06/airpods-pro-airpods-5-deals-selling-out/",
-      "source": "9to5Mac",
+      "id": "f9d3b8e0a840c292",
+      "title": "Little Snitch 7 Brings Optional AI Assistant to Mac Firewall Utility",
+      "description": "Austrian developer Objective Development has announced Little Snitch 7, the latest evolution of its popular firewall and network monitoring utility on the Mac. Whenever an app attempts to connect to a server on the internet, Little Snitch shows a connection alert, allowing you to decide whether to a",
+      "image": "https://images.macrumors.com/article-new/2026/12/little-snitch-7-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/little-snitch-7-released-ai-assistant/",
+      "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-06T13:47:06.000Z"
+      "publishedAt": "2026-12-07T15:57:07.000Z"
     },
     {
-      "id": "aaab3d9339f76e13",
-      "title": "There are too many yearly app recaps",
-      "description": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes at 8AM ET. Opt in for The Stepback here.\nHow it started\nAlthough many people associate year-end app recaps with",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268890_The_Stepback-_Year_in_reviews_are_getting_out_of_control_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-06T13:00:00.000Z"
-    },
-    {
-      "id": "dace38bdea1c9b76",
-      "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-      "description": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists, including residents like DJ Haram, have spoken out against Pioneer Works. And it was forced to cancel its Press Play li",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-05T22:46:47.000Z"
-    },
-    {
-      "id": "1a500c4dbf325141",
-      "title": "Yo, one of the most pointless apps ever, is back",
-      "description": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\" - and then they could send one back. That was it. It eventually added some actual features, but that wasn't enough",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-05-at-3.52.37-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-05T20:55:57.000Z"
-    },
-    {
-      "id": "5c666c7c12493c67",
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "description": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another live match with the loadout you had from your previous one. When you show up in the new match, there will be a shoc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/videoframe_67633.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-05T20:33:04.000Z"
-    },
-    {
-      "id": "52de93cc3b78f620",
-      "title": "Indie App Spotlight: ‘Streamlined’ adds the missing widgets you’d like to see on iPhone",
-      "description": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact.\nWidgets have been around on the iPhone for quite some time, allowing users to customize their home screen ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Product-Spread-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/05/indie-app-spotlight-streamlined-adds-the-missing-widgets-youd-like-to-see-on-iphone/",
-      "source": "9to5Mac",
+      "id": "4ba21e204c3f038c",
+      "title": "Apple Home Collection: Three More Accessories Now Available to Order",
+      "description": "As noted in the MacRumors Forums, three more HomeView-compatible smart home accessories in the Apple Home Collection are now available to order: the LG Temperature Sensor ($39.95), LG Smart Thermostat ($199.95), and LG Floodlight Cam ($399.95). \r\n\r\nLG Indoor Cam ($199.95), LG Outdoor Cam ($299.95), ",
+      "image": "https://images.macrumors.com/article-new/2026/10/apple-home-collection-feature2.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/apple-home-collection-orders-expand/",
+      "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-05T20:30:00.000Z"
+      "publishedAt": "2026-12-07T15:48:22.000Z"
     },
     {
-      "id": "1aa952b1a300faac",
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "description": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "id": "724f38a64eda24de",
+      "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+      "description": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-05T20:22:40.000Z"
+      "publishedAt": "2026-12-07T15:47:33.000Z"
     },
     {
-      "id": "5d70eef1e321724b",
-      "title": "HomeView is great, but its widgets have room for improvement",
-      "description": "Apple released the HomeView last month, its first smart home display. I’ve been using mine for a handful of weeks, though admittedly I’m not an avid smart home user. For that reason, I’ve been moreso using it as a ambient display, digital photo frame, occasional FaceTime machine, and smart speaker. ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04430-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/05/homeview-modular-face-widget-suggestions/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-05T20:06:09.000Z"
-    },
-    {
-      "id": "27c75c7988f9ae4b",
-      "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
-      "description": "OpenAI and Anthropic released a joint statement saying they had separately identified weaknesses in the cryptography that underlies internet security. These flaws are baked into the mathematics of our current cryptographic systems. The companies say they immediately disclosed these weaknesses to the",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+      "id": "558f25607e18420c",
+      "title": "The $3.5 trillion SpaceX-Tesla megamerger is dead before it even really started",
+      "description": "The largest corporate merger in history is officially DOA. In a filing today with the Securities and Exchange Commission, Tesla and SpaceX confirmed that their special committees failed to agree on terms and have formally ended their talks. \nIt was a strangely anticlimactic end to a potential blockb",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1963530397.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/transportation/1051196/tesla-spacex-merger-ends-elon-musk-conflict",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-05T19:49:32.000Z"
+      "publishedAt": "2026-12-07T15:44:09.000Z"
     },
     {
-      "id": "8c260db743c202d3",
-      "title": "Apple just wrapped up an immense 2026, here’s what’s coming early next year",
-      "description": "Apple delivered a jam-packed product lineup this year. Between iPhone Duo, PROLED XDR MacBook Pros, HomeView, MacBook Neo, and so much more, it was an exciting time to be an Apple enthusiast. Despite all of those releases, there’s even more in the pipeline for the first few months of 2027 – and thos",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-iphone-duo-introduction.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/05/these-apple-products-are-coming-early-next-year/",
+      "id": "e70a7ce1db7e97fb",
+      "title": "iPhone 20 Pro Rumored to Get Major Durability Improvements",
+      "description": "Apple's 20th-anniversary iPhone could be over 30% more rigid thanks to the use of 3D-printed titanium, according to a new rumor.\r\n\r\n\r\nIn a post on Weibo shared on December 6, the leaker known as \"Fixed Focus Digital\" claimed that preliminary data points to an increase in rigidity of over 30% for the",
+      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/iphone-20-pro-durability-improvements/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T15:43:01.000Z"
+    },
+    {
+      "id": "9e489d6b8862bf4e",
+      "title": "Next year’s iPhone Pro adding titanium with two benefits, per leak",
+      "description": "Rumors indicate next year’s iPhone Pro models will incorporate titanium into the special 20th anniversary design, and a new leak reveals two key benefits.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/09/Titanium-iPhone-15-Pro.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/next-years-iphone-pro-adding-titanium-with-two-benefits-per-leak/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-05T18:53:27.000Z"
+      "publishedAt": "2026-12-07T15:35:30.000Z"
     },
     {
-      "id": "73531127a4bca466",
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "description": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "source": "TechCrunch",
+      "id": "07afb80db7a607a3",
+      "title": "Sonos Black Friday Encore Sale Takes Up to 25% Off Speakers, Soundbars, and More",
+      "description": "Sonos recently kicked off a Black Friday encore sale, with up to 25 percent off select products through December 10. This event includes savings on speakers, soundbars, headphones, subwoofers, and many more of the best Sonos audio accessories, many of which match their Black Friday low prices.\r\n\r\nNo",
+      "image": "https://images.macrumors.com/article-new/2025/12/sonos-glitter.jpeg",
+      "url": "https://www.macrumors.com/2026/12/07/sonos-black-friday-encore/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T15:27:56.000Z"
+    },
+    {
+      "id": "623f1e7c9a628023",
+      "title": "Apple and Sony’s latest noise-canceling earbuds have never been cheaper",
+      "description": "If all you were hoping to save big on during Black Friday was a set of great wireless earbuds, there were some great deals. Apple’s AirPods Pro 3 were one of the stars of the event, selling at multiple retailers for $149 ($100 off), marking their biggest discount yet. While that deal had a weeklong ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/airpodssony.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1051213/apple-airpods-pro-3-sony-wf1000xm6-pixelsnap-deal-sale",
+      "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-05T18:51:03.000Z"
+      "publishedAt": "2026-12-07T15:20:46.000Z"
     },
     {
-      "id": "4185ae6b0400ec4d",
-      "title": "Security Bite Podcast: Mac’s biggest privacy change in years, explained",
-      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "url": "https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/",
+      "id": "2122fc687f102739",
+      "title": "Apple's First New Products of 2027 Rumored",
+      "description": "In his Power On newsletter over the weekend, Bloomberg's Mark Gurman said he expects Apple's first new products in 2027 to be an iPhone 18e, iPhone 18, updated entry-level iPad, new MacBook Neo, and updated MacBook Air models. Last month, he reported that Apple planned to introduce these devices aro",
+      "image": "https://images.macrumors.com/article-new/2024/10/imac-video-apple-feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/apples-first-new-products-of-2027-rumored/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T15:18:25.000Z"
+    },
+    {
+      "id": "32fd53b1ea8f7d33",
+      "title": "Apple might add this iPhone Duo feature to more devices, leak says",
+      "description": "One of the many unique things about iPhone Duo is that you can instantly unlock it with your Apple Watch. According to a new leak, Apple has tested expanding this capability to iPhone models that have Face ID. Here’s how it could work.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-round-2-03.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/iphone-duo-apple-watch-unlock-more-iphones/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-05T18:00:48.000Z"
+      "publishedAt": "2026-12-07T14:43:58.000Z"
     },
     {
-      "id": "2839f4780e5e1626",
-      "title": "XGIMI Elfin Flip 4K projector review: Impressive  picture quality in a compact package",
-      "description": "The Elfin Flip 4K is cheaper than most 4K triple-laser projectors, which I think makes it a great option for those just getting started with laser projectors.",
-      "url": "https://techcrunch.com/2026/12/05/xgimi-elfin-flip-4k-projector-review-impressive-picture-quality-in-a-compact-package/",
+      "id": "75068645a24cce35",
+      "title": "The New York Times is acquiring Letterboxd for $330M",
+      "description": "Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-05T17:00:00.000Z"
+      "publishedAt": "2026-12-07T14:35:25.000Z"
     },
     {
-      "id": "61514c7336400649",
-      "title": "Data brokers are selling your family’s details to scammers. Here’s how to stop it",
-      "description": "more…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/16_9_holiday_newsletter_4.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/05/data-brokers-selling-family-details-scammers-incogni/",
+      "id": "0a153de5c6255532",
+      "title": "DoorDash data breach leaks over 273M users’ addresses",
+      "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
+      "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-07T14:33:53.000Z"
+    },
+    {
+      "id": "56c39fe0acd79b4d",
+      "title": "Apple launches new way to buy iPhone with ‘Managed Financing’",
+      "description": "Today Apple revealed that it’s rolling out a new way to buy an iPhone in some countries and regions via ‘Managed Financing.’ Here’s how it works.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/iphone-18-pro-glacier-home-screen-ios-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/apple-launches-new-way-to-buy-iphone-with-managed-financing/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-05T17:00:00.000Z"
+      "publishedAt": "2026-12-07T14:28:41.000Z"
     },
     {
-      "id": "98dcf41480a89dd2",
-      "title": "Jensen Huang does not recall",
-      "description": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "id": "758d74ae37bbe52c",
+      "title": "Apple's SF Symbols App Can Find Icons From Your Sketches",
+      "description": "The latest beta of Apple's SF Symbols lets developers find icons by sketching what they are looking for.\r\n\r\n\r\nThe feature provides a small drawing canvas for users to sketch an outline to find similar icons in the collection of icons, offering an alternative to searching by text or browsing categori",
+      "image": "https://images.macrumors.com/article-new/2026/12/draw-sf-symbols.jpg",
+      "url": "https://www.macrumors.com/2026/12/07/sf-symbols-can-find-icons-from-sketches/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T14:21:12.000Z"
+    },
+    {
+      "id": "f62a3493476e8359",
+      "title": "LG’s battery business resumes partial production after cyberattack",
+      "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
+      "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-05T16:45:11.000Z"
+      "publishedAt": "2026-12-07T14:18:44.000Z"
+    },
+    {
+      "id": "7ad295ecde790a47",
+      "title": "Apple to launch eight new products in the first half of 2027, report says",
+      "description": "The last few months have been an incredibly busy time in the Apple world, and it looks like things aren’t slowing down. A new report says Apple will launch eight new products in the first half of 2027. Here’s the full list. \nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/john-ternus-macbook-pro-proled-xdr-keynote.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/07/new-apple-products-launching-early-next-year/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-07T14:09:25.000Z"
+    },
+    {
+      "id": "dcd8e814fb689139",
+      "title": "Tesla, SpaceX call off merger over disagreements on valuation",
+      "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-07T14:09:15.000Z"
+    },
+    {
+      "id": "186cd92ea149f621",
+      "title": "Cohere updates its open-source transcription model, launches a nano version",
+      "description": "Cohere's Transcription model has a mode to clean speech, which is suitable for dictation",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-07T14:00:00.000Z"
+    },
+    {
+      "id": "def2052be9a1ae9f",
+      "title": "The New York Times is buying Letterboxd for $330 million",
+      "description": "The New York Times is acquiring Letterboxd, the social platform where you can track and talk about the films you've watched, for $330 million. Under the deal, Letterboxd will remain free to access, while offering the same subscription options.\nThe NYT says Letterboxd will continue operating as a sta",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-07-at-8.36.57-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/entertainment/1051175/new-york-times-letterboxd-acquisition",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-07T13:38:39.000Z"
     }
   ],
-  "lastUpdated": "2026-12-06T23:42:45.210Z",
+  "lastUpdated": "2026-12-07T17:40:54.326Z",
   "sources": [
     "TechCrunch",
     "The Verge",
