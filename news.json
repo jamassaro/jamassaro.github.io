@@ -1,300 +1,299 @@
 {
   "articles": [
     {
-      "id": "d54904053274ad25",
-      "title": "Apple Adds App Replacement Option That Could Help EU Browser Makers",
-      "description": "With iOS 27.2 and iPadOS 27.2, Apple added an App Replacement option that will let developers move their existing users to a new replacement app with the same purpose and function. The new app will take over the original app's icon and Home Screen position, with users able to keep their data and set",
-      "image": "https://images.macrumors.com/article-new/2026/05/Apple-Developer-Feature-Redux.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/apple-app-replacement-feature/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T23:33:26.000Z"
-    },
-    {
-      "id": "d5be1f02c393f0d2",
-      "title": "States sue to block rule that would allow sports betting on prediction markets",
-      "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others cla",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+      "id": "82d1f672365a081e",
+      "title": "Sky blue is the future of LG’s RGB LED TVs",
+      "description": "This image LG shared is labeled “AI-generated,” but it’s unclear if that referred only to the picture on the TV or to the entire photo. | Image: LG\t\n\nLG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LG-Quad-Color-Micro-RGB-AI_main.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T23:29:12.000Z"
+      "publishedAt": "2026-12-16T01:00:00.000Z"
     },
     {
-      "id": "ad1803f0fc27e0bc",
-      "title": "Claude Can Now Build Custom Home Screen Widgets for iPhone and iPad",
-      "description": "Anthropic's Claude now supports building custom widgets for the iPhone or iPad Home Screen with natural language requests.\r\n\r\n\n\r\nAnthropic says users can ask Claude what they want to see and give instructions on how it should look. Claude can get details from a connected app and display the resultin",
-      "url": "https://www.macrumors.com/2026/12/14/claude-custom-home-screen-widgets-iphone/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T23:17:49.000Z"
-    },
-    {
-      "id": "dcea7794b3f283a6",
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
-      "description": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+      "id": "c65b09a8be4087a9",
+      "title": "Three former Sequoia investors raise $335M to make 20 bets on Indian founders",
+      "description": "The venture firm aims to back Indian founders with initial checks ranging from $5 million to $30 million.",
+      "url": "https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T23:13:28.000Z"
+      "publishedAt": "2026-12-16T00:30:00.000Z"
     },
     {
-      "id": "c7ce93ed952c1117",
-      "title": "Safari in iOS 27.3 Can Tell Websites Not to Sell Your Data",
-      "description": "Apple added a new Global Privacy Control option to Safari in iOS 27.3, iPadOS 27.3, macOS 27.3, and visionOS 27.3.\r\n\r\n\r\nWhen the setting is turned on, Safari tells every website you visit not to sell or share your data, and it's supposed to prevent you from having to opt out of sharing personal info",
-      "image": "https://images.macrumors.com/article-new/2026/12/global-privacy-control.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/ios-27-3-global-privacy-control/",
+      "id": "2ea98e4873a5671f",
+      "title": "Cash cow? Halter’s smart collars now have it valued at $5.3B",
+      "description": "Investors have fled agtech for years, but they're apparently still happy to bet on the cow.",
+      "url": "https://techcrunch.com/2026/12/15/cash-cow-halters-smart-collars-now-have-it-valued-at-5-3b/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T00:28:40.000Z"
+    },
+    {
+      "id": "bb02e5bde17d88f2",
+      "title": "Everything New in iOS 27.4 Beta 1",
+      "description": "After releasing iOS 27.3, Apple wasted no time moving on to the next beta. iOS 27.4 is now available for developers. iOS updates that are tested starting in December are often smaller in scale with mostly under-the-hood changes, and iOS 27.4 is no exception.\r\n\r\n\r\nSafari Image Search\n\r\nSafari has a n",
+      "image": "https://images.macrumors.com/article-new/2026/09/iOS-27.4-Next-to-iPhone.jpg",
+      "url": "https://www.macrumors.com/guide/ios-27-4-beta-features/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T22:50:55.000Z"
+      "publishedAt": "2026-12-16T00:25:10.000Z"
     },
     {
-      "id": "ea5bed8fd89ad546",
-      "title": "Apple TV announces new psychological thriller starring and directed by Idris Elba",
-      "description": "Apple Original Films today announced “Bola,” a new psychological thriller that will be hitting theaters ahead of its global streaming debut in February. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bola.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/apple-tv-announces-new-psychological-thriller-starring-and-directed-by-idris-elba/",
+      "id": "e1f61226749dfde2",
+      "title": "Gemini's Mac Computer Use Feature is Now Free",
+      "description": "Google today said it is expanding computer use in the Gemini Mac app to free plans, which means a subscription is no longer required to use the feature.\r\n\r\n\r\nGoogle says users can ask Gemini to handle repetitive work across local files, desktop apps, and the web.\r\nEverything runs in its own virtual ",
+      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+      "url": "https://www.macrumors.com/2026/12/15/gemini-mac-computer-use-free/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T00:04:58.000Z"
+    },
+    {
+      "id": "ba47d52a952b327f",
+      "title": "This clever workaround lets ChatGPT’s Skydive interact with your iPhone",
+      "description": "While ChatGPT’s new agentic computer operator only works on the Mac, there is a workaround that allows it to control your iPhone as well. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/openai-skydive.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/this-clever-workaround-lets-chatgpts-skydive-interact-with-your-iphone/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T22:49:57.000Z"
+      "publishedAt": "2026-12-15T23:54:49.000Z"
     },
     {
-      "id": "195df04a33c3d61f",
-      "title": "In SCOTUS reply, Apple argues Epic injunction never barred its 27% commission",
-      "description": "Apple today filed its reply brief with the Supreme Court as part of its attempt to overturn a civil contempt ruling in its fight against Epic Games. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/in-scotus-reply-apple-argues-epic-injunction-never-barred-its-27-commission/",
+      "id": "073f9305db72af2b",
+      "title": "Allstate finally admits massive tech outage was caused by AI-driven cyberattacks",
+      "description": "The insurance giant says it's still investigating the scope and impact of the incident but insists that it doesn't expect a material financial impact.",
+      "url": "https://techcrunch.com/2026/12/15/allstate-finally-admits-massive-tech-outage-was-caused-by-ai-driven-cyberattacks/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-15T23:48:41.000Z"
+    },
+    {
+      "id": "604a537c8e4575d7",
+      "title": "9to5Mac Daily: December 15, 2026 – iOS 27.3 now available, here’s what’s new",
+      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/daily-december-15-2026/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T22:29:32.000Z"
+      "publishedAt": "2026-12-15T23:45:38.000Z"
     },
     {
-      "id": "b28e7b5c5f3c4b1b",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
-      "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston.\nThe inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+      "id": "2452b0fbb3273853",
+      "title": "Goodfire, one of OpenAI’s safety auditors,  raises $200M at $2.1B valuation",
+      "description": "Goodfire, launched in 2024, was one  of a handful just hired by OpenAI to help it better understand (and control) the powerful models that it creates.",
+      "url": "https://techcrunch.com/2026/12/15/goodfire-one-of-openais-safety-auditors-raises-200m-at-2-1b-valuation/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "id": "26221e8a00f06f32",
+      "title": "Magic Keyboard, Mouse, and Trackpad get new firmware updates",
+      "description": "In addition to releasing the first developer betas of iOS 27.4 and its counterparts, Apple also rolled out firmware updates to several Mac accessories. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-Magic-Keyboard-Mouse-Trackpad.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/magic-keyboard-mouse-and-trackpad-get-new-firmware-updates/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T22:44:13.000Z"
+    },
+    {
+      "id": "e5bacdb6f6adcf5c",
+      "title": "New Firmware Available for Magic Keyboard, Mouse, and Trackpad",
+      "description": "Apple today released new firmware for several of its \"Magic\" accessories for the Mac, including the Magic Mouse, Magic Keyboard, and Magic Trackpad.\r\n\r\n\r\nHere's the full list:\r\n\r\n \t\nMagic Mouse (USB-C)\n\r\n \t\nMagic Trackpad (USB-C)\n\r\n \t\nMagic Keyboard (USB-C)\n\r\n \t\nMagic Keyboard (2nd generation)\n\r\n \t\n",
+      "image": "https://images.macrumors.com/article-new/2024/12/magic-mouse-pink.jpg",
+      "url": "https://www.macrumors.com/2026/12/15/magic-accessories-new-firmware/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T22:21:27.000Z"
+    },
+    {
+      "id": "87d02e8f8b89d964",
+      "title": "Frustrated Researcher Shares iOS Exploit Apple Hasn't Fixed",
+      "description": "Security researcher \"lostfnm\" recently shared a new zero-day vulnerability after a report to Apple stalled.\r\n\r\n\r\nThe vulnerability, dubbed hotd0g, is described as a sandbox escape affecting iOS 15 to iOS 27.3. A \"sandbox\" is how Apple walls off apps from one another, so a sandbox escape is when an a",
+      "image": "https://images.macrumors.com/article-new/2023/05/bug-security-vulnerability-issue-fix-larry.jpg",
+      "url": "https://www.macrumors.com/2026/12/15/ios-zero-day-exploit-shared/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T22:04:52.000Z"
+    },
+    {
+      "id": "e3322ba5ad428b67",
+      "title": "Spotify expands Audiobooks+ with unlimited listening catalog, new plans",
+      "description": "After expanding access to audiobooks to 180 markets a few weeks ago, Spotify today announced a series of updates to its Audiobooks+ add-on, including new subscription options and a catalog of 10,000 titles available without listening limits. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/spotify-audiobooks-2.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T21:50:11.000Z"
+    },
+    {
+      "id": "425a99fa9dffce3a",
+      "title": "Gemini’s computer use is now free on Mac",
+      "description": "Google says you can have Gemini handle tedious or repetitive tasks on your desktop now that computer use is available for free in the macOS Gemini app. It works in a background window, with a live preview you can watch from your chat, for things like \"pulling specs from a PDF to fill out web forms a",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/Gemini-for-MacOS.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T22:00:00.000Z"
+      "publishedAt": "2026-12-15T21:45:14.000Z"
     },
     {
-      "id": "5639e653e8685586",
-      "title": "Gemini for iPhone Gets an Agent That Shops, Calls Businesses, and More",
-      "description": "Google today added agentic capabilities to its Gemini iOS app, introducing an agent that it says is \"personal, proactive, and powerful\" for getting more done. Like OpenAI Dots, Claude Duet, and Meta's Muse, Gemini's agent works through a single conversation and completes tasks in the background on a",
-      "image": "https://images.macrumors.com/article-new/2024/03/google-gemini.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/gemini-ios-agent/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T21:55:28.000Z"
+      "id": "9b8d95c93ae01ea4",
+      "title": "Nvidia is latest to challenge Jev with its first open weight decision model",
+      "description": "While much of the world is still pondering the Nvidia CEO's fall from grace, its employees remain working away, shipping products, including its first decision model.",
+      "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-15T21:34:10.000Z"
     },
     {
-      "id": "6dca1fdee9426200",
-      "title": "iOS 27.3 just upgraded iPhone Duo with three new features",
-      "description": "iOS 27.3 just launched with several exciting changes for iPhone Duo, here’s what’s new for Apple’s foldable model.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/10/iphone-duo-18.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/iphone-duo-upgraded-three-new-features-in-ios-27-3/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T21:18:16.000Z"
-    },
-    {
-      "id": "5cf5164d534aa67e",
-      "title": "Xcode 27.3 adds GitHub Copilot support, expands agentic coding tools and skills, more",
-      "description": "Apple today released Xcode 27.3 with multiple new features, chief among them an expansion of its built-in coding assistant to support GitHub Copilot, alongside new capabilities for AI coding agents. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/xcode.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/14/xcode-27-3-adds-github-copilot-to-its-built-in-coding-assistant/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T21:02:11.000Z"
-    },
-    {
-      "id": "df273980c4bf33ff",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "description": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive.\nThere were plans in 2022, during the Biden adm",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+      "id": "7af9cda4cf90e497",
+      "title": "The New York Times reaches AI licensing deal with Google",
+      "description": "The New York Times has struck an AI content licensing deal with Google, the publisher announced on Tuesday. Under the multiyear agreement, Google can train its AI models on the NYT's articles, as well as include summaries and excerpts of them across its AI products, according to TheWrap.\nThis marks ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2257008161.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1056950/nyt-google-ai-licensing-deal",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T20:48:44.000Z"
+      "publishedAt": "2026-12-15T21:09:49.000Z"
     },
     {
-      "id": "b360d680b4dfc9b0",
-      "title": "Perplexity raises at $35 billion valuation with participation from Nvidia",
-      "description": "Perplexity's pivot to enterprise AI is working.",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "id": "061d3139392d2776",
+      "title": "You can now doodle your way through Apple’s SF Symbols library",
+      "description": "While SF Symbols is a great resource for developers, finding the right icon among its nearly 7,500 options can get a bit tricky. With that in mind, Apple has introduced a few fun new ways to search the library.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/sf-symbols-doodle.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/you-can-now-doodle-your-way-through-apples-sf-symbols-library/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T20:58:28.000Z"
+    },
+    {
+      "id": "07aff03e38b4d6e5",
+      "title": "iOS 27.3 gives Apple Notes a powerful new advantage",
+      "description": "There’s no shortage of note-taking apps on the App Store, but Apple Notes has long been my favorite, and in iOS 27.3 it gains a new advantage: extensive app controls via Siri AI.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/notes-app-icon-ios-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/apple-notes-adds-a-powerful-new-advantage-in-ios-27-3/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T20:52:43.000Z"
+    },
+    {
+      "id": "3cd4019a0f8aec9e",
+      "title": "A new kind of cyberattack is targeting coding agents",
+      "description": "The virus works by altering a targets’ configuration files, which are read every time an AI agent begins a session.",
+      "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T20:41:52.000Z"
+      "publishedAt": "2026-12-15T20:49:47.000Z"
     },
     {
-      "id": "4f4a535e5134f192",
-      "title": "New study reveals how active Apple Watch users really are",
-      "description": "Apple today announced an upcoming Fitness+ program for GLP-1 users, in a press release that also included a few interesting findings about Apple Watch users’ exercise habits. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/08/iphone-fitness-app-ios-17.jpg?quality=82&#038;strip=all&#038;w=1500",
-      "url": "https://9to5mac.com/2026/12/14/new-study-reveals-how-active-apple-watch-users-really-are/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T20:41:29.000Z"
-    },
-    {
-      "id": "ceadb1b680c281dd",
-      "title": "iOS 27.3 gives Shortcuts app these new and improved features",
-      "description": "Apple released iOS 27.3 today for all users, and the update introduces a handful of new and improved features for the Shortcuts app. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/shortcuts-app-icon-ios-27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-3-gives-shortcuts-app-these-new-and-improved-features/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T20:36:13.000Z"
-    },
-    {
-      "id": "41bd63ac172e1e97",
-      "title": "Type Up to 200 Words Per Minute With the Nintype 2 Keyboard for iOS",
-      "description": "Alternative keyboards aren't as popular as they have been in the past, but Nintype, an iPhone keyboard that was popular a decade ago, is making a comeback.\r\n\r\n\r\nLike the original, Nintype 2 combines taps, quick swipes, and shortcuts with a two-thumb slide keyboard to speed up typing on the iPhone an",
-      "image": "https://images.macrumors.com/article-new/2026/12/nintype-2.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/nintype-2-keyboard-app/",
+      "id": "b6c651f631dc3dd2",
+      "title": "Apple Shares Holiday Shipping Deadlines",
+      "description": "Apple today updated its website to give holiday shipping deadlines in the United States and other countries. U.S. users need to order by December 22 for free delivery of in-stock items by December 24.\r\n\r\n\r\nDates vary based on country, and the information can be found on Apple's store website for eac",
+      "image": "https://images.macrumors.com/article-new/2026/11/hero_holiday_2026_yellow_feature-1.jpg",
+      "url": "https://www.macrumors.com/2026/12/15/apple-shares-holiday-shipping-deadlines/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T20:20:42.000Z"
+      "publishedAt": "2026-12-15T20:44:01.000Z"
     },
     {
-      "id": "86cf4b3d4af72fa7",
-      "title": "WhatsApp is getting a useful new calendar integration on iOS",
-      "description": "Users who rely on WhatsApp for work-related calls will soon be able to schedule them directly from select calendar platforms. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/whatsapp-is-getting-a-useful-new-calendar-integration-on-ios/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T20:06:02.000Z"
-    },
-    {
-      "id": "500e784934d2c937",
-      "title": "iOS 27.3 has fixes for 100+ security issues on iPhone, details here",
-      "description": "Apple released iOS 27.3 today with many new features for iPhone, but also a huge list of security fixes. Here’s what’s fixed in iOS 27.3.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-3-security-lock.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/ios-27-3-has-fixes-for-100-security-issues-on-iphone-details-here/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T20:00:30.000Z"
-    },
-    {
-      "id": "90e3c046dfd88093",
-      "title": "One label is about to change how you shop online",
-      "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in. \nNow, the FCC is doing something dramatic that could change which products you see ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+      "id": "7823987d523948f9",
+      "title": "Skylight’s latest smart calendars have returned to their best price of the year",
+      "description": "You can mount the 15-inch Skylight Calendar on a wall or prop it up on a kitchen counter, like so. | Image: Skylight\t\n\nWhether you’re looking for a practical last-minute gift or hoping to bring a little more order to your own life in 2027, the Skylight Calendar 2 could come in handy. Fortunately, th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Skylight_Calendar_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T19:41:50.000Z"
+      "publishedAt": "2026-12-15T20:30:00.000Z"
     },
     {
-      "id": "a9ac044606c92d18",
-      "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
-      "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
-      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "id": "b8442964f3eb07c5",
+      "title": "Will a cuter robot get physical AI into homes faster?",
+      "description": "Tuesday Labs is betting that a cute and relatable robot will get into homes faster than something that looks like the Terminator.",
+      "url": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T19:38:11.000Z"
+      "publishedAt": "2026-12-15T20:28:45.000Z"
     },
     {
-      "id": "0523c2a226e6a583",
-      "title": "OpenAI launches Skydive, a new way to control your Mac by voice with ChatGPT",
-      "description": "Following this morning’s “Dive in” teaser, OpenAI has unveiled Skydive, a new feature in ChatGPT for Mac. OpenAI says Skydive can often get to work before you’ve even finished telling it what to do.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-chatgpt-openai.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/14/openai-launches-skydive-a-new-way-to-control-your-mac-by-voice-with-chatgpt/",
+      "id": "acd410b6c93989c2",
+      "title": "Anthropic launches Explore for sharing Claude creations, claim your username [U]",
+      "description": "Updated with expanded username eligibility details below on December 15.\nAnthropic today introduced Explore, a new page for finding tools other people have made with Claude. The idea is to help teams reuse useful dashboards, calculators, and task trackers instead of building the same thing twice.\nmo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/claude.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/15/anthropic-launches-explore-for-sharing-claude-tools-at-work/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T19:33:08.000Z"
+      "publishedAt": "2026-12-15T20:23:05.000Z"
     },
     {
-      "id": "c13ca808e8f1cc40",
-      "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
-      "description": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
-      "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-14T19:32:28.000Z"
-    },
-    {
-      "id": "b35bca117aaaf6f1",
-      "title": "Apple Shares 10 Things to Try With Siri AI in iOS 27.3",
-      "description": "Today's iOS 27.3, iPadOS 27.3, and macOS 27.3 updates add new Siri AI app features, allowing ‌Siri‌ to do more in and across apps. ‌Siri‌ can manage large numbers of files or photos, access health data, organize emails, and much more.\r\n\r\n\r\nTo show off the new capabilities, Apple shared a list of 10 ",
-      "image": "https://images.macrumors.com/article-new/2026/06/Siri-AI.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/apple-siri-ai-10-suggestions/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T19:29:22.000Z"
-    },
-    {
-      "id": "1f48857571e57635",
-      "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
-      "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
-      "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-14T19:20:57.000Z"
-    },
-    {
-      "id": "42d46369426edaa7",
-      "title": "Apple Says More Than 500,000 Apps Now Optimized for iPhone Duo",
-      "description": "More than 500,000 apps and games are optimized for the iPhone Duo's display, according to new figures shared by Apple as part of its iOS 27.3 release announcements. That's up from 400,000 earlier this month.\r\n\r\n\r\nApple considers an app \"optimized\" when it is built with the iOS 27.1 SDK and fills the",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-AAAAAAAHHHHHPP-Icons-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/500k-apps-optimized-iphone-duo/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T19:14:43.000Z"
-    },
-    {
-      "id": "7d4ccf0a3ba5b476",
-      "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
-      "description": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
-      "url": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-14T19:13:47.000Z"
-    },
-    {
-      "id": "0db2fa70cf11bf94",
-      "title": "MagSafe Monday: Casely MagWallet and matching case are a fun stocking stuffer for iPhone owners",
-      "description": "Most MagSafe wallets come in black, brown, or whatever color matches Apple’s latest release. My biggest complaint about the iPhone lineup right now is that the colors aren’t very fun. I really long for the color lineup of the iPhone 5c. The Casely MagWallet in Opposites Attract goes for something a ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/magsafe-monday-casely-magwallet-and-matching-case-are-a-fun-stocking-stuffer-for-iphone-owners/",
+      "id": "601cef2eea5b012b",
+      "title": "Apple launches new ‘Creators Call’ video series to showcase its creative apps",
+      "description": "Apple today shared four videos on its YouTube channel in which musician Ellie Dixon and filmmaker Samba walk fellow creators through a mix of features and techniques in Logic Pro and Final Cut Pro. Watch them below.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-creator-studio.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T19:11:00.000Z"
+      "publishedAt": "2026-12-15T20:19:17.000Z"
     },
     {
-      "id": "0c2e4b15f34d1e37",
-      "title": "Apple Watch's Siri Recap and Live Rewind Delayed After Privacy Backlash",
-      "description": "Apple tested new Siri Recap and Live Rewind Audio Intelligence features in the watchOS 27.3 beta, but the release version of watchOS 27.3 leaves them out.\r\n\r\n\r\nApple says it is delaying the features to address customer feedback and add further refinements.\r\n\r\nLive Rewind and ‌Siri‌ Recap have been c",
-      "image": "https://images.macrumors.com/article-new/2026/09/apple-watch-series-12-siri-recap.jpg",
-      "url": "https://www.macrumors.com/2026/12/14/apple-watch-siri-recap-delayed/",
+      "id": "67951b43897e2b90",
+      "title": "Everything new in iOS 27.4 beta 1 so far",
+      "description": "Just a day after releasing iOS 27.3, Apple is back with iOS 27.4 beta 1. So far we’ve found changes to Safari, Siri AI, and even the iPhone Duo wallpaper. We’re keeping a running list of what’s new below.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/everything-new-in-ios-27-4-beta-1-so-far/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T20:16:31.000Z"
+    },
+    {
+      "id": "d553e96d1efafbfa",
+      "title": "Apple testing new AI search experience for Apple Music and App Store",
+      "description": "As seen in the latest iOS 27.4 beta, Apple is testing a new search experience for Apple Music and the App Store. When the feature is enabled, the new Search tab — which Apple is testing with an A/B rollout experiment and not immediately available to all beta users — shows a Siri chatbot-like interfa",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-ask-music-app-store-ai.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/apple-testing-new-ai-search-experience-for-apple-music-and-app-store/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T20:14:07.000Z"
+    },
+    {
+      "id": "d5aa79d85ab99443",
+      "title": "Apple Watch 'Ring in the New Year' Challenge Starts January 1",
+      "description": "Apple's Ring in the New Year Apple Watch Activity Challenge begins on Friday, January 1. Apple Watch users will be able to earn an award by closing all three rings for seven days in a row in January.\r\n\r\n\r\nThe challenge requires completing stand, exercise, and move goals for seven days consecutively ",
+      "image": "https://images.macrumors.com/article-new/2026/12/new-year-2027-challenge-apple-watch.jpg",
+      "url": "https://www.macrumors.com/2026/12/15/apple-watch-new-year-2027-challenge/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-14T19:10:00.000Z"
+      "publishedAt": "2026-12-15T19:54:21.000Z"
     },
     {
-      "id": "e7baff9676fb331c",
-      "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
-      "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface Skydive, and it operates using OpenAI's new GPT-6.1 Terra model, allowing it to click ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+      "id": "a313697b2010eace",
+      "title": "AI agents are running into a busywork problem",
+      "description": "AI agent swarms have accomplished incredible things, but it can be hard to tell how much they’re actually getting done.",
+      "url": "https://techcrunch.com/2026/12/15/ai-agents-are-running-into-a-busywork-problem/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-15T19:48:51.000Z"
+    },
+    {
+      "id": "b94fd7844d37afa4",
+      "title": "Apple Watch’s ‘Ring in the New Year’ challenge turns 10 in 2027",
+      "description": "Apple Watch users will once again have a little extra motivation to close their Activity rings in January. Apple is bringing back the Ring in the New Year Challenge for 2027 with a new award and five animated stickers.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/watch.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/15/apple-watch-new-year-challenge-2027/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-15T19:43:42.000Z"
+    },
+    {
+      "id": "2e3b909bb0866a49",
+      "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+      "description": "The redemption code will come in the form of a tracking number. | Image: Rockstar Games\t\n\nOwn a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Lucia_Caminos_03.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-14T19:00:00.000Z"
-    },
-    {
-      "id": "819633ef71227e79",
-      "title": "Apple shares 10 things to try with Siri AI after updating to iOS 27.3",
-      "description": "Alongside today’s release of iOS 27.3 to the public, Apple has shared a list of 10 things to try with Siri AI.\n“With the software updates available today, Siri AI becomes even more helpful, making it easier than ever to get things done across Apple products,” Apple says.\n9to5Mac is supported by Sony",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/siri-ten-things.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/14/apple-shares-10-things-to-try-with-siri-ai-after-updating-to-ios-27-3/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-14T18:51:20.000Z"
+      "publishedAt": "2026-12-15T19:33:05.000Z"
     }
   ],
-  "lastUpdated": "2026-12-14T23:40:11.209Z",
+  "lastUpdated": "2026-12-16T01:40:27.442Z",
   "sources": [
     "TechCrunch",
     "The Verge",
