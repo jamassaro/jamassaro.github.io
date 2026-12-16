@@ -1,301 +1,296 @@
 {
   "articles": [
     {
-      "id": "712da69780d467d6",
-      "title": "North Korean hackers stole a record $7.4 billion in cryptocurrency in 2026",
-      "description": "That can fund a lot of nuclear weapons.",
-      "url": "https://techcrunch.com/2026/12/16/north-korean-hackers-stole-a-record-7-4-billion-in-cryptocurrency-in-2026/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T16:03:47.000Z"
-    },
-    {
-      "id": "6144c12404a765b9",
-      "title": "8BitDo’s new aluminum keyboard is a shiny tribute to the Nintendo GameCube",
-      "description": "Following Tuesday's debut of its Riviera keyboard and mouse inspired by Buick models from the 1950s, 8BitDo announced another keyboard today that draws its inspiration from retro hardware that's not quite as old. The Retro 68HE Gaming Keyboard features a CNC-machined aluminum alloy case and dye-subl",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/8bitdogamecube1.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1056978/8bitdo-retro-68he-gaming-keyboard-magnetic-switch-machined-aluminum",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T16:00:00.000Z"
-    },
-    {
-      "id": "8591eaa3fe1f2b4b",
-      "title": "Ramp’s valuation nearly doubles in six months with $3B raise",
-      "description": "Ramp is raising $3 billion at a $78 billion valuation, its third fundraise this year, to expand its financial operations platform and growing suite of AI tools.",
-      "url": "https://techcrunch.com/2026/12/16/ramps-valuation-nearly-doubles-in-six-months-with-3b-raise/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T15:54:58.000Z"
-    },
-    {
-      "id": "5cd927510090bbd5",
-      "title": "iOS 27.3 makes Apple One Premier better than ever",
-      "description": "iOS 27.3 is here and packed with new features, including some that make the higher-end Apple One Premier plan better than ever.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-one-ios-27-2.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/ios-27-3-gives-apple-ones-high-end-tier-a-compelling-upgrade/",
+      "id": "2c4c9b33b37c22ab",
+      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
+      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/daily-december-16-2026/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T15:46:14.000Z"
+      "publishedAt": "2026-12-16T23:33:23.000Z"
     },
     {
-      "id": "8f25edd78c16be00",
-      "title": "Photoshop and Lightroom will let you disable generative AI",
-      "description": "After increasingly cramming generative AI into its Creative Cloud apps, Adobe is now giving users the ability to block them entirely. The company is introducing a new setting that turns off \"all generative AI features in Creative Cloud\" starting with Photoshop and Lightroom, in response to requests ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/GenAI_Setting_Hero.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1057449/adobe-photoshop-lightroom-disable-generative-ai",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T15:45:27.000Z"
-    },
-    {
-      "id": "d87caa22dc9bfdd8",
-      "title": "Amazon’s Echo Show 16, shipping now, doubles as an AI-powered family organizer",
-      "description": "The $499.99 smart display combines shared calendars and tasks with conversational AI, smart home controls, and streaming entertainment.",
-      "url": "https://techcrunch.com/2026/12/16/amazons-echo-show-16-shipping-now-doubles-as-an-ai-powered-family-organizer/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T15:43:42.000Z"
-    },
-    {
-      "id": "40e80f26f3b6c9c8",
-      "title": "All The Best Apple Deals You Can Still Get Delivered for Christmas",
-      "description": "Christmas is just over a week away, and it's getting more and more difficult to guarantee delivery for the holiday with each passing day. In order to aid in any last minute holiday shopping, we've put together a list of the best Apple and Apple accessory discounts you can still get with delivery in ",
-      "image": "https://images.macrumors.com/article-new/2025/12/Last-Minute-Holiday-Deals-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/best-apple-deals-for-christmas/",
+      "id": "19e938fd1a4aca42",
+      "title": "Photoshop and Lightroom Now Let You Disable Generative AI",
+      "description": "Adobe today added an option to disable generative AI features in Photoshop and Lightroom. The company said the new toggle is in response to feedback from users saying it's hard to tell which tools use generative AI and which don't.\r\n\r\n\r\nAs generative AI opens up new capabilities, we're hearing from ",
+      "image": "https://images.macrumors.com/article-new/2026/12/adobe-generative-ai-toggle.jpg",
+      "url": "https://www.macrumors.com/2026/12/16/adobe-disable-generative-ai/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T15:35:42.000Z"
+      "publishedAt": "2026-12-16T23:24:17.000Z"
     },
     {
-      "id": "74ff235c00e6c885",
-      "title": "Meta adds teen safety features, including 15-minute break reminders, after $18B settlement",
-      "description": "Meta will also limit teens to two hours of usage across Instagram and Facebook starting next year.",
-      "url": "https://techcrunch.com/2026/12/16/meta-adds-teen-safety-features-including-15-minute-break-reminders-after-18b-settlement/",
+      "id": "ca7601169ca94596",
+      "title": "iPadOS 27.3 gives you a new reason to open the Camera app",
+      "description": "On Monday, Apple released iPadOS 27.3 with multiple new features across Safari, Apple TV, Health, and more. Included in the update is a handy addition to the Camera app that iPhone users have had access to for a while. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/camera-app-icon-fi-highres.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/ipados-27-3-gives-you-a-new-reason-to-open-the-camera-app/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T22:57:19.000Z"
+    },
+    {
+      "id": "d337ca883f131a40",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+      "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-16T15:34:04.000Z"
+      "publishedAt": "2026-12-16T22:40:04.000Z"
     },
     {
-      "id": "b3b52a2b95ba9194",
-      "title": "Where is CarPlay Ultra?",
-      "description": "In May 2025, Apple launched CarPlay Ultra, the long-awaited next-generation version of CarPlay that it first previewed in 2022. Heading into 2027, though, CarPlay Ultra is still limited to select Aston Martin vehicles with six-figure price tags.\r\n\r\n\r\nIn a press release last year, Apple said \"many\" o",
-      "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/where-is-carplay-ultra/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T15:28:30.000Z"
-    },
-    {
-      "id": "f448029857c45b52",
-      "title": "This clever rotating power brick is a great travel option for Apple devices",
-      "description": "Power bricks may not be the most exciting tech in the world, but the emergence of affordable gallium nitride (GaN) chargers has been one of the best developments in recent years when it comes to travel. They dramatically reduce the size of chargers capable of delivering enough power for multiple App",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Mukiya-70W-GaN-Universal-Travel-Adapter.jpeg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T15:20:01.000Z"
-    },
-    {
-      "id": "435570959bb255a4",
-      "title": "tvOS 27.4 reveals that beta for Apple HomeView is coming soon",
-      "description": "The HomeView is currently Apple’s only major product that doesn’t offer a beta software program. But according to code discovered in the tvOS 27.4 beta, that’s about to change.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/soundscapes-fireplace-homeview.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/tvos-27-4-reveals-that-beta-for-apple-homeview-is-coming-soon/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T15:19:02.000Z"
-    },
-    {
-      "id": "36ee97a27c84d4ec",
-      "title": "Orange Collective has a new playbook for AI-native venture capital",
-      "description": "Focused on proactive diligence, continuous AI-powered research, and early investments, the firm has now raised a new $56 million fund.",
-      "url": "https://techcrunch.com/2026/12/16/orange-collective-has-a-new-playbook-for-ai-native-venture-capital/",
+      "id": "f952740b69790ca2",
+      "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+      "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+      "url": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-16T15:15:05.000Z"
+      "publishedAt": "2026-12-16T22:30:49.000Z"
     },
     {
-      "id": "ef220180db899a4f",
-      "title": "The Legend of Zelda: Ocarina of Time remake is 10 percent off",
-      "description": "Nintendo’s remake of The Ocarina of Time is stellar, and likely to be one of the most popular video game gifts during the holidays behind Grand Theft Auto VI. If you haven’t purchased it yet because you were waiting on a deal, well, there’s a small one available at Amazon that matches Costco’s membe",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/Legend-of-Zelda-Ocarina-Switch2-roundup.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1057419/ocarina-of-time-switch-2-marathon-gift-ideas-deal-sale",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T15:09:30.000Z"
+      "id": "b38810201d033183",
+      "title": "This Apple Podcasts feature is useful even if you use another podcast app",
+      "description": "Though I’m not even close to ready to switch from Overcast to the Apple Podcasts app, I’ve been finding myself increasingly relying on one of its most underrated new features.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/podcasts.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T22:02:57.000Z"
     },
     {
-      "id": "a842b099f14fe106",
-      "title": "Over $200 million of stolen Nvidia chips recovered from cargo heist",
-      "description": "The Fontana, California police department says that after tracking down a stolen tractor-trailer full of Nvidia chips last week as the driver fled on the freeway, it's now located a second stolen truckload of chips in Palmdale, California. Altogether they're said to be worth over $200 million at ret",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK083_NVIDIA_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1057430/nvidia-chip-theft-california",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T14:59:53.000Z"
-    },
-    {
-      "id": "edc78d4cec8661c2",
-      "title": "Apple Home Collection: All LG Accessories Now Available",
-      "description": "Following a gradual rollout over the past month, Apple today announced that all of LG's smart home accessories in the Apple Home Collection are now available for purchase on Apple.com, in the Apple Store app, and at Apple Stores in the U.S. and Canada.\r\n\r\n\r\nNotably, this means LG's Smart Deadbolt Lo",
-      "image": "https://images.macrumors.com/article-new/2026/10/apple-home-collection-feature2.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/apple-home-collection-all-lg-products-available/",
+      "id": "6a1481b16c0e918e",
+      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
+      "description": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire today sued Anthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models. Apple is not named in the lawsuit. \r\n\r\n\r\nThe states want to stop the training and release of high-risk AI models until companies can ",
+      "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-orange.jpg",
+      "url": "https://www.macrumors.com/2026/12/16/ai-risk-lawsuit-states/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T14:57:30.000Z"
+      "publishedAt": "2026-12-16T22:01:38.000Z"
     },
     {
-      "id": "c39514217ca66f5a",
-      "title": "Amazon’s iPhone app adds dark mode, here’s how to enable it",
-      "description": "Amazon’s iPhone app has long been one of the most popular apps that doesn’t support dark mode. But that’s finally changed, with a new dark appearance available in beta. Here’s how to enable it.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/amazon-app-dark-mode-ios.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/amazons-iphone-app-adds-dark-mode-heres-how-to-enable-it/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T14:53:00.000Z"
-    },
-    {
-      "id": "ace70ffef09d56d5",
-      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
-      "description": "Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies today announced.\r\n\r\n\r\nMicron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2028. Production is expected to continue i",
-      "image": "https://images.macrumors.com/article-new/2021/03/Apple-5G-Modem-Feature-16x9.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/apple-strikes-us-memory-deal/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T14:43:44.000Z"
-    },
-    {
-      "id": "b3364235cb8bbd56",
-      "title": "Leaked Motorola Razr Flex specs reveal a smaller design than the iPhone Duo",
-      "description": "A day after Motorola shared our first official look at the Razr Flex and confirmed the wide foldable would debut at CES 2027 next month, the France-based retailer Fnac has listed the phone early revealing most of its specs, as spotted by WinFuture.\nThe Razr Flex features a 6.92-inch foldable AMOLED ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/razrflex.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1057381/motorola-razr-flex-wide-foldable-leak",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T14:30:39.000Z"
-    },
-    {
-      "id": "5ef3280c92b3b87e",
-      "title": "Seven ‘Apple Home Collection’ products now available, including smart lock",
-      "description": "Seven products in the new Apple Home Collection are now officially available in Apple Stores and for online purchase. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-home-collection-lg-products.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/seven-apple-home-collection-products-now-available-including-smart-lock/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T14:25:43.000Z"
-    },
-    {
-      "id": "013ad0995ff462dc",
-      "title": "Apple’s $8.5 billion Micron deal will bring a first to US chip manufacturing",
-      "description": "Apple and Micron have announced plans to develop US-made memory for Apple’s own 5G modems. The deal includes roughly $8.5 billion in financial commitments covering purchases of memory from Micron’s plant in Manassas, Virginia.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZqs_RUasAAw5B6.jpeg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/apple-5g-modem-memory-micron-virginia/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T14:24:59.000Z"
-    },
-    {
-      "id": "fa865a609ef16039",
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "description": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "url": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
+      "id": "47415c04e11b3469",
+      "title": "Google launches Titanium, its first dedicated frontier cyber model",
+      "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+      "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-16T14:00:00.000Z"
+      "publishedAt": "2026-12-16T22:01:11.000Z"
     },
     {
-      "id": "76a10dc18686531a",
-      "title": "Avride’s delivery robots are taking over Jersey City — your town could be next",
-      "description": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US.\nFor several years, delivery robots have been confi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/robot-jersey-03-medium.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/transportation/1056424/avride-jersey-city-delivery-robots-citywide-expansion",
-      "source": "The Verge",
+      "id": "df3942c559a9d87a",
+      "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+      "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+      "url": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+      "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-16T14:00:00.000Z"
+      "publishedAt": "2026-12-16T21:51:20.000Z"
     },
     {
-      "id": "34f35022f7fd7572",
-      "title": "Playdate is getting a $30 price cut",
-      "description": "Panic is doing something unusual in this era of price hikes: It's making hardware cheaper. On Wednesday, the company announced that it's cutting the price of the Playdate, its quirky yellow handheld with a crank, from $229 to $199. The Playdate, after being out of stock for months, is also available",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/vpavic_220415_5149_0080.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1057147/panic-playdate-price-cut",
-      "source": "The Verge",
+      "id": "d206db50169dd0f8",
+      "title": "State AGs say they don’t need new laws to rein in frontier AI",
+      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+      "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-16T14:00:00.000Z"
+      "publishedAt": "2026-12-16T20:48:54.000Z"
     },
     {
-      "id": "5de49824cafd14d1",
-      "title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
-      "description": "YouTube Premium subscribers can now replace the app's icon with a recreation of the one that appeared on the original iPhone in 2007.\r\n\r\n\r\nYouTube CEO Neal Mohan last week unveiled seven alternative app icons for iOS and Android, including a skeuomorphic television set reminiscent of Apple's early i",
-      "image": "https://images.macrumors.com/article-new/2026/12/youtube-app-icons.jpeg",
-      "url": "https://www.macrumors.com/2026/12/16/classic-youtube-app-icon-returns/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T13:59:05.000Z"
-    },
-    {
-      "id": "9a942431d8b609e5",
-      "title": "US teens will soon be limited to two hours a day on Instagram",
-      "description": "US teenagers will soon be limited to a maximum of two hours a day on Instagram, with further limitations applied during school hours and overnight.\nAdditionally, they will get alerts every 15 minutes with a suggestion that they do something more useful instead … \nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/US-teens-will-soon-be-limited-to-two-hours-a-day-on-Instagram.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/us-teens-will-soon-be-limited-to-two-hours-a-day-on-instagram/",
+      "id": "135e4f0fa978c31f",
+      "title": "iOS 27.3 has three new features I’ve used almost every day",
+      "description": "iOS 27.3 launched this week, and it includes three new features I’ve used almost every day since installing the beta.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ios-27-2-apple-music-app-icon-new.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/ios-27-3-adds-three-new-features-ive-used-almost-every-day/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T13:58:38.000Z"
+      "publishedAt": "2026-12-16T20:47:30.000Z"
     },
     {
-      "id": "d4332778cbed2204",
-      "title": "Meta will soon limit teens to two hours of scrolling a day and restrict use at night and during school",
-      "description": "Image: Cath Virginia / The Verge, Getty Images\t\n\nThe first wave of changes is coming for teenagers on Instagram and Facebook following a settlement this summer between Meta and state attorneys general across the US, with much bigger changes happening next year.\nAs part of the agreement, Meta will si",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257903_ICE_child_safety_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/report/1057043/meta-child-safety-settlement-time-limit-teens",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T13:30:00.000Z"
-    },
-    {
-      "id": "7c9de1b1caeaecb8",
-      "title": "States sue AI giants to halt ‘ultrahazardous’ AI development",
-      "description": "Four states are suing some of the world's biggest AI companies, including OpenAI, Anthropic, Google, Meta, and SpaceX, in an attempt to stop the development of increasingly powerful AI models that they say pose a threat to public safety. The lawsuit, first reported by The New York Times, comes amid ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK470_AI_LAW_CVIRGINIA_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T13:13:06.000Z"
-    },
-    {
-      "id": "6386c4077b4ff2d3",
-      "title": "Siri AI makes the HomePod Mini 2 smarter but slower",
-      "description": "Siri AI is finally taking up residence in Apple’s entry-level smart speaker. | Photo by Jennifer Pattison Tuohy / The Verge\t\n\nYou know what I haven't heard Siri say in my home lately? \"I found some web results. I can show them if you ask again from your iPhone.\" With the launch of iOS 27.3 this week",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7134.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1055833/homepod-mini-2-siri-ai-hands-on",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T13:00:00.000Z"
-    },
-    {
-      "id": "096c0b132de91d12",
-      "title": "AI model used MacBook webcam to work out iPhone passcodes from thumb movements",
-      "description": "We’re all used to ensuring nobody is shoulder surfing on those occasions when we need to type our iPhone passcode manually, but an AI model has proven alarmingly effective at detecting a passcode being entered from behind the phone.\nThe GPT-6.3 Astra model was shown video of people entering their se",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/AI-model-used-MacBook-webcam-to-work-out-iPhone-passcodes-from-thumb-movements.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/ai-model-used-macbook-webcam-to-work-out-iphone-passcodes-from-thumb-movements/",
+      "id": "ff123cdaff1f031d",
+      "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
+      "description": "Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of records that Apple had deliberately withheld. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/05/epic-games-app-store.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/epic-says-court-ordered-sampling-revealed-apple-withheld-key-financial-documents/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T12:44:23.000Z"
+      "publishedAt": "2026-12-16T20:41:20.000Z"
     },
     {
-      "id": "c4e184537815a1b0",
-      "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
-      "description": "Apple this week released macOS Tahoe 26.7.4 and macOS Sequoia 15.8.4, containing fixes for more than 200 security vulnerabilities.\r\n\r\n\r\nThe updates arrived on Monday alongside macOS Golden Gate 27.3, bringing security fixes to users running older versions of macOS.\r\n\r\nmacOS Tahoe 26.7.4 addresses 20",
-      "image": "https://images.macrumors.com/article-new/2026/02/macOS-Tahoe-Finder-Bug-Underscores-Apples-Slipping-UI-Polish-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/apple-fixes-security-vulnerabilities-on-older-macs/",
+      "id": "e770d02bc63014ea",
+      "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+      "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+      "url": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:40:08.000Z"
+    },
+    {
+      "id": "89670faf953e431f",
+      "title": "The unfolding Jensen Huang scandal: a timeline",
+      "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+      "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:40:00.000Z"
+    },
+    {
+      "id": "d9737ba6f2626219",
+      "title": "Plexamp brings a great Apple Music feature to CarPlay in its biggest update in years",
+      "description": "Plexamp is out with what it calls its biggest update in years, and there’s a lot that’s new for iPhone and iPad users. That includes a feature Apple Music introduced with iOS 26 that’s especially useful with CarPlay.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/plexamp-carplay-gradient.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/plexamp-carplay-music-pins-iphone-update/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T20:40:00.000Z"
+    },
+    {
+      "id": "a3c72cb0606dd5fa",
+      "title": "Muse arrives on Meta AI glasses in the US",
+      "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+      "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:38:07.000Z"
+    },
+    {
+      "id": "39c68922f13a0d06",
+      "title": "Apple Releases New Firmware for Beats Solo Buds",
+      "description": "Apple today released a firmware update for the Beats Solo Buds, marking the first new firmware the earbuds have received since December 2024. The firmware has a build number of 3B326, up from 3A130.\r\n\r\n\r\nWe don't know what's included in the new firmware, and Apple doesn't typically share information",
+      "image": "https://images.macrumors.com/article-new/2024/04/beats-solo-buds-purple.jpg",
+      "url": "https://www.macrumors.com/2026/12/16/beats-solo-buds-firmware-3b326/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-16T12:08:35.000Z"
+      "publishedAt": "2026-12-16T20:36:09.000Z"
+    },
+    {
+      "id": "a439aabc4ad0780d",
+      "title": "This compact 45W power bank with two built-in cables is down to $30",
+      "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo AR11 is on sale in black for $29.29 ($50 off) at Amazon when you use promo code K9D",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:30:00.000Z"
+    },
+    {
+      "id": "28e2c482990a92f3",
+      "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+      "description": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+      "url": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:22:00.000Z"
+    },
+    {
+      "id": "854587573abb9100",
+      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+      "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:21:56.000Z"
+    },
+    {
+      "id": "ad50842fbd22db83",
+      "title": "X Money expands to free accounts in the US with Apple Pay support",
+      "description": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/xmoney.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/16/x-money-all-us-users-apple-pay/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T20:19:34.000Z"
+    },
+    {
+      "id": "8a6801df7f9ddafc",
+      "title": "Alexa is coming to the Amazon Photos app",
+      "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through potentially thousands of image you can ask the smart assistant to find specific photos in ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T20:06:29.000Z"
+    },
+    {
+      "id": "1297d8d631f6232f",
+      "title": "Brazil signs new digital services tax into law, targeting App Store revenue",
+      "description": "Following its approval by Congress last week, Brazil has now signed into law a new tax that will see tech giants pay up to 5% of their revenue from services such as app stores and digital advertising. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/12/brazil-app-store.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/brazil-signs-new-digital-services-tax-into-law-targeting-app-store-revenue/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T19:51:15.000Z"
+    },
+    {
+      "id": "a49dc7e14668e36d",
+      "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
+      "description": "The Christmas delivery window is closing quickly, but there is still time to land AirPods Pro 3 back down at the crazy $100 off, as well as AirPods 5 down at the $89 all-time low, and, for some folks, the Silver (RED) AirPods Max 2 at $120 off. On the stocking stuffer side of things, Amazon is shipp",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-holiday-deals-christmas-delivery.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T19:46:11.000Z"
+    },
+    {
+      "id": "c97c5de73682dd05",
+      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+      "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might t",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
+      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T19:45:40.000Z"
+    },
+    {
+      "id": "44939d5b6bc63b69",
+      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
+      "description": "Which is better, the iPhone Duo or the iPhone 18 Pro paired with an iPad mini? That's the question MacRumors videographer Dan Barbera aims to answer in our latest YouTube video.\r\n\r\n\n\r\nThe ‌iPhone Duo‌ starts at $1,999 for 256GB of storage. The 256GB ‌iPhone 18 Pro‌ is $1,199, and the Wi-Fi OLED ‌iPa",
+      "url": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T19:29:32.000Z"
+    },
+    {
+      "id": "0e1dc916ad31c699",
+      "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
+      "description": "Apple TV is currently airing new seasons of two hit comedies—Bad Monkey and Stick—that have garnered 100% Rotten Tomatoes scores in their returns.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-florida-sunset.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T19:16:22.000Z"
+    },
+    {
+      "id": "4e84153243c3622c",
+      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-16T19:13:34.000Z"
+    },
+    {
+      "id": "77bb6e88b0441a8c",
+      "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
+      "description": "I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is. Even though there was a ton of excitement at launch, I knew it was an expensive first-gen product with a handful of compromises. What has been interesting",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-1.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T19:05:33.000Z"
+    },
+    {
+      "id": "e1ba3f4b8e30db34",
+      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
+      "description": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from Bloomberg that suggests the future of the $3,699 headset is in jeopardy.\r\n\r\n\r\nOnly a few retail locations offer the Vision Pro for in-store pickup, and not until February. Supp",
+      "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
+      "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-16T18:49:55.000Z"
     }
   ],
-  "lastUpdated": "2026-12-16T16:22:52.272Z",
+  "lastUpdated": "2026-12-16T23:37:51.362Z",
   "sources": [
     "TechCrunch",
     "The Verge",
