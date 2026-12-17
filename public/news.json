@@ -1,6 +1,72 @@
 {
   "articles": [
     {
+      "id": "d80c47363a3821cb",
+      "title": "Google is limiting Search results for users who aren’t signed in",
+      "description": "Google is limiting access to Search for people who aren't signed into a Google account. As reported by Search Engine Roundtable, and confirmed by our own testing, Google Search users can now only access the first three pages of results before being prompted to sign in to view more.\nThe restrictions ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK093_Google_04.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1057988/google-is-limiting-search-results-for-users-who-arent-signed-in",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T11:26:21.000Z"
+    },
+    {
+      "id": "41772994fa6cb432",
+      "title": "How Higgsfield built a fast-growing business around AI video",
+      "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+      "url": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T04:53:24.000Z"
+    },
+    {
+      "id": "3fda623303a3c66b",
+      "title": "Gemini agent is widely rolling out in 4 countries for free",
+      "description": "Following the announcement on Monday, the new Gemini agent is seeing wide availability in Australia, Canada, South Korea, and the US for all users.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Gemini-agent-cover-2.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5google.com/2026/12/16/gemini-agent-rollout/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T03:34:28.000Z"
+    },
+    {
+      "id": "00e8a7e47142e639",
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "description": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "url": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T01:25:21.000Z"
+    },
+    {
+      "id": "94e469ca77b48e08",
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T01:09:22.000Z"
+    },
+    {
+      "id": "41511499286313bd",
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "url": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T00:21:58.000Z"
+    },
+    {
+      "id": "e66799c12c2e1d3a",
+      "title": "Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more",
+      "description": "If you subscribe to Apple One, you’re already paying for Apple Arcade. What you might not realize is that even the Individual plan lets you share Apple Arcade with up to five other family members.\nSo what should you play? We’ve rounded up all 297 Apple Arcade games in the US across 16 categories. He",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-arcade-games-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T00:09:01.000Z"
+    },
+    {
       "id": "2c4c9b33b37c22ab",
       "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
       "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD",
@@ -31,8 +97,8 @@
       "publishedAt": "2026-12-16T22:57:19.000Z"
     },
     {
-      "id": "d337ca883f131a40",
-      "title": "Fintech VC Ribbit Capital eyes $1.5B across three new funds",
+      "id": "4fcb013c2470b656",
+      "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
       "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
       "url": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
       "source": "TechCrunch",
@@ -89,7 +155,7 @@
     {
       "id": "d206db50169dd0f8",
       "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "description": "Four state attorneys general are invoking longstanding negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+      "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
       "url": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
       "source": "TechCrunch",
       "category": "Tech News",
@@ -220,77 +286,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-16T19:51:15.000Z"
-    },
-    {
-      "id": "a49dc7e14668e36d",
-      "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
-      "description": "The Christmas delivery window is closing quickly, but there is still time to land AirPods Pro 3 back down at the crazy $100 off, as well as AirPods 5 down at the $89 all-time low, and, for some folks, the Silver (RED) AirPods Max 2 at $120 off. On the stocking stuffer side of things, Amazon is shipp",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-holiday-deals-christmas-delivery.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/apple-deals-holiday-delivery-airpods-macbook/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T19:46:11.000Z"
-    },
-    {
-      "id": "c97c5de73682dd05",
-      "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
-      "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same kinds of battles over and over again. While one creative team's run on a book might t",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&#038;strip=all&#038;crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351",
-      "url": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T19:45:40.000Z"
-    },
-    {
-      "id": "44939d5b6bc63b69",
-      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
-      "description": "Which is better, the iPhone Duo or the iPhone 18 Pro paired with an iPad mini? That's the question MacRumors videographer Dan Barbera aims to answer in our latest YouTube video.\r\n\r\n\n\r\nThe ‌iPhone Duo‌ starts at $1,999 for 256GB of storage. The 256GB ‌iPhone 18 Pro‌ is $1,199, and the Wi-Fi OLED ‌iPa",
-      "url": "https://www.macrumors.com/2026/12/16/iphone-duo-vs-iphone-18-pro-ipad-mini/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T19:29:32.000Z"
-    },
-    {
-      "id": "0e1dc916ad31c699",
-      "title": "Apple TV is now airing two hit comedies with perfect Rotten Tomatoes scores",
-      "description": "Apple TV is currently airing new seasons of two hit comedies—Bad Monkey and Stick—that have garnered 100% Rotten Tomatoes scores in their returns.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv-florida-sunset.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/apple-tv-is-now-airing-two-hit-comedies-with-perfect-rotten-tomatoes-scores/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T19:16:22.000Z"
-    },
-    {
-      "id": "4e84153243c3622c",
-      "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
-      "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
-      "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-16T19:13:34.000Z"
-    },
-    {
-      "id": "77bb6e88b0441a8c",
-      "title": "iPhone Duo after the honeymoon: Why I can’t go back [Video]",
-      "description": "I have been using the iPhone Duo for nearly two months now, and as the honeymoon period wears off, I’m starting to see what this device truly is. Even though there was a ton of excitement at launch, I knew it was an expensive first-gen product with a handful of compromises. What has been interesting",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/fernando-1.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/16/iphone-duo-after-the-honeymoon-why-i-cant-go-back-video/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T19:05:33.000Z"
-    },
-    {
-      "id": "e1ba3f4b8e30db34",
-      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
-      "description": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from Bloomberg that suggests the future of the $3,699 headset is in jeopardy.\r\n\r\n\r\nOnly a few retail locations offer the Vision Pro for in-store pickup, and not until February. Supp",
-      "image": "https://images.macrumors.com/article-new/2023/11/Apple-WWCD23-Vision-Pro-EyeSight-230605.jpg",
-      "url": "https://www.macrumors.com/2026/12/16/vision-pro-in-store-sales-dead/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-16T18:49:55.000Z"
     }
   ],
-  "lastUpdated": "2026-12-16T23:37:51.362Z",
+  "lastUpdated": "2026-12-17T11:59:26.088Z",
   "sources": [
     "TechCrunch",
     "The Verge",
