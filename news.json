@@ -1,6 +1,221 @@
 {
   "articles": [
     {
+      "id": "8f522047e5bd3d05",
+      "title": "OLED iPad Mini Teardown Reveals Smaller Battery, Easier Repairs",
+      "description": "Repair site iFixit today took apart the OLED iPad mini to see how it differs from prior ‌iPad mini‌ models.\r\n\r\n\n\r\nAside from an all-new ‌OLED‌ display panel and an acoustic display, the new ‌iPad mini‌ is easier to repair. It uses standard Phillips screws throughout, so one screwdriver works for eve",
+      "url": "https://www.macrumors.com/2026/12/17/oled-ipad-mini-teardown/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-18T03:18:29.000Z"
+    },
+    {
+      "id": "2c7fba045eaf4bb6",
+      "title": "OpenAI rolls out its first ChatGPT app for Apple Watch with Dots support",
+      "description": "OpenAI is rolling out its first ChatGPT app for Apple Watch. You can now reach your Dot from your watch face or your Mac’s menu bar.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-18T02:58:07.000Z"
+    },
+    {
+      "id": "27320f3f0dfe88ed",
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "description": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STKS528_DATA_CENTERS_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-18T02:01:55.000Z"
+    },
+    {
+      "id": "c0cdbc62a137ad44",
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "description": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-18T01:32:25.000Z"
+    },
+    {
+      "id": "5f2d5b32f2660d36",
+      "title": "Anthropic's Claude Gains Quick Write Dictation and Live Translation",
+      "description": "Anthropic today updated Claude with new voice-based features, including quick write and live translation. The new options are available in beta across the desktop and mobile apps.\r\n\r\n\r\nWith quick write, users can talk to Claude on almost any website or app and have Claude transcribe and edit. Shortc",
+      "image": "https://images.macrumors.com/article-new/2025/09/anthopic-claude.jpg",
+      "url": "https://www.macrumors.com/2026/12/17/anthropic-claude-quick-write/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-18T01:10:44.000Z"
+    },
+    {
+      "id": "396f574259df5f0e",
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "description": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "url": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-18T01:02:00.000Z"
+    },
+    {
+      "id": "19773abf926a4efb",
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+      "description": "The iPhone 18e will have a larger display and a Dynamic Island that replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the iPhone 18 and the iPhone 18e, based on the leaked dummies.\r\n\r\n\r\nIt looks like the iPhone 18e will",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18e-dummy-model-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18e-larger-display-dynamic-island/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-18T00:46:09.000Z"
+    },
+    {
+      "id": "e82883ecb3ce039e",
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "description": "Apple's upcoming iPhone 18 could feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev.\r\n\r\n\r\nThe dummy model has the same two vertical camera lenses as the iPhone 17, but with no raised area below them for",
+      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
+      "url": "https://www.macrumors.com/2026/12/17/iphone-18-dummy-no-camera-bump/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-18T00:09:50.000Z"
+    },
+    {
+      "id": "0edf525dc87ba27b",
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "description": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push n",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1726228474.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T23:52:44.000Z"
+    },
+    {
+      "id": "74baabc62eee8e57",
+      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
+      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/17/daily-december-17-2026/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T23:25:09.000Z"
+    },
+    {
+      "id": "bcbf9f2c303b7a3c",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "description": "Dreame’s booth at the IFA tech trade show in Berlin, Germany. The company will not appear at the CES tech show in Las Vegas this year. | Photo by Jennifer Pattison Tuohy / The Verge\t\n\nAt CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and woul",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/IMG_6183.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T23:05:35.000Z"
+    },
+    {
+      "id": "71a2951bde13a75a",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "description": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. \nAs part of the deal, all 104 matches of both World Cups will stream on Netflix on all su",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2305264494.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T23:04:20.000Z"
+    },
+    {
+      "id": "64d5622439f95011",
+      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
+      "description": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
+      "url": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T22:55:45.000Z"
+    },
+    {
+      "id": "3b5add81357c2bf7",
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "description": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the Safari browser.\r\n\r\n\r\n‌Safari Technology Pr",
+      "image": "https://images.macrumors.com/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
+      "url": "https://www.macrumors.com/2026/12/17/apple-releases-safari-technology-preview-259/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T22:44:08.000Z"
+    },
+    {
+      "id": "868210fe10d542f3",
+      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+      "description": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-tv.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/17/apple-tv-just-had-its-biggest-year-yet-heres-what-you-might-have-missed/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T22:38:11.000Z"
+    },
+    {
+      "id": "69ac55d80ceb297a",
+      "title": "AirPods Pro Hearing Aid Feature Launches in Mexico",
+      "description": "Apple is expanding the AirPods Pro 2 and AirPods Pro 3 Hearing Test and Hearing Aid functionality to Mexico.\r\n\r\n\r\nHearing tests can be taken by connecting the AirPods Pro 2 or ‌AirPods Pro 3‌ to an iPhone running iOS 26 or later. The AirPods Pro hearing test mirrors the hearing tests one might encou",
+      "image": "https://images.macrumors.com/article-new/2024/10/AirPods-Hearing-Aid-Thumb-1.jpg",
+      "url": "https://www.macrumors.com/2026/12/17/airpods-pro-hearing-health-mexico/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T22:35:28.000Z"
+    },
+    {
+      "id": "2e5a4669960a5d9d",
+      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
+      "description": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
+      "url": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T22:16:36.000Z"
+    },
+    {
+      "id": "e6bd6003cb080be9",
+      "title": "WhatsApp is bringing official Harry Potter chat themes to the iPhone app",
+      "description": "As WhatsApp works to expand its chat customization options, the platform is also experimenting with themes developed in collaboration with third parties. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T22:14:07.000Z"
+    },
+    {
+      "id": "cacbd11ff66565d1",
+      "title": "iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on",
+      "description": "Benjamin and Chance talk about what’s new in iOS 27.3, and the start of the 27.4 beta train. Bloomberg reports Vision Pro stock is dwindling, suggesting the end is near for Apple’s first headset. Also, Chance gets his hands on the first smart home items in the Apple Home Collection.\nAnd in Happy Hou",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/17/happy-hour-621/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T22:01:11.000Z"
+    },
+    {
+      "id": "f8c6ed8cfc0fb71a",
+      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
+      "description": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward an",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268755_Google_event_Acer_Googlebook_14_ADiBenedetto_0001.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T22:00:03.000Z"
+    },
+    {
+      "id": "6d6aa820951b1ddc",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "description": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of t",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309648226.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-17T21:56:23.000Z"
+    },
+    {
+      "id": "30dd01f6d84c40bc",
+      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+      "description": "Following its teardowns of the iPhone Duo, the touchscreen MacBook Pro, and the Apple HomeView, today it was the new iPad mini (A20 Pro)’s turn to go under iFixit’s knife. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ipadmini-teardown.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/17/ifixit-tears-down-the-new-ipad-mini-finds-welcome-repairability-improvements/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-17T21:51:33.000Z"
+    },
+    {
       "id": "f7e8eb7fa3cd39fd",
       "title": "VW spinoff Scout Motors will build an off-road Audi for the US market",
       "description": "The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.",
@@ -76,222 +291,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-17T20:06:07.000Z"
-    },
-    {
-      "id": "e92bb0e2c57fb1bf",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "description": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T19:55:41.000Z"
-    },
-    {
-      "id": "7362fa15fc582af4",
-      "title": "iOS 27.3 gives iCloud+ subscribers two new benefits",
-      "description": "iCloud+ keeps adding new perks for subscribers, including two that are available with the recently released iOS 27.3.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-3-gives-icloud-subscribers-two-new-benefits/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T19:38:52.000Z"
-    },
-    {
-      "id": "a7d6749abedbcfa6",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
-      "description": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty of what it takes to make those a reality, new opportunities emerge. The next one?",
-      "url": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T19:30:32.000Z"
-    },
-    {
-      "id": "ce5d510813871e96",
-      "title": "The latest MacBook Air is now as cheap as it was on Black Friday",
-      "description": "The latest MacBook Air is an excellent laptop for most people. | Photo: Antonio G. Di Benedetto / The Verge\t\n\nApple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good tim",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/268408_Apple_MacBook_Air_15_M5_laptop_ADiBenedetto_0002.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T19:15:00.000Z"
-    },
-    {
-      "id": "5ae9fecdd46ff16c",
-      "title": "iOS 27.4: New features, release date, more",
-      "description": "iOS 27.4 is now available for developers and public beta users. The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know. \nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27.4.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T19:11:56.000Z"
-    },
-    {
-      "id": "9656aabb94f651dd",
-      "title": "iPhone 6s Plus and iPhone XS Max Now Obsolete",
-      "description": "Apple today added two iPhones to its list of vintage and obsolete products. The iPhone 6s Plus and the iPhone XS Max are now considered obsolete and are no longer eligible for service.\r\n\r\n\r\nA device is added to the vintage list when it's been five years since it was last distributed for sale, and th",
-      "image": "https://images.macrumors.com/article-new/2023/09/iPhone-XS-Max-Black-Background.jpeg",
-      "url": "https://www.macrumors.com/2026/12/17/iphone-6s-plus-xs-max-obsolete/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T19:06:04.000Z"
-    },
-    {
-      "id": "85d1b302fdbb8ad2",
-      "title": "Google Finance lands on iPhone with a dedicated iOS app",
-      "description": "The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.",
-      "url": "https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T19:01:29.000Z"
-    },
-    {
-      "id": "98a7f6d3fa16ce26",
-      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
-      "description": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-17-at-1.45.23-PM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:53:08.000Z"
-    },
-    {
-      "id": "e0da6e10d468fda9",
-      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
-      "description": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers.\r\n\r\n\r\niOS 27.4 is a smaller update with limited new features. It introduces a new Safari Image Search option",
-      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/17/apple-seeds-first-ios-27-4-public-beta/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:38:04.000Z"
-    },
-    {
-      "id": "d66d363996998713",
-      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
-      "description": "Update, December 17: The public betas are now available as well.\nIn addition to macOS 27.4 beta 1, Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/macOS-26-Tahoe-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/17/first-macos-sequoia-15-8-5-and-macos-tahoe-26-7-5-rcs-rolling-out/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:35:20.000Z"
-    },
-    {
-      "id": "fcca20e76e4989f6",
-      "title": "macOS 27.4 public beta 1 now available, here’s what to expect",
-      "description": "Following the release of the first macOS 27.4 developer beta on Tuesday, Apple is now rolling out the update to public beta testers. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macOS-27.4-public.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:34:17.000Z"
-    },
-    {
-      "id": "5ce76df3429359cb",
-      "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
-      "description": "Apple released its first developer betas this week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available too.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iPadOS-27.4-public.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/17/apple-releases-public-beta-for-ipados-27-4-and-more-heres-whats-new/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:32:47.000Z"
-    },
-    {
-      "id": "ab5ea53fb918bf19",
-      "title": "iOS 27.4 public beta 1 is out, here’s what’s new and how to install it",
-      "description": "Apple has released the first iOS 27.4 public beta for iPhone. The update adds a new way to search Google from Safari and lets more iPhone users customize how Siri AI sounds.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-public.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/17/apple-releases-first-ios-27-4-public-beta-with-image-search-in-safari-and-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:32:39.000Z"
-    },
-    {
-      "id": "d4f6150e95cf7199",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
-      "description": "French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.",
-      "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:29:37.000Z"
-    },
-    {
-      "id": "ff2e2c2339ddbf56",
-      "title": "Meta opens up the voice behind Muse to other apps",
-      "description": "Meta announced today that developers can now use the same speech-to-speech model in their own apps.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/Muse-by-Meta.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/17/meta-muse-realtime-voice-developers/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:24:51.000Z"
-    },
-    {
-      "id": "a1b8c876dfea53a1",
-      "title": "Claude can now clean up your dictation in almost any Mac app",
-      "description": "Anthropic just announced that Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-voice.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/17/claude-dictation-mac-live-translation-iphone/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:13:58.000Z"
-    },
-    {
-      "id": "b8eb5c9f148e9cbf",
-      "title": "You can use Claude to dictate text in other apps and websites now",
-      "description": "A new quick write beta feature in the Claude desktop app lets you have the AI type in text as you speak directly in other apps on Windows, Mac, and Linux, rather than copying over dictations from the Claude app. After turning on quick write in Claude's settings, you can click a text field in another",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:12:25.000Z"
-    },
-    {
-      "id": "539629b44545eeb5",
-      "title": "Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays",
-      "description": "Nintendo Switch Sports Resort features a variety of games that use the console’s motion controls, including bowling. | Image: Nintendo\t\n\nIf you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/NintendoSwitch2_NintendoSwitchSportsResort_Screenshot_11.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:12:00.000Z"
-    },
-    {
-      "id": "90ba2fabcc651861",
-      "title": "Lovable now lets you vibe-code native iOS and Android apps",
-      "description": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
-      "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:09:35.000Z"
-    },
-    {
-      "id": "25fb0da40217f055",
-      "title": "Perplexity’s Mac app gets the AI coding agent its own engineers use",
-      "description": "Perplexity for Engineering is out today in the Perplexity Mac app and on the command line. The new AI coding agent can switch models in the middle of a task.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/17/perplexity-for-engineering-mac-ai-coding-agent/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-17T18:02:15.000Z"
-    },
-    {
-      "id": "d008ad235bf544fa",
-      "title": "Meta’s Muse wants to be the voice of your app",
-      "description": "The same model powering Muse's voice interactions is now available to developers.",
-      "url": "https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:00:31.000Z"
-    },
-    {
-      "id": "5614c27654b727d9",
-      "title": "Claude will now let you trigger tasks and write emails by voice",
-      "description": "Claude can also now live translate a conversation with another person",
-      "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-17T18:00:08.000Z"
     }
   ],
-  "lastUpdated": "2026-12-17T21:34:37.698Z",
+  "lastUpdated": "2026-12-18T11:41:46.914Z",
   "sources": [
     "TechCrunch",
     "The Verge",
