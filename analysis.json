@@ -1,41 +1,13 @@
 {
-  "executiveSummary": "The latest technology news highlights AI/ML developments, hardware releases, and industry shifts, with a focus on Apple, cybersecurity, and emerging technologies.",
-  "takeaways": [
-    {
-      "title": "AI-driven cyberattacks",
-      "description": "Cybersecurity leaders are concerned about AI-driven cyberattacks, and some believe the worst is yet to come (TechCrunch)."
-    },
-    {
-      "title": "AI security",
-      "description": "AI security is not a major concern for Andreessen Horowitz's star AI investor Martin Casado (TechCrunch)."
-    },
-    {
-      "title": "ChatGPT and AI",
-      "description": "OpenAI's GPT-Live-1.2 model adds live video, and Skydive voice control is now available on Windows (The Verge)."
-    }
-  ],
-  "trends": [
-    "AI/ML",
-    "Cybersecurity",
-    "Apple",
-    "Emerging technologies"
-  ],
-  "worthWatching": [
-    "Meta's use of Muse AI for ad targeting (MacRumors)",
-    "The rise of reverse acquihires in the tech industry (The Verge)"
-  ],
-  "engineeringPerspective": [
-    "The importance of securing smart devices, as seen in the Govee security flaws (MacRumors)",
-    "The impact of AI-driven cyberattacks on software engineers and tech professionals"
-  ],
+  "generatedAt": "2026-12-19T20:41:47.413Z",
+  "executiveSummary": "AI analysis is temporarily unavailable. Please check back later.",
+  "takeaways": [],
+  "trends": [],
+  "worthWatching": [],
+  "engineeringPerspective": [],
   "statistics": {
-    "totalArticles": 30,
-    "totalSources": 4,
-    "mostMentionedTopics": [
-      "AI/ML",
-      "Apple",
-      "Cybersecurity"
-    ]
-  },
-  "generatedAt": "2026-12-19T11:08:45.883Z"
+    "totalArticles": 0,
+    "totalSources": 0,
+    "mostMentionedTopics": []
+  }
 }

@@ -1,6 +1,183 @@
 {
   "articles": [
     {
+      "id": "3068827cd23806ed",
+      "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
+      "description": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact.\nAt the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives you",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/health-stats.png?w=1600",
+      "url": "https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T20:30:00.000Z"
+    },
+    {
+      "id": "52146933e158cf45",
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "description": "Anthropic said, \"We expect this approach to be unpopular.\"",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T20:05:57.000Z"
+    },
+    {
+      "id": "3c1b409644c1ce91",
+      "title": "The Xteink X4 Classic is a great mini-reader, but it’s not really distraction-free",
+      "description": "For the $59 it's selling for right now, the X4 Classic packs quite the punch, but beware the allure of its app store.",
+      "url": "https://techcrunch.com/2026/12/19/the-xteink-x4-classic-is-a-great-mini-reader-but-its-not-really-distraction-free/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "35dd98ae3947f86f",
+      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+      "description": "Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon\t\n\nWith Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T18:00:00.000Z"
+    },
+    {
+      "id": "eaf74d0796a73295",
+      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
+      "description": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T17:55:45.000Z"
+    },
+    {
+      "id": "e1c83c15e1d9afa7",
+      "title": "The best gadgets to make traveling easier this holiday season",
+      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
+      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T17:23:18.000Z"
+    },
+    {
+      "id": "bd6133080b7877fc",
+      "title": "Grok Build can now run Xcode on a virtual Mac",
+      "description": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-build-virtual-mac.png?w=1600",
+      "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T17:00:55.000Z"
+    },
+    {
+      "id": "235237ac66df7287",
+      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
+      "description": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release.\nThe good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden, and the latest upda",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/disbar.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T16:30:57.000Z"
+    },
+    {
+      "id": "755ab545cc6ab5b8",
+      "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
+      "description": "Amazon today kicked off its \"Super Saturday\" event, which marks the final Saturday for holiday shopping before Christmas arrives next week. This event is full of gift ideas across numerous categories, with discounts on TVs, chargers, headphones, video games, toys, and much more.\r\n\r\nTVs and Monitors\n",
+      "image": "https://images.macrumors.com/article-new/2026/11/hisense-tv-black-friday.jpeg",
+      "url": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T15:39:08.000Z"
+    },
+    {
+      "id": "d9c15b9336b6b1a3",
+      "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
+      "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic design. Apple has yet to announce a reop",
+      "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
+      "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T15:34:46.000Z"
+    },
+    {
+      "id": "8fce3081f5eef150",
+      "title": "The Verge’s 2026 holiday gift guide for kids",
+      "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving targ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T15:00:00.000Z"
+    },
+    {
+      "id": "f5f7771a942de189",
+      "title": "The year AI got better, and the backlash got worse",
+      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrie",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T15:00:00.000Z"
+    },
+    {
+      "id": "310998bb18ab711a",
+      "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T14:25:00.000Z"
+    },
+    {
+      "id": "652ec2e2e0d8f3e1",
+      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
+      "description": "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the public release.\r\n\r\n\r\nThis week also saw th",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
+      "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T14:00:12.000Z"
+    },
+    {
+      "id": "67309d401245e7b3",
+      "title": "Of course AI can’t make GTA VI",
+      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "id": "8eeb0e3ffa471075",
+      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
+      "description": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings\t\n\nA video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside r",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T14:00:00.000Z"
+    },
+    {
+      "id": "ceb4eea756b223e8",
+      "title": "Our favorite Installer things of 2026",
+      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Mira Murati and AI computers and professional stone ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T13:00:00.000Z"
+    },
+    {
+      "id": "870fd53267787ed8",
+      "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
+      "description": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T12:59:57.000Z"
+    },
+    {
       "id": "d7d80745bbe0c34a",
       "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
       "description": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free.\nmore…",
@@ -116,184 +293,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-18T22:42:00.000Z"
-    },
-    {
-      "id": "2c357f0c94728f15",
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "description": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" say",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T22:37:33.000Z"
-    },
-    {
-      "id": "67917f0756d416a4",
-      "title": "Sequoia’s returns hold up, most of its peers do not, UC’s portfolio indicates",
-      "description": "In venture, one great fund rarely guarantees the next, and breaking up with a manager is a lot harder than it sounds.",
-      "url": "https://techcrunch.com/2026/12/18/sequoias-returns-hold-up-most-of-its-peers-do-not-ucs-portfolio-indicates/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T22:30:13.000Z"
-    },
-    {
-      "id": "430d08f78081fdb7",
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "description": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "url": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T22:19:44.000Z"
-    },
-    {
-      "id": "400e629f164fb77b",
-      "title": "Petlibro Luma Review: Three Kittens vs. an Automatic Litter Box With an AI Camera",
-      "description": "Petlibro's Luma is an iPhone-connected smart litter box that cleans waste automatically and keeps track of cat health and weight.\r\n\r\n\r\nI've been testing the Luma for about two months now, subjecting it to daily use by three kittens and multiple rounds of deep cleaning. I ended up appreciating the cl",
-      "image": "https://images.macrumors.com/article-new/2026/12/petlibro-luma-litter-box.jpg",
-      "url": "https://www.macrumors.com/review/petlibro-luma/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T21:55:42.000Z"
-    },
-    {
-      "id": "434a230ab095731d",
-      "title": "WhatsApp is testing a welcome redesign of its chat bar on iOS",
-      "description": "Following WhatsApp’s gradual adoption of Liquid Glass across several elements of its interface, the app is now working on a revamped message composer. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T21:34:12.000Z"
-    },
-    {
-      "id": "48de34a27b48b2be",
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "description": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "url": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T20:48:26.000Z"
-    },
-    {
-      "id": "ea0b5345ecf8dbef",
-      "title": "iOS 27.3’s redesigned Apple Health app requires newer iPhone model",
-      "description": "iOS 27.3 launched this week with an all-new Apple Health experience, but it’s only available on AI-compatible iPhone models. Here’s why.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/apple-health-app-ios-27-3-heart.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-3s-redesigned-apple-health-app-requires-newer-iphone-model/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T20:42:33.000Z"
-    },
-    {
-      "id": "304346ac71d0e610",
-      "title": "Apple Ordered to Pay $2 in Legal Dispute",
-      "description": "In 2025, Apple was ordered to pay $110 million in damages to Spanish company TOT Power Control after a jury found wireless chips in iPhones, iPads, and Apple Watches violated one of TOT's 3G patents. However, Reuters today reported that a U.S. judge reduced the damages Apple owes to just $2, saying ",
-      "image": "https://images.macrumors.com/article-new/2021/04/Apple-Logo-Cash-Yellow.jpg",
-      "url": "https://www.macrumors.com/2026/12/18/apple-ordered-to-pay-2-dollars-in-legal-dispute/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T20:40:17.000Z"
-    },
-    {
-      "id": "19c42dcbd2f59a1e",
-      "title": "Apple now owes just $2 rather than $110.7 million in patent dispute",
-      "description": "More than a year after a jury found that Apple owed a Spanish company $110.7 million in patent infringement damages, a federal judge has effectively wiped out the damages award, while upholding the infringement finding. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Apple-generates-2.4-million-per-employee-but-is-only-third-in-the-ranking.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/apple-now-owes-just-2-rather-than-110-7-million-in-patent-dispute/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T20:30:50.000Z"
-    },
-    {
-      "id": "279978547282bf4a",
-      "title": "Apple TV has five hit shows named TV’s best of the year",
-      "description": "This week the Television Critics Association named its 20 best TV shows of the year, and Apple TV topped all other streamers and studios with five series making the list.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-tvos26-screensaver-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/apple-tv-has-five-hit-shows-named-tvs-best-of-the-year/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T19:58:53.000Z"
-    },
-    {
-      "id": "604d1fb6295d8697",
-      "title": "Channels cord-cutting app adds iPhone Duo support, much more",
-      "description": "Channels is a powerful cord-cutting app that lets you watch, record, and organize your TV shows and movies. The Channels team recently announced several updates to the platform, including iPhone Duo optimization and more.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/channels-7-5-og.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/18/channels-7-5-dvr-iphone-duo-new-features/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T19:45:46.000Z"
-    },
-    {
-      "id": "562a82c5c5f5b205",
-      "title": "HomeKit Weekly: Kick off your smart home in 2027 with the Onvis Matter smart plug",
-      "description": "If you’re looking to kick off your smart home in 2027, don’t start with a smart lock or a thermostat that requires a more complicated installation. Start with an easy-to-install smart plug. The Onvis S4AM is a new Matter over Thread smart plug that turns a lamp, fan, coffee pot, humidifier, etc., in",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley-1.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/onvis-matter-thread-smart-plug-apple-home/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T19:36:00.000Z"
-    },
-    {
-      "id": "22a39af2f1f8628c",
-      "title": "TechCrunch’s 2027 event calendar features Austin, Miami, NYC, and more along the road to Disrupt",
-      "description": "In 2027, all roads will lead to Disrupt, as we gather founders, innovators, and investors across a wider range of cities than we have in years.",
-      "url": "https://techcrunch.com/2026/12/18/techcrunchs-2027-event-calendar-features-austin-miami-nyc-and-more-along-the-road-to-disrupt/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T19:29:10.000Z"
-    },
-    {
-      "id": "532713b32c448901",
-      "title": "Raycast’s new Mac app works with the Claude or ChatGPT subscription you already have",
-      "description": "Raycast Agents is a new Mac app that lets you switch between Claude Code and Codex without starting a new conversation. The makers of the popular Spotlight alternative have released a separate Mac app for longer tasks. Meanwhile, Raycast for iOS added Clipboard History in the latest update.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-agents.jpg?quality=82&#038;strip=all&#038;w=1200",
-      "url": "https://9to5mac.com/2026/12/18/raycast-agents-mac-claude-code-codex/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T19:24:24.000Z"
-    },
-    {
-      "id": "5cc4349e3fa861fb",
-      "title": "Vampire Survivors’ new ‘time-waster’ party spinoff is free until Sunday",
-      "description": "Vampire Survivors developer Poncle's next title is Vampire Party, a party game with a retro style where you throw rocks at your opponents. It's out now on Steam, and you can get it for free until December 20th at 11AM ET. After that, it will cost $1.99.\nVampire Party seems to be inspired by Nintendo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1059335/vampire-survivors-party-poncle",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T19:01:12.000Z"
-    },
-    {
-      "id": "0a8a90ec394ed363",
-      "title": "iOS 27.4 reveals new features coming to iPhone Duo, Siri AI, more",
-      "description": "iOS 27.4 debuted this week in beta with a handful of new features, but leaker pdfu has uncovered several other changes in the works as revealed by the code. Here’s what’s coming.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-27-4-icon-dark-fi.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/ios-27-4-reveals-new-features-coming-to-iphone-duo-siri-ai-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T18:23:30.000Z"
-    },
-    {
-      "id": "9af2ea3735289dbb",
-      "title": "CarPlay upgrades keep coming with these 10 AI chatbot apps",
-      "description": "Apple added support for voice-based conversational apps in CarPlay with iOS 26.4. Now there are 10 AI apps for iPhone that work with CarPlay, including three that added support this month alone.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/carplay-ai-apps.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/18/ai-chatbot-apps-for-carplay/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T18:07:32.000Z"
-    },
-    {
-      "id": "3b7d329b344a4c4f",
-      "title": "The MacRumors Show: 2026 Year-in-Review",
-      "description": "On the last episode of The MacRumors Show for 2026, we look back at Apple's biggest announcements, surprises, and disappointments of 2026, from the MacBook Neo and Siri AI to the iPhone Duo and the first touchscreen Mac.\r\n\r\nSubscribe to The MacRumors Show YouTube channel for more videos\n\r\nIn a year ",
-      "url": "https://www.macrumors.com/2026/12/18/the-macrumors-show-2026-year-in-review/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T17:30:12.000Z"
     }
   ],
-  "lastUpdated": "2026-12-19T11:07:44.084Z",
+  "lastUpdated": "2026-12-19T20:39:03.017Z",
   "sources": [
     "TechCrunch",
     "The Verge",
