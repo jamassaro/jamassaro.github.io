@@ -1,6 +1,44 @@
 {
   "articles": [
     {
+      "id": "bc78ef5c6e3ff491",
+      "title": "Apple says its Siri team is building the ‘next generation of agents’",
+      "description": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/Seeing-Siri-AI-in-action-has-me-excited-for-the-future.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/19/apple-siri-ai-agents-on-device/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T22:11:01.000Z"
+    },
+    {
+      "id": "eb1efbc897199acb",
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "description": "NYC passed a separate ban on December 12.",
+      "url": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T21:26:42.000Z"
+    },
+    {
+      "id": "dde85349828ff8bb",
+      "title": "Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My",
+      "description": "Ever since the opening of the Find My network to third-party accessory makers, there’s been a boatload of options to choose from on the market. Many of the options have been going for unique form factors, such as one that can fit into your wallet.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04573-2-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-19T20:55:20.000Z"
+    },
+    {
+      "id": "624f6be4ddbc4b57",
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "description": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-19T20:43:28.000Z"
+    },
+    {
       "id": "3068827cd23806ed",
       "title": "Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data",
       "description": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact.\nAt the end of the year, Spotify Wrapped-style data recap features are all the rave. Health Stats gives you",
@@ -90,12 +128,12 @@
     {
       "id": "d9c15b9336b6b1a3",
       "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. Opened in 2002, Apple King of Prussia still has a classic design. Apple has yet to announce a reop",
+      "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. The store opened in its current space in 2012 and still has a classic design. Apple has yet to ann",
       "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
       "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-19T15:34:46.000Z"
+      "publishedAt": "2026-12-19T15:34:35.000Z"
     },
     {
       "id": "8fce3081f5eef150",
@@ -254,48 +292,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-18T23:46:40.000Z"
-    },
-    {
-      "id": "6c13297531a9edb7",
-      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
-      "description": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
-      "url": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T23:43:27.000Z"
-    },
-    {
-      "id": "e3acf1864dc4e7de",
-      "title": "ChatGPT Voice Gets Live Video With New GPT-Live-1.2 Model",
-      "description": "OpenAI today announced a new voice model, GPT-Live–1.2. The model gains live video, so it can listen, speak, and see all at once.\r\n\r\n\r\nUsers can send live video from the iPhone's camera or use screen sharing during a voice conversation, which OpenAI says is useful for step-by-step guidance, proactiv",
-      "image": "https://images.macrumors.com/article-new/2025/12/openai-logo-blue.jpg",
-      "url": "https://www.macrumors.com/2026/12/18/chatgpt-voice-live-video/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T23:07:29.000Z"
-    },
-    {
-      "id": "7c0f4c72d1c81f9a",
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "description": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initi",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSC04475_processed.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T23:04:08.000Z"
-    },
-    {
-      "id": "ccbebcf46a6fe29e",
-      "title": "Apple News+ puzzles are now available in more countries",
-      "description": "Among the many new features Apple introduced with this Monday’s release of iOS 27.3 and its counterparts is an expansion of its Apple News+ puzzle collection, which had previously been limited to the US and English-speaking Canada. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/05/crossword-quartiles-games.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T22:42:00.000Z"
     }
   ],
-  "lastUpdated": "2026-12-19T20:39:03.017Z",
+  "lastUpdated": "2026-12-20T11:18:00.201Z",
   "sources": [
     "TechCrunch",
     "The Verge",
