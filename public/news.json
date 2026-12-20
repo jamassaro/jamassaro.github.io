@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "id": "dde1939761b1a670",
+      "title": "The underrated pleasures of an internet radio",
+      "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
+      "url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T18:34:00.000Z"
+    },
+    {
+      "id": "f91411cb6eda8ac3",
+      "title": "The Verge’s 2026 holiday gift guide",
+      "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things r",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T18:00:00.000Z"
+    },
+    {
+      "id": "028022ba4c174e8a",
+      "title": "Apple plans to open up three iPhone features to third-party smartwatches in Japan",
+      "description": "Apple is working to let iPhone users in Japan reply to message notifications directly on third-party smartwatches in 2027. That’s according to the Japan Fair Trade Commission.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/20/iphone-notification-replies-third-party-smartwatches-japan/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T17:44:44.000Z"
+    },
+    {
+      "id": "acf3734c375fbc0a",
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "description": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T17:26:34.000Z"
+    },
+    {
+      "id": "0be48638d3146547",
+      "title": "iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28",
+      "description": "iPhone Duo has been a wonderful phone to use, but that doesn’t mean it’s perfect. Hardware wise, I’m actually quite happy with it – except for a lack of face unlock on the inner display. On the software side of things, though, there’s a handful of things I’d like to see Apple improve on.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T17:17:42.000Z"
+    },
+    {
+      "id": "1273b2020e4f7f81",
+      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
+      "description": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
+      "url": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T17:05:00.000Z"
+    },
+    {
+      "id": "c97d6646015fe786",
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "description": "Martin Casado has gone so all-in on AI that he's building a persistent world inspired by Westworld, and he's turned his house over to Grokbot and letting it build a \"Weird Science\" home.",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T16:10:00.000Z"
+    },
+    {
+      "id": "ce6b5c7136ad4b8e",
+      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
+      "description": "Unfortunately, only the black version of the Ace is steeply discounted right now. | Photo: Chris Welch / The Verge\t\n\nThe best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ab",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25475342/DSCF7284.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T14:00:00.000Z"
+    },
+    {
+      "id": "9f150a3db55d1a8d",
+      "title": "The US is supercharging car dependency",
+      "description": "Image: Getty Images | Getty Images\t\n\nThis is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the costs of car ownership, follow Andrew J. Hawkins. The Stepback arrives in our subscribers' inboxes on Sunday at 8AM ET. Opt in for The Stepback here. ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2198788504.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/column/1057494/car-dependency-trump-mass-transit",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T13:00:00.000Z"
+    },
+    {
+      "id": "194bf10182da09eb",
+      "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+      "description": "OpenAI CEO Sam Altman at the G20 Leaders' banquet. | AFP via Getty Images\t\n\nOpenAI says it has solved one of mathematics' most fiendish open problems, overcoming a challenge that has eluded some of the world's best mathematicians for decades. If verified, it would add to a growing series of groundbr",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T11:59:15.000Z"
+    },
+    {
       "id": "bc78ef5c6e3ff491",
       "title": "Apple says its Siri team is building the ‘next generation of agents’",
       "description": "Apple’s Siri team is apparently building AI agents designed to run on devices like the iPhone. In a new job listing, Apple says it is “building the next generation of agents and deploying them at the largest customer scale in the world.”\nmore…",
@@ -194,107 +290,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "id": "ceb4eea756b223e8",
-      "title": "Our favorite Installer things of 2026",
-      "description": "Hi, friends! Welcome to Installer No. 156, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, stay warm, and also you can read all the old editions at the Installer homepage.)\nThis week, I've been reading about Mira Murati and AI computers and professional stone ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-156.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1059462/best-things-installer-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T13:00:00.000Z"
-    },
-    {
-      "id": "870fd53267787ed8",
-      "title": "Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more",
-      "description": "While shipping times are starting to slip beyond the big day now, that’s not the case for everything and there are, either way, still some seriously notable Apple deals at the ready this weekend with Amazon’s Super Saturday Sale in full swing. It’s almost hard to believe you can still score AirPods ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Christmas-Apple-deals.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T12:59:57.000Z"
-    },
-    {
-      "id": "d7d80745bbe0c34a",
-      "title": "Just saw Avengers: Doomsday? Here’s how to read Secret Wars on iPhone and iPad",
-      "description": "If you’ve seen Avengers: Doomsday and want to get into the comics, Marvel’s 2015 Secret Wars series is a good place to start. You can read all nine issues on iPhone and iPad, and your library card may let you read them for free.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/marvel-comics-doctor-doom-ipad.webp?w=1568",
-      "url": "https://9to5mac.com/2026/12/18/avengers-doomsday-read-secret-wars-iphone-ipad/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T04:00:00.000Z"
-    },
-    {
-      "id": "8513e675889d9019",
-      "title": "Cybersecurity leaders are not alright",
-      "description": "A massive uptick in AI-driven cyberattacks has CISOs on notice, alarmed, and freaked out about their ability to defend against cybercriminal and government attackers. Some believe the worst is yet to come.",
-      "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T02:45:00.000Z"
-    },
-    {
-      "id": "ffca0dfa4c36e2c2",
-      "title": "Meta to Use Muse AI Chats for Facebook and Instagram Ads",
-      "description": "Meta is adding a new \"Interests\" connector to its Muse AI agent that will let Muse share a summary of user interests and shopping preferences with Facebook and Instagram for ad targeting, reports Axios.\r\n\r\n\r\nExisting Muse users will be able to opt in to Interests when it rolls out, but for new Muse ",
-      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
-      "url": "https://www.macrumors.com/2026/12/18/meta-muse-chats-ad-targeting/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T01:56:53.000Z"
-    },
-    {
-      "id": "6a7271b5eb64243d",
-      "title": "Apple cites OpenAI’s own defense against xAI in bid to dismiss countersuit",
-      "description": "Apple has filed a motion to dismiss OpenAI’s counterclaims of trade secret theft and unfair competition in the lawsuit it brought against the ChatGPT maker earlier this year. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-02.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/apple-cites-openais-own-defense-against-xai-in-bid-to-dismiss-countersuit/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T01:54:37.000Z"
-    },
-    {
-      "id": "34a24bb95ca74539",
-      "title": "Govee Security Flaws Exposed 37 Million Smart Home Devices",
-      "description": "Serious security flaws in the Govee app could have let a hacker access 37 million Govee devices worldwide, reports The Verge. Luckily, the hacker who found the flaws shared them with Govee instead of exploiting them.\r\n\r\n\r\nSammy Azdoufal found the vulnerabilities in early October and brought the prob",
-      "image": "https://images.macrumors.com/article-new/2026/03/govee-chromatic-lights-1.jpg",
-      "url": "https://www.macrumors.com/2026/12/18/govee-security-flaws/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T01:15:37.000Z"
-    },
-    {
-      "id": "d4bb1f1468ec84ac",
-      "title": "What Colossal didn’t say about its dire wolves",
-      "description": "The dire wolf story is coming apart.",
-      "url": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T01:10:18.000Z"
-    },
-    {
-      "id": "9a068d5611ec7501",
-      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
-      "description": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacke",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/asus-googlebook-android-17.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-18T23:47:42.000Z"
-    },
-    {
-      "id": "66cf13dbc221e778",
-      "title": "9to5Mac Daily: December 18, 2026 – iPhone 18 details, Apple Sports update",
-      "description": "Listen to a recap of the top stories of the day from 9to5Mac. 9to5Mac Daily is available on iTunes and Apple’s Podcasts app, Stitcher, TuneIn, Google Play, or through our dedicated RSS feed for Overcast and other podcast players.\nSponsored by Lexar: Meet Lexar Muse, the world’s thinnest portable SSD",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2021/12/9to5Mac-Daily-art-lead.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/18/daily-december-18-2026/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-18T23:46:40.000Z"
     }
   ],
-  "lastUpdated": "2026-12-20T11:18:00.201Z",
+  "lastUpdated": "2026-12-20T20:50:09.415Z",
   "sources": [
     "TechCrunch",
     "The Verge",
