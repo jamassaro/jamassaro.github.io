@@ -1,6 +1,133 @@
 {
   "articles": [
     {
+      "id": "bb57a69da5b0ba49",
+      "title": "OpenAI’s Skydive ‘gives great demo’ on iPhone and Mac, as Steve might have said",
+      "description": "OpenAI’s Skydive appears to give an incredible new way to turn your Mac or iPhone into a remarkably intelligent agent. The company’s video was almost jaw-dropping in its capabilities.\nHowever, the experience of early adopters suggests that its current iteration might give great demo, but be both wil",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Open-Ai-Skydive-costs-and-risks.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/21/openais-skydive-gives-great-demo-on-iphone-and-mac-as-steve-might-have-said/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-21T13:21:59.000Z"
+    },
+    {
+      "id": "235519dce78eb7e4",
+      "title": "Apple Released the Original AirPods Over 10 Years Ago",
+      "description": "Saturday marked 10 years since the original AirPods reached customers, just six days before Christmas in 2016.\r\n\r\n\r\nApple unveiled AirPods at its September 7 event, shortly after confirming that the iPhone 7 and iPhone 7 Plus would lack a headphone jack. The company initially planned a late October ",
+      "image": "https://images.macrumors.com/article-new/2022/12/Original-AirPods-iPhone-7.jpeg",
+      "url": "https://www.macrumors.com/2026/12/21/apple-released-the-original-airpods-10-years-ago/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-21T13:03:01.000Z"
+    },
+    {
+      "id": "425214628e4e910c",
+      "title": "Halide developer weighs in on whether the iPhone Duo cameras are good enough",
+      "description": "One of the biggest compromises you have to make when choosing the iPhone Duo over the iPhone 18 Pro are the photographic ones. \nYou’d expect the developer of Halide to be particularly critical of these, but Ben Sandofsky’s photographic review of the device is rather balanced, including pointing out ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04556-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/21/halide-developer-weighs-in-on-whether-the-iphone-duo-cameras-are-good-enough/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-21T12:21:33.000Z"
+    },
+    {
+      "id": "3352880e613c26f5",
+      "title": "When we look at AI all we see is ourselves",
+      "description": "Most of the time, when people talk about AI, the only thing they see is themselves. It is why Mark Zuckerberg imagines automating his personal and family life; why Dario Amodei and Sam Altman imagine a god-machine that, not coincidentally, makes them the most powerful men on Earth; why Jensen Huang ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-LOPATTO.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1056947/narcissus-died-you-know",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-21T12:00:00.000Z"
+    },
+    {
+      "id": "63f1b2ef38dd5d66",
+      "title": "We’re getting a Halo movie and Warcraft TV series",
+      "description": "Halo and Warcraft are the latest video game franchises set to be adapted for TV and movie theater screens, as part of an expanded partnership between Microsoft's Xbox division and Skydance. Not much is currently known about \"the first-ever Halo feature film\" announced by Xbox on Friday, but Skydance",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23845823/CoOp_0.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/entertainment/1060075/microsoft-skydance-halo-movie-warcraft-tv-series",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-21T11:53:59.000Z"
+    },
+    {
+      "id": "9fc1998ec6861805",
+      "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+      "description": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/STK485_STK414_AI_SAFETY_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-21T02:03:04.000Z"
+    },
+    {
+      "id": "5eec9a05652d3322",
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "description": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-21T01:00:00.000Z"
+    },
+    {
+      "id": "7fda0ab0c0621685",
+      "title": "Hands-on: Belkin’s leather iPhone Duo MagSafe wallet has a kickstand, fits 4 cards",
+      "description": "iPhone Duo, because of its shorter form factor, doesn’t work with most MagSafe accessories on the market. Belkin, along with many other accessory makers, have started producing accessories made for the iPhone Duo, and today we’ll be looking at their MagSafe wallet.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/DSC04470-2048x1024.jpg.jpeg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/20/belkin-magsafe-wallet-made-for-iphone-duo-hands-on/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T23:40:00.000Z"
+    },
+    {
+      "id": "da416a512c30a5bc",
+      "title": "These are the best MacBook deals right now: December 2026 Buyer’s Guide",
+      "description": "In recent years, Macs had been getting more and more affordable. Cheaper starting points, more memory and storage per dollar, and the introduction of MacBook Neo. For the first time, Apple had started to become one of the best values on the market.\nWhile Apple did drastically increase its prices ear",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macbook-pro-proled-xdr-top-down.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T22:21:43.000Z"
+    },
+    {
+      "id": "76a6cbfb1c6ef3ea",
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "description": "\"If it replaces human creativity, then there's a problem.\"",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T21:48:42.000Z"
+    },
+    {
+      "id": "3aeb66f98de87e7f",
+      "title": "Bought one of these iPhones? You have until Monday to claim a share of Apple’s $250 million settlement",
+      "description": "Monday, December 21, is the deadline to submit a claim in Apple’s $250 million settlement over delayed Siri and Apple Intelligence features. If you purchased one of seven eligible iPhone models, you could be entitled to a payment.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/09/siri-glow-activation-iphone-16-pro.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/20/apple-siri-settlement-claim-deadline/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T21:40:12.000Z"
+    },
+    {
+      "id": "eeb63d23aff51377",
+      "title": "Motorola Razr Flex gets US release date & price, specs, and iPhone Duo comparison [Gallery]",
+      "description": "Motorola’s tiny Razr Flex foldable has leaked a lot in the past few days, including an iPhone Duo, revealing its specs, and even the price.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/motorola-razr-flex-wf-leak-1.webp?w=1200",
+      "url": "https://9to5google.com/2026/12/20/motorola-razr-flex-price-release-date-iphone-duo/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-20T21:24:16.000Z"
+    },
+    {
+      "id": "7ffea99661815dc2",
+      "title": "US Senate passes new chip export controls",
+      "description": "The House could take up the bill on Monday.",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-20T21:05:06.000Z"
+    },
+    {
       "id": "dde1939761b1a670",
       "title": "The underrated pleasures of an internet radio",
       "description": "For anyone suffering digital burnout, an internet radio offers a screenless way to listen to thousands of stations worldwide",
@@ -161,138 +288,9 @@
       "source": "TechCrunch",
       "category": "Tech News",
       "publishedAt": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "35dd98ae3947f86f",
-      "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
-      "description": "Amazon’s latest Kindle is down to $119.99 — its lowest price to date — for a limited time. | Image: Amazon\t\n\nWith Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/2026-Kindle-Llifestyle-Press-Image.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T18:00:00.000Z"
-    },
-    {
-      "id": "eaf74d0796a73295",
-      "title": "Perplexity for Mac can now import your Codex and Claude Code setup",
-      "description": "Perplexity launched its own AI coding agent this week. If you already use OpenAI’s Codex or Anthropic’s Claude Code, Perplexity for Mac also now offers to import your projects, skills, and connectors.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/perplexity-mac-app.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/19/perplexity-for-mac-import-codex-claude-code/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T17:55:45.000Z"
-    },
-    {
-      "id": "e1c83c15e1d9afa7",
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "description": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "url": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T17:23:18.000Z"
-    },
-    {
-      "id": "bd6133080b7877fc",
-      "title": "Grok Build can now run Xcode on a virtual Mac",
-      "description": "Grok Build now gives its AI coding agents their own virtual Macs to build and test iPhone apps. You can even take over the Mac and try the app yourself.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-build-virtual-mac.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/19/grok-build-virtual-mac-iphone-apps/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T17:00:55.000Z"
-    },
-    {
-      "id": "235237ac66df7287",
-      "title": "Here’s how I’m keeping the new macOS 27.3 menu bar indicator hidden",
-      "description": "During the macOS 27.3 beta cycle, I shared two Terminal workarounds for hiding the new menu bar indicator. Unfortunately, neither survived Monday’s macOS 27.3 release.\nThe good news is that a free Mac app called Disbar has proved reliable. So far, the indicator has stayed hidden, and the latest upda",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/disbar.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/19/hide-macos-27-3-menu-bar-indicator-disbar/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T16:30:57.000Z"
-    },
-    {
-      "id": "755ab545cc6ab5b8",
-      "title": "Amazon's Final Pre-Holiday Sale Features Deals on Electronics, Accessories, and More",
-      "description": "Amazon today kicked off its \"Super Saturday\" event, which marks the final Saturday for holiday shopping before Christmas arrives next week. This event is full of gift ideas across numerous categories, with discounts on TVs, chargers, headphones, video games, toys, and much more.\r\n\r\nTVs and Monitors\n",
-      "image": "https://images.macrumors.com/article-new/2026/11/hisense-tv-black-friday.jpeg",
-      "url": "https://www.macrumors.com/2026/12/19/amazons-super-saturday-sale/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T15:39:08.000Z"
-    },
-    {
-      "id": "d9c15b9336b6b1a3",
-      "title": "Apple Store in Philadelphia Area Temporarily Closing Next Month",
-      "description": "Apple has announced that its retail store at the King of Prussia shopping mall in the Philadelphia, Pennsylvania area will temporarily close for renovations on Saturday, January 9 at 9 p.m. local time. The store opened in its current space in 2012 and still has a classic design. Apple has yet to ann",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-King-of-Prussia-scaled.jpeg",
-      "url": "https://www.macrumors.com/2026/12/19/apple-store-king-of-prussia-renovations/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T15:34:35.000Z"
-    },
-    {
-      "id": "8fce3081f5eef150",
-      "title": "The Verge’s 2026 holiday gift guide for kids",
-      "description": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider, finding a holiday gift that will delight the little ones in your life can feel like trying to hit a moving targ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268757_2026_gift_guides_UNDER_25_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "id": "f5f7771a942de189",
-      "title": "The year AI got better, and the backlash got worse",
-      "description": "Today, Verge senior AI reporter Hayden Field is back for our end-of-year AI review, where we dig into your questions about AI and how we cover it. And we had a lot to cover.\nThis was the year AI went from chatbots to agents, when the models got shockingly more capable, and the public got even angrie",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268921_Decoder_Lead_Art_for_12_19_EOY_AI_wrapup_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/podcast/1059120/ai-backlash-2026-anthropic-openai-jensen-huang-nvidia-year-end-review",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T15:00:00.000Z"
-    },
-    {
-      "id": "310998bb18ab711a",
-      "title": "Apple @ Work: Exhibitly turns iPhone text messages into court-ready PDFs on your Mac",
-      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organi",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/19/exhibitly-turns-iphone-text-messages-into-court-ready-pdfs-on-your-mac/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T14:25:00.000Z"
-    },
-    {
-      "id": "652ec2e2e0d8f3e1",
-      "title": "Top Stories: iOS 27.3 Released, iOS 27.4 Beta, Apple Watch Redesigns, and More",
-      "description": "Barring any last-minute surprises, Apple's final releases of 2026 arrived this week in the form of iOS 27.3 and related updates. The updates delivered a number of new features, although a couple of Apple Watch features from the betas didn't make it into the public release.\r\n\r\n\r\nThis week also saw th",
-      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-19a.jpg",
-      "url": "https://www.macrumors.com/2026/12/19/top-stories-ios-27-3-released/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-19T14:00:12.000Z"
-    },
-    {
-      "id": "67309d401245e7b3",
-      "title": "Of course AI can’t make GTA VI",
-      "description": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game ever in the US, is a huge technical achievement, but also one filled with carefully crafted details that make i",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/GTAVI-18-copy.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T14:00:00.000Z"
-    },
-    {
-      "id": "8eeb0e3ffa471075",
-      "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-      "description": "Finding your name in a TV’s firmware is a surprising occurrence. | Image: Rtings\t\n\nA video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple instances of Rtings' name alongside r",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/rtings-firmware-featured.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-19T14:00:00.000Z"
     }
   ],
-  "lastUpdated": "2026-12-20T20:50:09.415Z",
+  "lastUpdated": "2026-12-21T13:39:53.387Z",
   "sources": [
     "TechCrunch",
     "The Verge",
