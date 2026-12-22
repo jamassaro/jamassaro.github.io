@@ -1,6 +1,126 @@
 {
   "articles": [
     {
+      "id": "8002f90105e327e2",
+      "title": "In a year of Apple price hikes, AirPods 5 surprised by offering more for less",
+      "description": "This was the year when the RAMpocalypse was truly felt by the Apple customer base, with multiple price rises across iPhone, Mac, iPad and even the Apple TV and HomePod lineup saw major price hikes.\nHowever, the launch of AirPods 5 bucked the trend and are one of 2026’s biggest Apple surprises … and ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-better-than-ever.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/22/in-a-year-of-apple-price-hikes-airpods-5-surprised-by-offering-more-for-less/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T12:59:00.000Z"
+    },
+    {
+      "id": "00ec3086e9b68300",
+      "title": "Apple Pay Adds Installment Plans in the UAE",
+      "description": "Apple today announced that Wio Bank is the first card issuer in the United Arab Emirates to offer installment plans via Apple Pay. Eligible Wio Personal credit cardholders can select \"Pay Later\" at checkout to split a purchase into monthly payments. The option is available online, in apps, and in st",
+      "image": "https://images.macrumors.com/article-new/2023/11/apple-pay-feature-dynamic-island.jpg",
+      "url": "https://www.macrumors.com/2026/12/22/apple-pay-adds-installment-plans-in-the-uae/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T12:51:38.000Z"
+    },
+    {
+      "id": "56d2187fec1ba401",
+      "title": "iOS 27 running on a Samsung Galaxy S26 without an emulator",
+      "description": "AI-assisted coding work is producing some impressive and sometimes surprising results – among them, managing to get iOS 27 running on an Android phone.\nTo be clear, this isn’t an emulator, it’s the real thing: iOS 27 running on a Samsung Galaxy S26, albeit with some limitations … \nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27-running-on-a-Samsung-Galaxy-S26-without-an-emulator.webp?w=1376",
+      "url": "https://9to5mac.com/2026/12/22/ios-27-running-on-a-samsung-galaxy-s26-without-an-emulator/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T12:44:16.000Z"
+    },
+    {
+      "id": "6af26ab5156c3fdc",
+      "title": "The danger in Surprise",
+      "description": "Cali Overs was on a school bus when she learned a detention center was coming to town. Overs, then a senior at Dysart High School, and her classmates in Surprise, Arizona, were on their way to a statewide student council conference in late January when the news broke. The Department of Homeland Secu",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268926_ICE_is_fighting_to_open_a_detention_center_next_to_a_chemical_warehouse_CVirginia.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-22T12:30:00.000Z"
+    },
+    {
+      "id": "474061117b3609d8",
+      "title": "Apple Tests Reversing the Order of Photos in Your Library",
+      "description": "Apple is testing a change to the Photos app that would move your most recent photos and videos from the bottom of your photo library to the top.\r\n\r\n\r\nIn a video posted to X, code researcher \"pdfu\" demonstrated the redesigned Library tab. The layout is apparently controlled by an internal setting in ",
+      "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/22/apple-tests-reversing-photos-order/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T12:18:04.000Z"
+    },
+    {
+      "id": "c551358f9355479f",
+      "title": "iPhone 18 camera changes intended to cut costs, says leaker",
+      "description": "Last week gave us a look at some iPhone 18 dummy models with a notable change: the camera bump is completely missing, with the two lenses protruding directly from the back of the case. We now have a plausible explanation for this …\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HZxySAqagAA_oBl.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/22/iphone-18-camera-changes-intended-to-cut-costs-says-leaker/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T12:15:11.000Z"
+    },
+    {
+      "id": "c8cc6839f1f6a812",
+      "title": "The smart home in 2026 was all talk",
+      "description": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. T",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/SMART-HOME.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "1f1dd2a8b7b00e4d",
+      "title": "Massive AT&T data breach to cost carrier $371M, customers get $177M of it",
+      "description": "A massive AT&T data breach back in 2024 saw hackers obtain the personal data of almost all the carrier’s customers. That data included not only customer phone numbers, but also records of who contacted whom.\nThat security and privacy failure is set to cost the carrier a total of $371 million, includ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Massive-ATT-data-breach-to-cost-carrier-371M.webp?w=1500",
+      "url": "https://9to5mac.com/2026/12/22/massive-att-data-breach-to-cost-carrier-371m-customers-get-177m-of-it/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T11:57:17.000Z"
+    },
+    {
+      "id": "1123200e991f1fa5",
+      "title": "Apple @ Work Podcast: What 23 years of Mac consulting teaches you about vendors, device management, and AI support",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizat",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/22/apple-work-podcast-what-23-years-of-mac-consulting-teaches-you-about-vendors-device-management-and-ai-support/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T11:00:00.000Z"
+    },
+    {
+      "id": "f16475bfe3798cf6",
+      "title": "Meta Muses can now talk to each other",
+      "description": "Meta has given its Muse agents the ability to communicate and collaborate with each other on shared goals. The newly announced Muse Network lets your personal Muse connect with Muses owned by family, friends, and colleagues, allowing the agents to coordinate in the background and exchange informatio",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-22T10:41:22.000Z"
+    },
+    {
+      "id": "245cd567502fb2fb",
+      "title": "Arc Browser for Mac and Windows Shuts Down Today",
+      "description": "The Browser Company is shutting down its Arc web browser for Mac and Windows today to focus on its AI-powered successor, Dia. The company says it will deactivate all Arc accounts today and delete the associated personal data within 30 days. Arc Search for iPhone will continue to work, although it lo",
+      "image": "https://images.macrumors.com/t/KFbCWGKYAs3v-cMdDfqyX2cn0KM%3D/400x0/article-new/2026/12/arc-logo-hero-2560x1440-1.jpg?lossy=",
+      "url": "https://www.macrumors.com/2026/12/22/arc-browser-shuts-down-today/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T09:00:08.000Z"
+    },
+    {
+      "id": "d3c8867ecf7d2595",
+      "title": "Your Meta Muse Can Now Make Plans With Your Friend's Muse",
+      "description": "Meta today launched the Muse Network, which allows your Muse AI assistant to talk to the Muse AI assistant of another person, taking over back-and-forth planning tasks like finding out when two people are free for dinner.\r\n\r\n\r\nWhen you connect with someone, your Muse can work with their Muse to hand",
+      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse-network.jpg",
+      "url": "https://www.macrumors.com/2026/12/21/meta-muse-network/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T00:43:15.000Z"
+    },
+    {
       "id": "18d069eca5b82e31",
       "title": "WhatsApp is testing a new way to alert you about incoming messages and calls",
       "description": "WhatsApp is testing a new feature that will let users receive email notifications about messages and calls that couldn’t be delivered to their devices. Here are the details.\nmore…",
@@ -52,7 +172,7 @@
     {
       "id": "08e7daebe0ac4e23",
       "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel.",
+      "description": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-internet-era feel.",
       "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
       "source": "TechCrunch",
       "category": "Tech News",
@@ -173,127 +293,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-21T20:27:18.000Z"
-    },
-    {
-      "id": "3b0d615536696f1a",
-      "title": "Google blames ‘editorial lapse’ for deleted blog post on AI search and traffic declines",
-      "description": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance.",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-21T20:14:47.000Z"
-    },
-    {
-      "id": "7b919c3fc9521108",
-      "title": "Apple asks court to pause discovery in OpenAI’s countersuit",
-      "description": "In addition to asking the court to dismiss OpenAI’s counterclaims in its own trade secret theft lawsuit, Apple has filed a separate motion asking the court to pause discovery related to those counterclaims. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/apple-asks-court-to-pause-discovery-in-openais-countersuit/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T19:58:25.000Z"
-    },
-    {
-      "id": "81fe68d9a4cbc6c0",
-      "title": "Update Now: iOS 27.3.1 Fixes Flaw Possibly Used in Attacks",
-      "description": "iOS 27.3.1 and iPadOS 27.3.1 fix a vulnerability that Apple says may have been used in a sophisticated attack against targeted individuals on versions of iOS before iOS 27.3.\r\n\r\n\r\nApple's security support document says the updates address a MobileBackup flaw that allowed a maliciously crafted SQLite",
-      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
-      "url": "https://www.macrumors.com/2026/12/21/ios-27-3-1-vulnerability-fix/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T19:54:56.000Z"
-    },
-    {
-      "id": "78402fd43f49d778",
-      "title": "Apple will launch 22+ new products next year, here’s what’s coming",
-      "description": "Apple has a huge roadmap of new products rumored to launch in 2027. Here’s everything that’s coming next year.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/apple-will-launch-22-new-products-next-year-heres-whats-coming/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T19:53:21.000Z"
-    },
-    {
-      "id": "7d2a6ce66cbff3bb",
-      "title": "Anthropic upgrades Claude with new Opus 5.6 and Sonnet 5.6 models, details here",
-      "description": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6 today with a focus on coding and design. Sonnet 5.6 is now the default model for free Claude users, and it outscored the previous Opus model on a coding test.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/claude-opus-5-6-sonnet-5-6.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/claude-opus-5-6-sonnet-5-6/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T19:43:59.000Z"
-    },
-    {
-      "id": "45c1f4ed9143bdcd",
-      "title": "MagSafe Monday: Anker’s foldable MagGo charger charges everything with a single cable",
-      "description": "Prepping for Q1 work travel means packing chargers for your iPhone, Apple Watch, and AirPods, and that usually means three cables and at least two wall plugs. The Anker MagGo 3-in-1 foldable charger replaces all of it with one plug, one cable, and a charger that folds down to about the size of a bas",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_3bdf4e.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/anker-maggo-foldable-charger-one-plug-three-devices/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T19:35:00.000Z"
-    },
-    {
-      "id": "fc95772afa99355a",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "description": "Pricing will remain the same for both models.",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-21T19:30:00.000Z"
-    },
-    {
-      "id": "0b2488f7df9de9ad",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "description": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping w",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-21T19:00:00.000Z"
-    },
-    {
-      "id": "a667f940de5da2c9",
-      "title": "Apple releases macOS Golden Gate 27.3.1, alongside updates to older macOS versions [U]",
-      "description": "Just a week after releasing macOS Golden Gate 27.3, Apple is now rolling out macOS 27.3.1, alongside security updates for three older versions of macOS. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macOS-27.3-hero.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1-alongside-updates-to-older-macos-versions/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T18:49:45.000Z"
-    },
-    {
-      "id": "9b2e31a143f46fd4",
-      "title": "Apple Releases macOS Golden Gate 27.3.1",
-      "description": "Apple today released macOS 27.3.1, a minor update for the macOS 27 operating system. macOS 27.3.1 comes a week after Apple launched macOS 27.3.\r\n\r\n\r\nApple says macOS 27.3.1 includes security fixes, with no other information. \r\n\r\nmacOS Golden Gate.  \nRelated Roundup: macOS Golden Gate\nRelated Forum: ",
-      "image": "https://images.macrumors.com/article-new/2026/06/macOS-27-next-to-MacBook-Pro-Running-macOS-27.jpg",
-      "url": "https://www.macrumors.com/2026/12/21/apple-releases-macos-golden-gate-27-3-1/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T18:43:52.000Z"
-    },
-    {
-      "id": "75768bf3393aefbb",
-      "title": "Apple releases iOS 27.3.1 for iPhone, here’s what’s new",
-      "description": "Apple has released a new software update for iPhone users today: iOS 27.3.1. Here’s what’s new.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/iOS-27.3-hero.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/21/apple-releases-ios-27-3-1-for-iphone-heres-whats-new/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T18:39:21.000Z"
-    },
-    {
-      "id": "f5b8168f77e4b321",
-      "title": "Apple Releases iOS 27.3.1 With Security Fixes",
-      "description": "Apple today released iOS 27.3.1 and iPadOS 27.3.1, minor updates to the iOS 27 and iPadOS 27 operating systems. The updates come a week after the launch of iOS 27.3 and iPadOS 27.3.\r\n\r\n\r\nAccording to Apple's release notes for iOS 27.3.1, it includes security fixes. \r\n\r\niOS 27.3 reintroduced a known ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.3.1-on-iOS-26-Wallpaper-Feature-1-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/21/apple-releases-ios-27-3-1-with-bug-fixes/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-21T18:38:34.000Z"
     }
   ],
-  "lastUpdated": "2026-12-21T23:52:13.904Z",
+  "lastUpdated": "2026-12-22T13:03:26.618Z",
   "sources": [
     "TechCrunch",
     "The Verge",
