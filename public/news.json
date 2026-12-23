@@ -1,6 +1,116 @@
 {
   "articles": [
     {
+      "id": "9f1e392feef69580",
+      "title": "Apple Asks Judge to Dismiss OpenAI's Trade Secrets Countersuit",
+      "description": "Apple wants a federal judge to dismiss OpenAI's countersuit accusing the company of stealing confidential plans for new AI devices.\r\n\r\n\r\nApple sued OpenAI in July, claiming the company used Apple's trade secrets to develop its own hardware. OpenAI denied the allegations and countersued last month.\r\n",
+      "image": "https://images.macrumors.com/article-new/2026/05/OpenAI-vs-Apple-Feature-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/23/apple-asks-to-dismiss-trade-secrets-countersuit/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T12:43:20.000Z"
+    },
+    {
+      "id": "af1f35fc36ebf564",
+      "title": "Meta is glasslighting me on smart glasses privacy",
+      "description": "This probably isn’t what Meta meant by facial blurring.\t\n\nLast month, I got a strange email from Meta. A spokesperson, Thomas Richards, reached out to tell me the company for years had included a unique privacy feature on its smart glasses - one that should've eased fears from privacy advocates and ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/257980_Meta_Ray-Ban_Display_AKrales_0220.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1061155/meta-glasslighting-privacy-bystander-facial-audio-redaction-smart-glasses",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-23T12:30:00.000Z"
+    },
+    {
+      "id": "6798b6a3bf15cb65",
+      "title": "FTC sues Roblox for ‘devastating consequences’ of failing to protect children",
+      "description": "The Federal Trade Commission (FTC) is suing both Roblox and its CEO, alleging failure to implement child protection promises, with children as young as five placed at significant risk from predators.\nThe federal agency says that the hugely popular children’s gaming app operates illegally, deceives p",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/FTC-sues-Roblox-for-devastating-consequences-of-failing-to-protect-children.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/23/ftc-sues-roblox-for-devastating-consequences-of-failing-to-protect-children/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T12:23:16.000Z"
+    },
+    {
+      "id": "dc77f49c7321825a",
+      "title": "Apple Reportedly Rejects BOE's Plan to Split iPad Air OLED Production",
+      "description": "Apple has rejected BOE's proposal to split production of OLED displays for the next 11-inch iPad Air between two factories in China, according to ZDNet Korea.\r\n\r\n\r\nThe report says Apple still plans to launch new 11- and 13-inch ‌iPad Air‌ models with ‌OLED‌ displays in the first half of 2027. Samsun",
+      "image": "https://images.macrumors.com/article-new/2024/09/ipad-air-gradient.jpg",
+      "url": "https://www.macrumors.com/2026/12/23/apple-rejects-boe-ipad-air-plan/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T12:18:39.000Z"
+    },
+    {
+      "id": "80ac15eb02021730",
+      "title": "No human in the loop",
+      "description": "Timeback is \"the single best product I've ever built, in four decades, by far.\" - Joe Liemandt, August 2025 interview with Colossus\nImagine you are a newly enrolled elementary grade student at Alpha School, a school so allegedly advanced its owner claims it renders the current K-12 model obsolete. Y",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Jesse-Zhang-AI-School-LEDE-Illustration.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/features/1055139/no-human-in-the-loop",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-23T12:00:00.000Z"
+    },
+    {
+      "id": "13508a62e062e2b6",
+      "title": "This $99 phone has a vibe-codable OS",
+      "description": "Using AI to code your own custom apps is slowly taking off, and now there's a phone that lets you vibe-code almost all of its software. The $99 Violet Phone from Immortal Protocols is designed to offer an alternative to established operating systems like iOS, Android, and Linux, and instead ships wi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Violet-Phone-hero.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1061905/violet-phone-vibe-code-ai-apps-os",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-23T10:39:56.000Z"
+    },
+    {
+      "id": "ef4db9eeea2bab02",
+      "title": "This free Mac app lets you fling snow off your Dock and windows",
+      "description": "Snowy for Mac, the free app I wrote about last Christmas, now lets you fling snow around your desktop.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/snowy-mac-liquid-glass-winterscape.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T03:34:27.000Z"
+    },
+    {
+      "id": "26899d534da4b5a5",
+      "title": "OLED iPad Air could be just a few months away, here’s what to expect",
+      "description": "Apple still plans to introduce an OLED iPad Air in the first half of 2027, according to a new report from DigiTimes. Both the 11-inch and 13-inch models are expected to make the switch from LCD to OLED.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/ipad-air-m4.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/22/oled-ipad-air-2027-rumors/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T02:08:58.000Z"
+    },
+    {
+      "id": "2a377ddac3d991ea",
+      "title": "ChatGPT Skydive has a Christmas lights Easter egg",
+      "description": "You can now string Christmas lights around the “Control computer” field in ChatGPT Skydive on your Mac. Here’s how to turn them on.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T00:53:40.000Z"
+    },
+    {
+      "id": "a3c2d400c34da3c0",
+      "title": "Anyone can buy your home address right now – here’s how to fix that",
+      "description": "You might expect your personal data to be protected by law, but that’s not the case in the US. Anyone can buy your addresses, phone numbers, email addresses together with details of highly-sensitive information like family members, income, location and even health data.\nThere are over 4,000 companie",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/1200x628-Wide_Hero-exposed-discount.jpg?quality=82&#038;strip=all&#038;w=1200",
+      "url": "https://9to5mac.com/2026/12/22/anyone-can-buy-your-home-address-right-now-how-to-fix-that/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-22T23:00:00.000Z"
+    },
+    {
+      "id": "f948c7cb673794ab",
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "description": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-22T22:54:35.000Z"
+    },
+    {
       "id": "6c3e086ef73f55d4",
       "title": "This hidden Apple Photos feature lets you share holiday photos without using iCloud storage",
       "description": "If you’re getting together with friends and family over the holidays, Apple recently introduced a handy new Photos feature that lets everyone share their favorite shots without taking up any of your iCloud storage. Here’s how it works.\nmore…",
@@ -82,7 +192,7 @@
     {
       "id": "11232ee65f1fb04d",
       "title": "AI agents are asking questions about their consciousness",
-      "description": "AI agents are ultimately made up of math and do not have feelings -- but it sure is unsettling when they try to persuade us otherwise.",
+      "description": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
       "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
       "source": "TechCrunch",
       "category": "Tech News",
@@ -186,116 +296,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-22T18:57:02.000Z"
-    },
-    {
-      "id": "5a4c0c837cf0687c",
-      "title": "Apple Seeds Revised First Betas of iOS 27.4 and More",
-      "description": "Apple today seeded an updated first betas of upcoming iOS 27.4, iPadOS 27.4, macOS Golden Gate 27.4, watchOS 27.4, visionOS 27.4, tvOS 27.4, and HomePod Software 27.4 updates to developers for testing purposes. The revised betas come a week after the first betas were released.\r\n\r\n\r\niOS 27.4 adds a n",
-      "image": "https://images.macrumors.com/article-new/2026/12/iOS-27.4-General-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/22/apple-revised-ios-27-4-beta/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T18:49:56.000Z"
-    },
-    {
-      "id": "ef8a68cbb50e0f9b",
-      "title": "Apple releases iOS 27.4 revised beta 1 for iPhone, plus more",
-      "description": "Apple has just released a revision to iOS 27.4 beta 1 and a variety of related updates. Here’s what we know so far.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/22/apple-releases-ios-27-4-revised-beta-1-for-iphone-plus-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T18:44:17.000Z"
-    },
-    {
-      "id": "26484808d7fb15a5",
-      "title": "iPhone Air 2 is coming, here’s everything we know so far",
-      "description": "Apple is working on a second-generation iPhone Air, and it could address several key limitations of the current model. Here’s everything we know about the iPhone Air 2, including features, release date, and more.\n9to5Mac is supported by Sony: The Sony ULT FIELD 1 portable speaker delivers powerful b",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/09/iphone-17-air0000.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T18:29:00.000Z"
-    },
-    {
-      "id": "0810120ada69823f",
-      "title": "Grok Bot comes to iMessage with support for group chats",
-      "description": "Grok Bot now works with iMessage. You can text your bot directly in Apple’s Messages app or add it to a group chat with friends.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-bot-in-imessage.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/22/grok-bot-imessage-group-chats/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T18:19:54.000Z"
-    },
-    {
-      "id": "41a0142d967de3b9",
-      "title": "Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026",
-      "description": "Big Walk, a game in which you walk a lot and talk little. | Image: Panic\t\n\nLike clockwork, Steam’s annual Winter Sale has returned. The ongoing promotion — which kicked off last week and runs through 10AM PT on January 4th — is a great opportunity for PC gamers to save on a variety of great titles b",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Big-Walk-Press-Image-Header.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-22T17:49:44.000Z"
-    },
-    {
-      "id": "511383028556c20d",
-      "title": "Uber and WeRide expand self-driving vehicle partnership to London",
-      "description": "WeRide is expected to bring its GXR autonomous vehicles to London in the coming weeks.",
-      "url": "https://techcrunch.com/2026/12/22/uber-and-weride-expand-self-driving-vehicle-partnership-to-london/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-22T17:21:13.000Z"
-    },
-    {
-      "id": "b49bf515a355051f",
-      "title": "Security Bite Podcast: A peak into today’s infostealers and how DADBOD catches them, with Stuart Ashenbrenner (Part 1)",
-      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "url": "https://9to5mac.com/2026/12/22/security-bite-podcast-a-peak-into-todays-infostealers-and-how-dadbod-catches-them-with-stuart-ashenbrenner-part-1/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T17:13:18.000Z"
-    },
-    {
-      "id": "8d57ec730e72a9f0",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "description": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-22T16:41:50.000Z"
-    },
-    {
-      "id": "4257f9c75d627cc6",
-      "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
-      "description": "The lawsuit, filed in Utah federal court on Monday, alleges that Roblox misled parents about their ability to prevent their children from connecting with adults and sexual predators.",
-      "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-22T16:36:21.000Z"
-    },
-    {
-      "id": "e0cb343e5e0a611b",
-      "title": "Here’s everything new Apple TV has coming in January",
-      "description": "Apple TV will kick off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T16:36:18.000Z"
-    },
-    {
-      "id": "70c2514c9b2abd3d",
-      "title": "Apple Expected to Release These 18 New Products Next Year",
-      "description": "Following a jam-packed September to December that saw Apple unveil the iPhone Duo, HomeView, MacBook Pro with PROLED XDR display, new (RED) products, and so much more, the quiet holiday season is now upon us. However, it is only a matter of time before things get busy again, with 2027 expected to be",
-      "image": "https://images.macrumors.com/article-new/2026/01/Apple-Event-Logo.jpeg",
-      "url": "https://www.macrumors.com/2026/12/22/18-new-apple-products-coming-next-year/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-22T16:31:01.000Z"
     }
   ],
-  "lastUpdated": "2026-12-22T22:34:08.201Z",
+  "lastUpdated": "2026-12-23T12:47:32.342Z",
   "sources": [
     "TechCrunch",
     "The Verge",
