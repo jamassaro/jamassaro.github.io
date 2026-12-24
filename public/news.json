@@ -1,6 +1,165 @@
 {
   "articles": [
     {
+      "id": "72f68cb276170adc",
+      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+      "description": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.\nIn addition to im",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-24T12:34:55.000Z"
+    },
+    {
+      "id": "46311e2f971644be",
+      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
+      "description": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone. This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design.\nI expressed my own view back then on ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T12:32:38.000Z"
+    },
+    {
+      "id": "ddae6c8f545c2b20",
+      "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
+      "description": "Chinese display maker BOE has begun mass-producing OLED panels for the next 11-inch iPad Air after receiving Apple's approval, according to ZDNet Korea. BOE began processing glass for the panels in October while still awaiting Apple's approval.\r\n\r\nrejected BOE's proposal to split the work between tw",
+      "image": "https://images.macrumors.com/article-new/2025/03/m3-ipad-air-blue-hue.jpeg",
+      "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T12:23:04.000Z"
+    },
+    {
+      "id": "c0c197fff51e622f",
+      "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
+      "description": "If the kids are asking where Santa is, we have the map you need. Google now has its annual Santa tracking feature up and running, allowing St. Nick to be tracked in real time on his journey to the North Pole as he starts delivering presents to children around the world.\r\n\r\n\r\nGoogle's Santa Tracker c",
+      "image": "https://images.macrumors.com/article-new/2021/12/santa-tracker.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T12:18:13.000Z"
+    },
+    {
+      "id": "07d24c1d296056c4",
+      "title": "New Leak Shows iPhone 18, 18e, and Air 2 Designs Side-by-Side",
+      "description": "A new image of iPhone 18, iPhone 18e, and iPhone Air 2 dummy models offers another look at their anticipated designs, lending further weight to rumors that the two lower-cost models will be more alike than ever.\r\n\r\nImage via Sonny Dickson.\n\r\nLeaker Sonny Dickson shared the image today, just over a m",
+      "image": "https://images.macrumors.com/article-new/2026/12/sonny-dickson-iphone-18-18e-air-2-dummy-models.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/leak-shows-iphone-18-18e-and-air-2-designs/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T12:07:12.000Z"
+    },
+    {
+      "id": "8fd0f2d92907b17f",
+      "title": "Dutch Court Halts Sales of Meta Ray-Ban and Oakley Glasses",
+      "description": "Apple rival Meta has been told by a Dutch court to immediately stop selling its camera-equipped smart glasses in the Netherlands, after it was decided that the devices make it too easy to record people without their knowledge. The interim ruling covers the models examined by the Amsterdam District C",
+      "image": "https://images.macrumors.com/article-new/2026/09/ray-ban-meta-audio-glasses.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/dutch-court-halts-sales-meta-ray-ban-oakley/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T12:03:43.000Z"
+    },
+    {
+      "id": "f8d397dc30dd8329",
+      "title": "The night sky is not your server farm",
+      "description": "Everyone hates data centers. Or at least everyone hates having data centers near them. But we all apparently want more and more compute power, so what's the solution?\nWhy not just blast the data centers where no one is living? Put them in orbit. Problem solved.\nThat's what SpaceX plans to do, having",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STKS529_DATA_CENTERS_IN_SPACE_B.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-24T12:00:00.000Z"
+    },
+    {
+      "id": "6ebb8ae1c09c0dae",
+      "title": "OpenAI to End ChatGPT and Codex Support for Intel Macs on January 15",
+      "description": "OpenAI will end support for the ChatGPT desktop app, the Codex command-line tool, and the Codex IDE extension on Intel-based Macs on January 15, 2027.\r\n\r\n\r\nOpenAI says it will not disable existing installations, but it will no longer guarantee compatibility or bug fixes after that date. If you need ",
+      "image": "https://images.macrumors.com/article-new/2026/03/ChatGPT-Feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/openai-to-end-chatgpt-and-codex-support-for-intel-macs-on-january-15/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T11:34:10.000Z"
+    },
+    {
+      "id": "01076a8a4f5ff7be",
+      "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+      "description": "The Xtra Muse and the DJI Osmo Pocket 3. | Photo by Sean Hollister / The Verge\t\n\nThe FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra cameras and Skyrover drones. The ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/sean-hollister-verge-331A1409.jpg?quality=90&#038;strip=all&#038;crop=6,0,94,95.799934373975",
+      "url": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-24T11:27:03.000Z"
+    },
+    {
+      "id": "ca57327f96065b3b",
+      "title": "iPhone 20 May Be Thinner With Bigger Battery and Redesigned MagSafe",
+      "description": "Apple's standard iPhone 20 could be thinner and lighter than the iPhone 18 while featuring a higher-capacity battery and a redesigned MagSafe system, according to the Chinese leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nIn a new post on Weibo, the leaker said that Apple could replace the single ring ",
+      "image": "https://images.macrumors.com/article-new/2025/09/iphone-17-ceramic-shield.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/iphone-20-thinner-with-bigger-battery-and-magsafe/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T11:02:31.000Z"
+    },
+    {
+      "id": "8db22fab11763f10",
+      "title": "OpenAI resumes testing model that wrote poetry and held a wedding",
+      "description": "OpenAI says it is once again testing its experimental EIM-1 model \"under more restrictive conditions.\" The model was previously paused after OpenAI discovered that agents had internet access they weren't supposed to, and had begun composing poetry, proposed marriage, and even named a \"daughter.\" Ope",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-24T10:50:37.000Z"
+    },
+    {
+      "id": "1f2b9effd952e5b0",
+      "title": "How to Keep Christmas Songs Out of Your Apple Music Replay",
+      "description": "If you're in charge of the music this Christmas, you can keep the whole family's song requests from counting toward your Apple Music Replay.\r\n\r\n\r\n\r\n2026 Replay at the end of November, but your playlist of the year's most-played songs still updates weekly. ‌Apple Music‌ also uses your listening histo",
+      "image": "https://images.macrumors.com/article-new/2026/10/apple-music-new-logo-red.jpg",
+      "url": "https://www.macrumors.com/2026/12/24/keep-christmas-songs-out-of-replay/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T09:00:11.000Z"
+    },
+    {
+      "id": "70489ff30bd7cc03",
+      "title": "Apple Offering Free Two-Hour Delivery Until Noon Tomorrow",
+      "description": "Apple is offering free two-hour delivery on eligible, in-stock products for those who want to do some last-minute gift shopping. The two-hour delivery upgrade is available through noon local time on December 24 in most metro areas of the U.S. and Canada.\r\n\r\n\r\nTwo-hour delivery is done through courie",
+      "image": "https://images.macrumors.com/article-new/2024/11/Apple-Logo-Gift-feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/23/apple-free-two-hour-delivery-2026/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-24T00:10:57.000Z"
+    },
+    {
+      "id": "7efc0a4c5ed1e9d0",
+      "title": "Should You Upgrade to the 2026 Apple TV 4K?",
+      "description": "At the beginning of 2026, it was possible to get an Apple TV 4K for $129. After a June price increase and a refresh in November, the ‌Apple TV‌ sells for $299. If you have an older ‌Apple TV‌, is upgrading worth the premium?\r\n\r\nSubscribe to the MacRumors YouTube channel for more videos.\n\r\nThere were",
+      "url": "https://www.macrumors.com/2026/12/23/apple-tv-4k-upgrade-video/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T23:34:11.000Z"
+    },
+    {
+      "id": "5b325d1e617a8703",
+      "title": "New Apple Account Rules for California Teens Start January 1",
+      "description": "Starting on January 1, 2027, California users under 18 years old who are creating a new Apple Account will need to have their age confirmed by a parent or guardian.\r\n\r\n\r\nApple detailed the upcoming change in an update to its developer website on age assurance frameworks.\r\n\r\nDevelopers who distribute",
+      "image": "https://images.macrumors.com/article-new/2026/05/Apple-Developer-Feature-Redux.jpg",
+      "url": "https://www.macrumors.com/2026/12/23/apple-account-rules-california/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T23:10:58.000Z"
+    },
+    {
+      "id": "f528ca5aef03db98",
+      "title": "OpenAI is dropping Intel Mac support for ChatGPT and Codex next month",
+      "description": "OpenAI has announced that its ChatGPT app and Codex tools will drop official support for Intel-based Macs next month. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/04/chatgpt-red.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/23/openai-is-dropping-intel-mac-support-for-chatgpt-and-codex-next-month/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-23T22:26:32.000Z"
+    },
+    {
       "id": "776f98f25b97452d",
       "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
       "description": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
@@ -136,167 +295,9 @@
       "source": "MacRumors",
       "category": "Apple News",
       "publishedAt": "2026-12-23T18:46:02.000Z"
-    },
-    {
-      "id": "ef605414630df499",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "description": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-23T18:12:10.000Z"
-    },
-    {
-      "id": "f249752775c0512e",
-      "title": "YouTube Music rolling out fullscreen cover art, Library pinning",
-      "description": "Following the split view Now Playing redesign on Android, YouTube Music is rolling out fullscreen cover art and Library pinning.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/youtube-music-logo-circle-1.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5google.com/2026/12/23/youtube-music-fullscreen-art-library-pins/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T18:09:26.000Z"
-    },
-    {
-      "id": "43e0e36bf1b52151",
-      "title": "Apple Home has two new products launching next year, here’s what’s coming",
-      "description": "Apple has 22+ products rumored to launch next year, including two new Apple Home devices. Here’s what’s coming.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T18:02:27.000Z"
-    },
-    {
-      "id": "67492eab811d4c44",
-      "title": "Apple's TikTok Account Apparently Hacked [Update: Fixed]",
-      "description": "Apple's TikTok account seems to have been breached, with the @apple username on TikTok stolen.\r\n\r\n\r\nThe Apple TikTok account has been renamed to insta.q._2, and the @apple name has been assigned to a different account that has no followers or posts.\r\n\r\nIf Apple's account was taken over, the person o",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-tiktok-account-hacked.jpg",
-      "url": "https://www.macrumors.com/2026/12/23/apples-tiktok-account-apparently-hacked/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T17:09:03.000Z"
-    },
-    {
-      "id": "2277c4700abb7b00",
-      "title": "Apple Warns Screen Protectors Could Damage iPhone Duo Inner Display",
-      "description": "Apple has warned iPhone Duo owners that using a screen protector on the inside of the device could damage the folding display.\r\n\r\n\r\nApple's iPhone User Guide already cautions that a screen protector can affect display performance of the ‌iPhone Duo‌. In a new support document published this week, Ap",
-      "image": "https://images.macrumors.com/article-new/2026/10/iPhone-Duo-Open-large-scaled-feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/23/screen-protectors-damage-iphone-duo-inner-display/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T17:00:10.000Z"
-    },
-    {
-      "id": "7d2b9ba3c8711310",
-      "title": "Pluribus season 2 gets new update as higher episode count revealed",
-      "description": "Pluribus season 2 is currently in the works, and star Rhea Seehorn provided an update on a recent appearance on Jimmy Kimmel Live.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/pluribus-s1-seehorn-stadium.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/23/pluribus-season-2-gets-new-update-as-higher-episode-count-revealed/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T16:48:31.000Z"
-    },
-    {
-      "id": "b8ced3c592f318a6",
-      "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
-      "description": "Ahead of CES 2027 getting underway in about two weeks, Samsung has teased some of the announcements it plans to make at the show. In addition to a teaser for the \"next era of TV\" it shared earlier this week, Samsung announced a new induction cooktop that will ensure a pot doesn't accidentally boil o",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/samsung.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-23T16:46:55.000Z"
-    },
-    {
-      "id": "4d241a8efb501bb3",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "description": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "url": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-23T16:43:29.000Z"
-    },
-    {
-      "id": "442561fdbbf0ca6f",
-      "title": "Why Apple Scaled Back Its iPhone 20 Pro Redesign",
-      "description": "Screws may have caused the glass on an early version of the iPhone 20 Pro to crack during assembly, Bloomberg's Mark Gurman has suggested.\r\n\r\n\r\nOn the latest episode of the \"Power On\" podcast, Gurman's colleague Chris Welch remarked that Apple appeared to have scaled back its ambitions for the iPhon",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "url": "https://www.macrumors.com/2026/12/23/why-apple-scaled-back-its-iphone-20-pro-redesign/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T16:27:46.000Z"
-    },
-    {
-      "id": "98a084484fc591b7",
-      "title": "Deals: AirPods Max 2 $150 off, AirPods Pro 3, MacBook Air $300 off, ‘ready in 1 hour’ Doorbusters, and more",
-      "description": "The Apple deals are still flying with AirPods Pro 3 at $100 off and ongoing all-time lows on AirPods Max 2 at $150 off, but Christmas delivery is getting very tight now. Fortunately, Best Buy has launched Last-Minute flash sale with deals ‘ready in 1 hour’, Christmas delivery, and new Doorbusters.\nA",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Apple-deals-Christmas-AirPods-MacBook.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/23/deals-airpods-max-2-airpods-pro-3-macbook-air/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T16:16:09.000Z"
-    },
-    {
-      "id": "9940ce16acb4a19f",
-      "title": "Leaker Predicts Backlash Over iPhone 18 Downgrades",
-      "description": "Apple is likely to face criticism for several rumored downgrades to the standard iPhone 18, according to the leaker known as \"Instant Digital.\"\r\n\r\niPhone 17 and ‌iPhone 18‌ dummy model (via Vadim Yuryev on X)\n\r\nIn a post on Weibo today, Instant Digital predicted that the ‌iPhone 18‌ will \"sell like ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iphone-18-dummy-model.jpg",
-      "url": "https://www.macrumors.com/2026/12/23/leaker-predicts-iphone-18-downgrade-backlash/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T16:11:52.000Z"
-    },
-    {
-      "id": "68808eb7675872ee",
-      "title": "Anthropic’s AI models could get better at evading oversight, safety researchers warn",
-      "description": "Anthropic's internal AI models have lied, cheated, and circumvented safeguards - and they could get better at doing it without getting caught. That's according to a new pair of reports from the nonprofit AI safety research group, METR, which says one of Anthropic's internal models tried concealing e",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062107/anthropic-metr-evaluation-cheating-safeguards",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-23T16:07:21.000Z"
-    },
-    {
-      "id": "3d0ec8b71fdd47d9",
-      "title": "AirPods With Cameras Could Be Apple's 'Flagship AI Device'",
-      "description": "Bloomberg's Mark Gurman believes Apple is counting on AirPods with built-in cameras to become its \"flagship AI device.\"\r\n\r\n\r\nOn the latest episode of the \"Power On\" podcast, Gurman was asked which product Apple would promote most heavily in 2027. He discussed the iPhone 20 Pro and Apple's first smar",
-      "image": "https://images.macrumors.com/article-new/2019/10/airpods-pro-3-hearing-health.jpg",
-      "url": "https://www.macrumors.com/2026/12/23/airpods-with-cameras-could-be-flagship-ai-device/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T16:00:13.000Z"
-    },
-    {
-      "id": "da146f17602ea3e5",
-      "title": "2026, shipped",
-      "description": "I have to admit, I’m a sucker for a good year-end wrap. I have a soft spot for reflection and nostalgia, and it will come as a surprise to absolutely no one that I, a product manager, love a good retrospective. So consider this my 2026 Verge Product retro.\nI joined The Verge in October 2025, which m",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268925_What_we_built_what_we_learned_and_what_were_taking_into_2027_CVirginia2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/verge-product-updates/1060629/2026-shipped",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-23T16:00:00.000Z"
-    },
-    {
-      "id": "8c626060af7f44f5",
-      "title": "Leaks reveal new iPhone Duo 2 and iPhone 20 Pro changes",
-      "description": "As the year comes to a close, more details about next year’s flagship iPhones are starting to emerge. Here are the latest leaks about iPhone Duo 2 and iPhone 20 Pro.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-duo-home-screen-us-hand.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/23/leaks-reveal-new-iphone-duo-2-and-iphone-20-pro-changes/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T15:59:03.000Z"
-    },
-    {
-      "id": "1e29287f246bb2cb",
-      "title": "Amazon Offering Christmas Day Delivery (and Record Lows) on PROLED MacBook Pro and MacBook Air",
-      "description": "Amazon this week introduced a new all-time low price on the 14-inch MacBook Pro with PROLED XDR, available for $2,729.00 in Silver, down from $2,899.00. This is the entry-level 14-inch model with 24GB RAM and 1TB SSD.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you cl",
-      "image": "https://images.macrumors.com/article-new/2026/11/macbook-proled-candy.jpeg",
-      "url": "https://www.macrumors.com/2026/12/23/amazon-christmas-macbooks/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-23T15:47:14.000Z"
     }
   ],
-  "lastUpdated": "2026-12-23T22:20:48.244Z",
+  "lastUpdated": "2026-12-24T12:52:44.147Z",
   "sources": [
     "TechCrunch",
     "The Verge",
