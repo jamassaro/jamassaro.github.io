@@ -1,6 +1,65 @@
 {
   "articles": [
     {
+      "id": "f01ef81e1112292a",
+      "title": "Jensen Huang and the dark side of the founder myth",
+      "description": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got a hero'",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/JENSEN.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": "337e9bde17e0aa64",
+      "title": "Volkswagen is the canary in China’s automotive coal mine",
+      "description": "A VW ID. Polo electric automobile and a VW ID. Cross electric automobile inside an Autostadt Delivery Tower at the Volkswagen AG headquarters in Wolfsburg, Germany, on Friday, November 27th. | Photo: Bloomberg via Getty Images\t\n\nVolkswagen Group is in crisis right now. The German auto giant is reeli",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2306572063.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-25T12:00:00.000Z"
+    },
+    {
+      "id": "69c25aa372ef1024",
+      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
+      "description": "If you received an Apple gift card for Christmas today, we have come up with a list of ways to spend it, with each idea costing up to $60.\r\n\r\n\r\nTo redeem an Apple gift card on an iPhone or iPad, open the App Store, tap your photo in the top-right corner, tap the \"Redeem Code\" button, and follow the ",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg",
+      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-25T11:00:11.000Z"
+    },
+    {
+      "id": "664791a4d074d66f",
+      "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
+      "description": "Twenty-five years ago today, MacRumors forum member \"jefhatfield\" asked, \"what apple stuff did you get for christmas?\"\r\n\r\n\r\n\"GeneralAntilles,\" got an 867MHz Power Mac G4, which Apple sold for $2,499. \"sparkleytone\" received their first Mac as an early Christmas present. The 600MHz iBook had a DVD dr",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-logo-holiday-feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-25T09:00:09.000Z"
+    },
+    {
+      "id": "1b0ecb914c3592af",
+      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
+      "description": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s pla",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-25T01:33:46.000Z"
+    },
+    {
+      "id": "734f7ec8fccf0762",
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-24T22:32:42.000Z"
+    },
+    {
       "id": "bec5ec002a55c0f8",
       "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
       "description": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home.\nmore…",
@@ -68,7 +127,7 @@
       "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-24T19:27:50.000Z"
+      "publishedAt": "2026-12-24T19:27:39.000Z"
     },
     {
       "id": "98f736f3d6dc8b41",
@@ -136,7 +195,7 @@
       "url": "https://www.macrumors.com/2026/12/24/best-buy-last-minute-apple-deals/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-24T16:02:09.000Z"
+      "publishedAt": "2026-12-24T16:02:00.000Z"
     },
     {
       "id": "2983d7ba7e0ac380",
@@ -233,69 +292,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-24T13:00:00.000Z"
-    },
-    {
-      "id": "1b1a1a13bb97cabf",
-      "title": "Our best look yet at the minimalist iPhone 18 and 18e designs",
-      "description": "We got a look at some dummy units of the iPhone 18 and iPhone 18e last week, and one of the key differences is the lack of a camera plateau.\nA leaker has now posted a photo of some far higher quality dummy models, and I really love the minimalist design …\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/iphone-17-black.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/our-best-look-yet-at-the-minimalist-iphone-18-and-18e-designs/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T12:53:40.000Z"
-    },
-    {
-      "id": "7f231f6c292cb209",
-      "title": "Apple Issued Weather Forecasts in Japan Without a License",
-      "description": "Apple provided weather forecasts to iPhone users in Japan without the required license, according to Kyodo News.\r\n\r\n\r\nApple's Japanese subsidiary iTunes K.K. obtained permit No. 258 today after the Japan Meteorological Agency raised the issue.\r\n\r\nweather models and observations from the agency to pr",
-      "image": "https://images.macrumors.com/article-new/2026/04/apple-weather-app-icon.jpg",
-      "url": "https://www.macrumors.com/2026/12/24/apple-weather-forecasts-in-japan-without-license/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T12:52:44.000Z"
-    },
-    {
-      "id": "72f68cb276170adc",
-      "title": "Meta ordered to stop selling smart glasses in the Netherlands",
-      "description": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras.\nIn addition to im",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-24T12:34:55.000Z"
-    },
-    {
-      "id": "46311e2f971644be",
-      "title": "Would a ‘spec reduction’ for the iPhone 20 Pro even matter?",
-      "description": "Bloomberg’s Mark Gurman yesterday said there has been “a spec reduction” for next year’s 20th anniversary iPhone. This echoed a somewhat confusing report back in August that suggested Apple had cancelled plans for the long-expected “single slab of glass” design.\nI expressed my own view back then on ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/would-a-spec-reduction-for-the-iphone-20-pro-even-matter/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T12:32:38.000Z"
-    },
-    {
-      "id": "ddae6c8f545c2b20",
-      "title": "OLED Displays for 11-Inch iPad Air Reportedly Enter Mass Production",
-      "description": "Chinese display maker BOE has begun mass-producing OLED panels for the next 11-inch iPad Air after receiving Apple's approval, according to ZDNet Korea. BOE began processing glass for the panels in October while still awaiting Apple's approval.\r\n\r\nrejected BOE's proposal to split the work between tw",
-      "image": "https://images.macrumors.com/article-new/2025/03/m3-ipad-air-blue-hue.jpeg",
-      "url": "https://www.macrumors.com/2026/12/24/oled-displays-for-ipad-air-enter-production/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T12:23:04.000Z"
-    },
-    {
-      "id": "c0c197fff51e622f",
-      "title": "Track Santa's Journey From the North Pole Using Google's Santa Tracker",
-      "description": "If the kids are asking where Santa is, we have the map you need. Google now has its annual Santa tracking feature up and running, allowing St. Nick to be tracked in real time on his journey to the North Pole as he starts delivering presents to children around the world.\r\n\r\n\r\nGoogle's Santa Tracker c",
-      "image": "https://images.macrumors.com/article-new/2021/12/santa-tracker.jpg",
-      "url": "https://www.macrumors.com/2026/12/24/track-santa-journey-google-santa-tracker/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T12:18:13.000Z"
     }
   ],
-  "lastUpdated": "2026-12-24T22:16:49.466Z",
+  "lastUpdated": "2026-12-25T12:43:53.288Z",
   "sources": [
     "TechCrunch",
     "The Verge",
