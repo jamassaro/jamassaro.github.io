@@ -1,6 +1,102 @@
 {
   "articles": [
     {
+      "id": "ae565bc862f4e250",
+      "title": "It’s a tough time for influencers",
+      "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
+      "url": "https://techcrunch.com/2026/12/26/its-a-tough-time-for-influencers/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T20:56:38.000Z"
+    },
+    {
+      "id": "d248542c16238fa8",
+      "title": "Remembering ‘Project Bongo’: Could solid-state buttons finally debut on iPhone 20 Pro?",
+      "description": "Nearly four years ago at this point, there were plentiful rumors that Apple would be ditching the physical volume and power buttons on the iPhone 15 Pro, in favor of solid state haptic buttons. This project ultimately ended up being canned because of the complexity. However, quite some time has pass",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/iPhone-20th-anniversary-mockup-ios26-03.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/26/iphone-20-pro-solid-state-buttons-possibility/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T18:53:27.000Z"
+    },
+    {
+      "id": "a16178f1a39c884d",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "description": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T18:25:12.000Z"
+    },
+    {
+      "id": "2f7079309bb156b3",
+      "title": "Apple Watch Ultra 3 Drops to $499 at Best Buy, New All-Time Low",
+      "description": "Best Buy today has a big collection of Apple Watch Ultra 3 models on sale, starting at $499.00, down from $799.00. This is a big $300 discount on the previous-generation device, and it's a new all-time low price on these models, beating the prices we saw before Christmas by $50.\r\n\r\nNote: MacRumors i",
+      "image": "https://images.macrumors.com/article-new/2026/11/apple-watch-ultra-3-blue.jpeg",
+      "url": "https://www.macrumors.com/2026/12/26/apple-watch-ultra-3-499/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T16:51:27.000Z"
+    },
+    {
+      "id": "5f3e33687615bb43",
+      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T16:00:00.000Z"
+    },
+    {
+      "id": "1d97107cbbf02d17",
+      "title": "Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow",
+      "description": "This fall, Apple released its first ever touchscreen MacBook Pro. The touchscreen itself received rather lukewarm reception, with some arguing that Apple didn’t do much to prove the value of a touch display on a laptop. Personally, I just think it’s a nice feature to have – even if it came after dec",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/macbook-pro-proled-xdr-touch-hand.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T15:50:20.000Z"
+    },
+    {
+      "id": "a2cd3090f692501f",
+      "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here are the best startups in the food/agtech and clean energy categories.",
+      "url": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T15:00:00.000Z"
+    },
+    {
+      "id": "54c208e7f548fb37",
+      "title": "Apple @ Work: The password you type twice a week is the weakest security link on your Mac",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional grade platform all the solutions necessary to seamlessly and automatically deploy, manage, and protect Apple devices at work. Over 45,000 organi",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T14:26:00.000Z"
+    },
+    {
+      "id": "6bb7b76fdec63d63",
+      "title": "Top Stories: New Things in iOS 27.3, Apple's 2026 Product of the Year, and More",
+      "description": "2026 is winding down, with this week in the Apple world seeing another look at the recent iOS 27.3 update and a fresh round of 27.3.1 security updates while Apple's iconic AirPods marked a milestone.\r\n\r\n\r\nWe also made our picks for Apple product of the year and discussed some rumors about the upcomi",
+      "image": "https://images.macrumors.com/article-new/2026/12/top-stories-2026-12-26.jpg",
+      "url": "https://www.macrumors.com/2026/12/26/top-stories-new-things-ios-27-3/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T14:00:13.000Z"
+    },
+    {
+      "id": "bf5f7450a3d45c68",
+      "title": "One company says Congress just gave it a green light for deep-sea mining",
+      "description": "President Donald Trump holds a gold replica of a deep-sea nodule during an American mining industry roundtable at the State Department on August 7th, 2026. | Photo: Getty Images\t\n\nThe Trump administration just certified one company's plans to mine the deep sea, the latest step in a contentious saga ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2288683903.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/report/1062338/deep-sea-mining-battery-minerals-tmc-trump-baaja-permit",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T13:00:00.000Z"
+    },
+    {
       "id": "166d97cb36de8bb4",
       "title": "Europe finally builds world-class EVs — but will Americans pay the price?",
       "description": "Driven gently, the 2027 BMW iX3 50 xDrive can range for a class-whipping 430 miles in the real world, about 130 more than a Tesla Model Y Performance - enough for useful extra hours on the road before you recharge, especially around town.\nI tested BMW's much-hyped \"Neue Klasse\" EV alongside the 2027",
@@ -196,107 +292,9 @@
       "source": "MacRumors",
       "category": "Apple News",
       "publishedAt": "2026-12-24T21:00:12.000Z"
-    },
-    {
-      "id": "63af343be89fad4d",
-      "title": "Two Apple TV fireplace apps to make your home feel a little more festive",
-      "description": "One of my favorite things about the Apple TV 4K around Christmas is turning the biggest screen in the house into a fireplace. Judging by the App Store charts on Christmas Eve, I’m not alone. Fireplace apps are among the most popular paid downloads on Apple TV right now.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-tv-4k-4th-gen-3.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/best-apple-tv-fireplace-apps/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T20:41:10.000Z"
-    },
-    {
-      "id": "c7cc9b0d96789061",
-      "title": "How to Add Medical Records and Lab Results to Apple Health",
-      "description": "When I shared my experience with Apple's in-app lab test option, comments from MacRumors readers made me realize not everyone is aware of some of the options to import data into the Health app. The design of the Health app also changed with iOS 27.3, and options have been relocated.\r\n\r\n\r\nIt can be u",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-health-app.jpg",
-      "url": "https://www.macrumors.com/how-to/apple-health-medical-records/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T20:04:11.000Z"
-    },
-    {
-      "id": "44d62d5625d253ea",
-      "title": "Apple TV reportedly cancels multiple shows, including ‘Dark Matter’ and ‘Loot’",
-      "description": "After canceling Palm Royale and deciding not to move forward with a second season of Dope Thief earlier this year, Apple TV has reportedly pulled the plug on nine more shows. Here’s the full list.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/10/apple-tv-02.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/apple-tv-reportedly-cancels-multiple-shows-including-dark-matter-and-loot/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T19:29:29.000Z"
-    },
-    {
-      "id": "a6d57cb408616b02",
-      "title": "Apple TV Quietly Cancels 8 Shows, Including Sugar and Dark Matter",
-      "description": "Apple is canceling or choosing not to renew eight Apple TV shows, according to Deadline.\r\n\r\n\r\n\r\nBrothers - Matthew McConaughey and Woody Harrelson starred as fictionalized versions of themselves who might be related. The show had one season, but reviews were lukewarm and viewership declined as the s",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-tv-sugar.jpg",
-      "url": "https://www.macrumors.com/2026/12/24/apple-tv-cancels-8-shows/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T19:27:39.000Z"
-    },
-    {
-      "id": "98f736f3d6dc8b41",
-      "title": "Apple Says 'Quitting is Comfortable' in New Apple Watch Ad",
-      "description": "Apple today shared a short ad promoting the Apple Watch Series 12 as a tool for staying on track with fitness goals.\r\n\r\n\n\r\nThe video features people working out succumbing to pillows falling from the sky. Workouts get cut short left and right as people are hit with pillows and fall into a cozy nap. ",
-      "url": "https://www.macrumors.com/2026/12/24/apple-watch-ad-quitting-is-comfortable/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T18:51:53.000Z"
-    },
-    {
-      "id": "323607d1b3434bf9",
-      "title": "Apple Watch gets new fitness-focused ad: ‘Quitting is comfortable. Don’t give in.’",
-      "description": "Apple is getting a head start on New Year’s resolutions with a new video promoting the Apple Watch Series 12 ($309, reg. $399). The emphasis this time is on sticking with your fitness goals throughout the year.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-watch-series-12-watchos-27-2-music.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/apple-watch-gets-new-fitness-focused-ad-quitting-is-comfortable-dont-give-in/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T18:08:37.000Z"
-    },
-    {
-      "id": "ea14ee4e7b676a22",
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "description": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in Septembe",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-24T18:00:00.000Z"
-    },
-    {
-      "id": "59385daaa92ee5ca",
-      "title": "Remember Apple's Christmas '12 Days of Gifts'?",
-      "description": "Thirteen years ago, you could open an app on your iPhone each morning to receive a small gift from Apple.\r\n\r\n\r\nThe app was called \"12 Days of Gifts.\" From December 26 through to January 6, Apple offered a different free download each day. The gifts included music, movies, TV episodes, books, apps, a",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-12-days-of-christmas.jpeg",
-      "url": "https://www.macrumors.com/2026/12/24/remember-apple-12-days-of-gifts/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T16:51:31.000Z"
-    },
-    {
-      "id": "e8c1b9a408f11d7b",
-      "title": "How to Record a Karaoke Video on Your iPhone",
-      "description": "If you feel the need for karaoke after your holiday dinner, Apple Music is the place to record a clip. Introduced in iOS 27.3, Selfie Sing opens your iPhone's front camera and keeps the lyrics on screen while you wail into the mic. When your performance is perfected, you can save the video to Photos",
-      "image": "https://images.macrumors.com/article-new/2026/07/General-Music-App-Feature.jpg",
-      "url": "https://www.macrumors.com/how-to/record-karaoke-video-iphone/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T16:45:06.000Z"
-    },
-    {
-      "id": "d014af1f72103846",
-      "title": "Maven Pet tracks your dog’s vitals so you can chew them over with AI",
-      "description": "Maven Pet turns your pet's collar into a Fitbit with a chatbot.",
-      "url": "https://techcrunch.com/2026/12/24/maven-pet-tracks-your-dogs-vitals-so-you-can-chew-them-over-with-ai/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-24T16:38:02.000Z"
     }
   ],
-  "lastUpdated": "2026-12-26T12:01:16.780Z",
+  "lastUpdated": "2026-12-26T21:08:47.974Z",
   "sources": [
     "TechCrunch",
     "The Verge",
