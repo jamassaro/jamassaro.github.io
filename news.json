@@ -1,6 +1,65 @@
 {
   "articles": [
     {
+      "id": "54af4b9d055e7042",
+      "title": "How China’s EVs became an existential threat to the US",
+      "description": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images\t\n\nFew people have watched the global auto industry transform from as close range as Michael Dunne. \nThe son o",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-27T12:00:00.000Z"
+    },
+    {
+      "id": "42681dfe634f9558",
+      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
+      "description": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music.\r\n\r\n\r\nDigg co-founder Kevin Rose shared the details on the \"Diggnation\" podcast. He said the two batteries would share a single charg",
+      "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
+      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-27T09:00:12.000Z"
+    },
+    {
+      "id": "c9fb73e23c344179",
+      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
+      "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
+      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-27T04:47:59.000Z"
+    },
+    {
+      "id": "cc68aebe9b01e183",
+      "title": "Hands-on: Belkin’s new semi solid state batteries make for a much lighter carry",
+      "description": "Belkin is now offering two new semi solid state batteries for your iPhone. There’s one 10,000mAh offering with a USB-C port for charging. The second is a 5,000mAh MagSafe offering, which offers 15W Qi2 charging. Both come in much lighter than you’d expect, and both offer premium aluminum builds that",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC03234.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/26/belkin-semi-state-batteries-for-iphone-hands-on/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-27T02:12:34.000Z"
+    },
+    {
+      "id": "e73284e88e0a4cee",
+      "title": "Upgrade to Apple Watch Series 12 or Ultra 4? Here’s how to get the most out of it",
+      "description": "If you got an Apple Watch Series 12 or Ultra 4 for Christmas, you can put your live heart rate and step count on your watch face right away. A third number, your readiness score, takes a little longer.\nReadiness needs at least seven nights of sleep data. If you started tracking sleep on Christmas ni",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/ultra-4-siri-modular-apple-watch.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/26/upgrade-to-apple-watch-series-12-or-ultra-4-heres-how-to-get-the-most-out-of-it/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T21:45:50.000Z"
+    },
+    {
+      "id": "bbe771a4179c6d81",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "description": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-26T21:30:32.000Z"
+    },
+    {
       "id": "ae565bc862f4e250",
       "title": "It’s a tough time for influencers",
       "description": "There’s been a sharp downturn in the financial prospects for most influencers.",
@@ -8,6 +67,16 @@
       "source": "TechCrunch",
       "category": "Tech News",
       "publishedAt": "2026-12-26T20:56:38.000Z"
+    },
+    {
+      "id": "e0cc2eb2f11c808c",
+      "title": "Indie App Spotlight: ‘Viaduct’ ports your Chrome extensions into Safari with ease",
+      "description": "Welcome to Indie App Spotlight. This is a weekly 9to5Mac series where we showcase the latest apps in the indie app world. If you’re a developer and would like your app featured, get in contact.\nIf you actively use Safari, you’ll know that not every browser extension natively supports the browser. Th",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/20ab2c762d7bbda9721ced62570fc167587be321b89ba0badd5828b287258a34.png?w=1600",
+      "url": "https://9to5mac.com/2026/12/26/indie-app-spotlight-viaduct-ports-your-chrome-extensions-into-safari-with-ease/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-26T20:30:00.000Z"
     },
     {
       "id": "d248542c16238fa8",
@@ -223,78 +292,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-25T12:00:00.000Z"
-    },
-    {
-      "id": "69c25aa372ef1024",
-      "title": "Got an Apple Gift Card for Christmas? Here Are 10 Ways to Spend Around $50",
-      "description": "If you received an Apple gift card for Christmas today, we have come up with a list of ways to spend it, with each idea costing up to $60.\r\n\r\n\r\nTo redeem an Apple gift card on an iPhone or iPad, open the App Store, tap your photo in the top-right corner, tap the \"Redeem Code\" button, and follow the ",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-gift-card-cyber.jpeg",
-      "url": "https://www.macrumors.com/2026/12/25/got-an-apple-gift-card-for-christmas-here-are-10-ways-to-spend-around-50/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-25T11:00:11.000Z"
-    },
-    {
-      "id": "664791a4d074d66f",
-      "title": "Here's What MacRumors Readers Got for Christmas 25 Years Ago",
-      "description": "Twenty-five years ago today, MacRumors forum member \"jefhatfield\" asked, \"what apple stuff did you get for christmas?\"\r\n\r\n\r\n\"GeneralAntilles,\" got an 867MHz Power Mac G4, which Apple sold for $2,499. \"sparkleytone\" received their first Mac as an early Christmas present. The 600MHz iBook had a DVD dr",
-      "image": "https://images.macrumors.com/article-new/2026/11/apple-logo-holiday-feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/25/what-readers-got-for-christmas-25-years-ago/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-25T09:00:09.000Z"
-    },
-    {
-      "id": "1b0ecb914c3592af",
-      "title": "iPhone 20 Pro leak offers a closer look at rumored quad-curved glass",
-      "description": "Apple has big plans for the iPhone 20 Pro series launching next year, including a dramatic redesign with quad-curved glass. A new leak today allegedly reveals a closer look at one of the components that will enable the bezel-free design. The leak comes amid a wave of recent reports about Apple’s pla",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-apple-fifth-avenue-store-iphone-launch.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-25T01:33:46.000Z"
-    },
-    {
-      "id": "734f7ec8fccf0762",
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "description": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-24T22:32:42.000Z"
-    },
-    {
-      "id": "bec5ec002a55c0f8",
-      "title": "These affordable Matter smart plugs are the Apple Home accessory I keep buying",
-      "description": "Around this time last year, I bought a pair of smart plugs that work with Apple Home. A year later, I’ve bought three more of the same ones. They’re easily one of the simplest and most affordable ways to make ordinary lamps or other accessories part of your smart home.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/home-ios-27-app-icon.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T21:52:13.000Z"
-    },
-    {
-      "id": "74fe25829024460a",
-      "title": "iOS 27 added a handy iCloud Photos feature that’s perfect for the holidays",
-      "description": "Ever take a photo on your iPhone and reach for your iPad or Mac to edit it, only to discover that it hasn’t synced to iCloud yet? iOS 27 introduces a solution that’s especially useful around the holidays when we’re all capturing memories.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/ios-27-photos-app-icon-fi-purple.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/24/ios-27-icloud-photos-sync-immediately/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T21:04:38.000Z"
-    },
-    {
-      "id": "8aef1b409198baa0",
-      "title": "How to Send an iPhone App as a Last-Minute Christmas Gift",
-      "description": "If you're still looking for a Christmas gift, you can buy someone an iPhone or iPad app today and schedule it to arrive by email tomorrow.\r\n\r\n\r\nYou'll find Apple's gifting option in the App Store's share sheet. It works with eligible paid apps and games. On your iPhone or ‌iPad‌, open the ‌App Store",
-      "image": "https://images.macrumors.com/article-new/2022/01/iOS-App-Store-General-Feature-Sqaure-Complement.jpg",
-      "url": "https://www.macrumors.com/2026/12/24/how-to-send-an-iphone-app-as-a-last-minute-christmas-gift/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-24T21:00:12.000Z"
     }
   ],
-  "lastUpdated": "2026-12-26T21:08:47.974Z",
+  "lastUpdated": "2026-12-27T12:14:06.235Z",
   "sources": [
     "TechCrunch",
     "The Verge",
