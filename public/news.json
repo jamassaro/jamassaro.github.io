@@ -1,6 +1,76 @@
 {
   "articles": [
     {
+      "id": "1f494d0a48463898",
+      "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
+      "description": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research.\r\n\r\n\r\nLG Display will join Samsung as a main panel supplier for the next version of Apple's ultra-thin iPhone, with LG making around 3 mill",
+      "image": "https://images.macrumors.com/article-new/2026/09/iphone-air-2.jpg",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T13:55:22.000Z"
+    },
+    {
+      "id": "7fde44e9962af2fa",
+      "title": "Apple HomeView's Ethernet Wall Mount Set to Launch on January 15",
+      "description": "Schneider Electric now lists January 15, 2027 as the U.S. launch date for its Power over Ethernet (PoE) wall mount for Apple's HomeView. Developed in collaboration with Apple, the mount uses a single Ethernet cable to provide both 20W of power and a wired network connection, eliminating the need for",
+      "image": "https://images.macrumors.com/article-new/2026/12/apple-homeview-ethernet-wall-mount.png",
+      "url": "https://www.macrumors.com/2026/12/29/homeview-ethernet-wall-mount-to-launch-january-15/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T12:05:29.000Z"
+    },
+    {
+      "id": "fad4e1b8ba431792",
+      "title": "The movies we couldn’t stop talking about in 2026",
+      "description": "2026 really brought new meaning to \"let's all go to the movies.\" Sure, there were (as always) IP-driven four-quadrant hits with something for everyone - the feat Hollywood has been trying to achieve since seemingly the silent era - but, more interestingly, people seemed to show up in droves for less",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BEST-MOVIES.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "id": "32bac4e3d4967b4c",
+      "title": "Apple and Epic Have Until Tomorrow to Submit 50 Documents to Judge",
+      "description": "Apple and Epic Games have until tomorrow to submit 50 internal Apple documents to a federal judge amid allegations that the company withheld evidence about the App Store.\r\n\r\n\r\nAccording to a court order on December 23, a U.S. magistrate judge will privately examine the documents to help determine wh",
+      "image": "https://images.macrumors.com/article-new/2021/05/app-store-blue-banner-epic-1.jpg",
+      "url": "https://www.macrumors.com/2026/12/29/apple-and-epic-have-until-tomorrow-for-documents/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T11:47:25.000Z"
+    },
+    {
+      "id": "ae267be7c49edf31",
+      "title": "Anthropic removes Claude feature that silently scanned your devices",
+      "description": "Anthropic has removed an intrusive module from the Claude Desktop app that was used to silently gather information about some users' devices, following backlash that described the inspection feature as \"spyware.\" The undisclosed \"Umber Finch\" module was uncovered by Chinese developer WildVariable, w",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-29T11:11:29.000Z"
+    },
+    {
+      "id": "1d63a4788a665e44",
+      "title": "iPhone 18e Rumored to Feature Camera Control",
+      "description": "The iPhone 18e could be the first of Apple's entry-level models to feature the Camera Control button, according to the Chinese leaker known as \"Digital Chat Station.\"\r\n\r\n\r\nIn a new post on Weibo, the leaker said that the iPhone 18e will have a redesigned enclosure and appears to have gained a dedica",
+      "image": "https://images.macrumors.com/article-new/2025/12/iPhone-16-Camera-Control.jpg",
+      "url": "https://www.macrumors.com/2026/12/29/iphone-18e-camera-control-rumor/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T11:10:53.000Z"
+    },
+    {
+      "id": "ae06957361cdc8c6",
+      "title": "Apple @ Work Podcast: Fleet 5 goes all in on AI with CIO Allen Houchins",
+      "description": "Apple @ Work is exclusively brought to you by Mosyle, the only Apple Unified Platform. Mosyle is the only solution that integrates in a single professional-grade platform all the solutions necessary to seamlessly and automatically deploy, manage & protect Apple devices at work. Over 45,000 organizat",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/apple-at-work-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/29/fleet-5-goes-all-in-on-ai-with-cio-allen-houchins/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T11:00:00.000Z"
+    },
+    {
       "id": "a9d2452be4050672",
       "title": "AI’s gift to workers in 2027 could be more security holes to patch",
       "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
@@ -222,77 +292,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-28T15:46:39.000Z"
-    },
-    {
-      "id": "095c6da800b0d652",
-      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T15:13:10.000Z"
-    },
-    {
-      "id": "5b00ae756234467a",
-      "title": "My favorite tips and tricks for new AirPods users",
-      "description": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks.\nHere are a few of my top tips and tricks for new AirPods Pro and AirPods 5 us",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-vs-airpods-pro-holiday.jpg.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T15:08:03.000Z"
-    },
-    {
-      "id": "9dceed9281847e87",
-      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T15:00:00.000Z"
-    },
-    {
-      "id": "23f4a17bc3631177",
-      "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
-      "description": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price on this model.\r\n\r\nNote: MacRumors is an",
-      "image": "https://images.macrumors.com/article-new/2026/12/apple-watch-series-12-gold-glitter.jpeg",
-      "url": "https://www.macrumors.com/2026/12/28/new-year-apple-watch-series-12/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T14:38:01.000Z"
-    },
-    {
-      "id": "3f24b40c1bc4fdf0",
-      "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
-      "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T14:04:00.000Z"
-    },
-    {
-      "id": "20282346e36e24d1",
-      "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "description": "The Echo Show 16 is now more tablet than smart display.\t\n\nAmazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me acces",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T14:00:00.000Z"
-    },
-    {
-      "id": "077d13753d2c06a6",
-      "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
-      "description": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T13:58:41.000Z"
     }
   ],
-  "lastUpdated": "2026-12-29T01:20:03.932Z",
+  "lastUpdated": "2026-12-29T14:03:55.595Z",
   "sources": [
     "TechCrunch",
     "The Verge",
