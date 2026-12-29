@@ -1,6 +1,258 @@
 {
   "articles": [
     {
+      "id": "a9d2452be4050672",
+      "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "description": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T22:30:28.000Z"
+    },
+    {
+      "id": "0ce4ddd85cad5972",
+      "title": "Department of Defense removes potential Apple memory supplier from military blocklist",
+      "description": "The DoD today confirmed its decision to remove Chinese memory maker CXMT from its list of Chinese military companies. Here’s what that could mean for Apple’s RAM supply.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/China-now-even-less-likely-to-solve-Apples-memory-crunch.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/department-of-defense-removes-potential-apple-memory-supplier-from-military-blocklist/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T22:15:19.000Z"
+    },
+    {
+      "id": "ca37aed5952ac127",
+      "title": "Your AirPods Pro 3 Might Be Eating Your iPhone's Storage",
+      "description": "There is a bug tied to Apple's latest AirPods Pro 3 firmware that is quietly filling up iPhone storage on some devices.\r\n\r\n\r\nApple's firmware catalog has a malformed entry for the AirPods Pro 3, causing iPhones to think a new firmware update is continually available. When the ‌AirPods Pro 3‌ are con",
+      "image": "https://images.macrumors.com/article-new/2026/11/airpods-pro-3-green-.jpeg",
+      "url": "https://www.macrumors.com/2026/12/28/airpods-pro-3-storage-bug/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T21:43:44.000Z"
+    },
+    {
+      "id": "be28cffed662b22e",
+      "title": "Can a word-guessing game keep AI under control?",
+      "description": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T21:27:00.000Z"
+    },
+    {
+      "id": "f27eb99a24e8cdfd",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "description": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February.",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T21:24:37.000Z"
+    },
+    {
+      "id": "3432593afa964ce6",
+      "title": "How to Return an Apple Christmas Gift Without a Receipt",
+      "description": "If you received an Apple product for Christmas without a gift receipt, you can use its serial number to check whether Apple will take it back.\r\n\r\n In the U.S., Apple's online gift returns process is available for eligible products purchased from Apple.com. If the gift came from Amazon, Best Buy, or ",
+      "image": "https://images.macrumors.com/article-new/2025/07/apple-sales-tax-holiday.jpg",
+      "url": "https://www.macrumors.com/2026/12/28/how-to-return-apple-gift-without-receipt/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T21:00:12.000Z"
+    },
+    {
+      "id": "1d736a27dfa0d8d7",
+      "title": "My MX Master 4 is even better now with this TextSniper shortcut",
+      "description": "Though it took me a while to give TextSniper a try, pairing it with a dedicated button on my MX Master 4 made copying text on my Mac a whole lot easier. Here’s how I set it up.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/mx-master-textsniper.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/my-mx-master-4-is-even-better-now-with-this-textsniper-shortcut/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T20:50:38.000Z"
+    },
+    {
+      "id": "1c167050507d04a5",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "description": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027.",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T20:33:01.000Z"
+    },
+    {
+      "id": "f2afbbf1deb4f07f",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "description": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds.",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T19:41:10.000Z"
+    },
+    {
+      "id": "fda1f6409ada9822",
+      "title": "Apple wins document order against OpenAI, but must narrow its searches",
+      "description": "U.S. District Judge Edward J. Davila has partially granted Apple’s request to compel OpenAI and former Apple executive Tang Tan to turn over documents related to their ongoing trade secret theft lawsuit, but has also ordered Apple to narrow its proposed search terms. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-03.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/apple-wins-document-order-against-openai-but-must-narrow-its-searches/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T19:29:00.000Z"
+    },
+    {
+      "id": "dbb0a1e60d1ffa12",
+      "title": "MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My",
+      "description": "My dream MagSafe wallet holds cash and plenty of cards, supports Find My, and has a long battery life. The HiWe MagSafe wallet is the one I’m carrying every day right now because it checks all the boxes I want with up to 8 bills of cash and up to 9 cards.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/bradley_820857.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T19:13:00.000Z"
+    },
+    {
+      "id": "a78f874a8c5276d5",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "description": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center.",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T19:08:14.000Z"
+    },
+    {
+      "id": "73a4173b2b372390",
+      "title": "Using my Mac to research family history",
+      "description": "If you have a little downtime with family over the holidays, here’s a Mac project recommendation. Pick a grandparent or great-grandparent and see how much you can learn about their childhood with just a name and a hometown. Try it with ChatGPT, Claude, or whichever AI tool you prefer.\nI’d only gotte",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/macfamilytree.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/28/ai-for-family-research-mac/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T18:55:51.000Z"
+    },
+    {
+      "id": "ccb580c1755c1fdf",
+      "title": "ChatGPT now lets you prototype iPhone apps right on your iPhone",
+      "description": "OpenAI has added live iPhone and iPad app previews to Codex Cloud. You can now describe an app in ChatGPT on your iPhone, try it out, and ask for changes without touching a Mac.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/codex-cloud-iphone-app-previews.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T18:52:22.000Z"
+    },
+    {
+      "id": "e0ca1d1e34be07a1",
+      "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+      "description": "WABetaInfo reports that WhatsApp is rolling out post-quantum encryption for individual chats, with some group chats also starting to receive the upgrade. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/whatsapp-06.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T18:29:12.000Z"
+    },
+    {
+      "id": "0252288d177cd9a9",
+      "title": "The iOS 27 Home Screen Upgrades You Didn't Get",
+      "description": "Apple tested multiple changes for the Home Screen prior to launching iOS 27, but never released them, according to leaker pdfu. Signs of the features are tucked away in iOS 27 and were added in the first ‌iOS 27‌ beta.\r\n\r\n\r\nSome of the biggest changes included a floating toolbar when rearranging the",
+      "image": "https://images.macrumors.com/article-new/2026/12/ios-27-home-screen-unreleased.jpg",
+      "url": "https://www.macrumors.com/2026/12/28/ios-27-unreleased-home-screen-changes/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T18:26:01.000Z"
+    },
+    {
+      "id": "b46654f7274b8728",
+      "title": "Just unwrap a new iPhone? These are my favorite MagSafe accessories",
+      "description": "If you just unwrapped a new iPhone this holiday season, it’s time to shop for new accessories. There’s a robust ecosystem of MagSafe accessories for iPhone on the market, and these are some of my favorites.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/MagSafe-holiday-retouched.jpg?quality=82&#038;strip=all&#038;w=1500",
+      "url": "https://9to5mac.com/2026/12/28/just-get-a-new-iphone-here-are-my-favorite-magsafe-accessories/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T18:02:00.000Z"
+    },
+    {
+      "id": "43d1a3799e46faf0",
+      "title": "Got a new Mac? Here are five apps I can’t live without",
+      "description": "Whether you just got your first Mac or upgraded to a brand-new machine, it’s always helpful to get started on the right set of tools. Here are the very first apps I usually install as soon as I get a new Mac.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/macbook-air-hello-m2.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/here-are-five-mac-apps-i-cant-live-without/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T17:30:10.000Z"
+    },
+    {
+      "id": "c9a50c6bb2672b81",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+      "description": "The Apple Watch Series 12 is on sale in multiple colors and sizes. | Image: The Verge\t\n\nIf you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again sellin",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/applewatchseries12deals.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T17:16:06.000Z"
+    },
+    {
+      "id": "e4b0450aeec09095",
+      "title": "HomeView is still hard to find, but you might not have to wait until February",
+      "description": "More than six weeks after HomeView went on sale, Apple is still quoting February delivery for all four colors of its $299 smart display. You may have better luck with Amazon for now.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-homeview-tabletop-four-colors.jpg?quality=82&#038;strip=all&#038;w=1500",
+      "url": "https://9to5mac.com/2026/12/28/apple-homeview-availability-after-christmas/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T16:55:14.000Z"
+    },
+    {
+      "id": "1c7f2de5846b4b0c",
+      "title": "Judge orders closer look at 50 disputed Apple documents in Epic Games case",
+      "description": "Judge Thomas Hixson has decided to review 50 documents that Epic says Apple improperly withheld as part of the ongoing proceedings over its proposed App Store commissions. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2024/03/epic-app-store.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/28/judge-orders-closer-look-at-50-disputed-apple-documents-in-epic-games-case/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T16:39:26.000Z"
+    },
+    {
+      "id": "8ca58f3cd3f42e7f",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T16:00:00.000Z"
+    },
+    {
+      "id": "1efe2467b1451a56",
+      "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+      "description": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it inv",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T15:46:39.000Z"
+    },
+    {
+      "id": "095c6da800b0d652",
+      "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+      "description": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth Social post on Sunday, Trump writes that the new legislation is \"misguided\" and will do \"serious damage to our relat",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T15:13:10.000Z"
+    },
+    {
+      "id": "5b00ae756234467a",
+      "title": "My favorite tips and tricks for new AirPods users",
+      "description": "AirPods Pro 3 and AirPods 5 were some of the most popular Christmas gifts this year. We saw aggressive discounts throughout the holiday season, which led to a ton of people unwrapping AirPods over the last couple of weeks.\nHere are a few of my top tips and tricks for new AirPods Pro and AirPods 5 us",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/airpods-5-vs-airpods-pro-holiday.jpg.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/28/tips-and-tricks-airpods-pro-3-airpods-5/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-28T15:08:03.000Z"
+    },
+    {
+      "id": "9dceed9281847e87",
+      "title": "The 20 top cybersecurity, government, legal, and regulatory startups from Disrupt Startup Battlefield",
+      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the cybersecurity, legal, and regulatory Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "url": "https://techcrunch.com/2026/12/28/the-20-top-cybersecurity-government-legal-and-regulatory-startups-from-disrupt-startup-battlefield/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-28T15:00:00.000Z"
+    },
+    {
       "id": "23f4a17bc3631177",
       "title": "Start Your New Year Off Right With an Apple Watch Series 12 for $100 Off",
       "description": "If you're looking to purchase an Apple Watch for any New Year's resolutions, Amazon has you covered today with all-time low prices on the Apple Watch Series 12. Prices start at $299.00 for the 42mm GPS device, down from $399.00, a match of the record low price on this model.\r\n\r\nNote: MacRumors is an",
@@ -13,7 +265,7 @@
     {
       "id": "3f24b40c1bc4fdf0",
       "title": "Energy storage had a big 2026. Its future looks even brighter.",
-      "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy storage technologies could take the changes even further.",
+      "description": "Lithium-ion batteries have rewritten the rules of the grid, but a fresh crop of energy-storage technologies could take the changes even further.",
       "url": "https://techcrunch.com/2026/12/28/energy-storage-had-a-big-2026-its-future-looks-even-brighter/",
       "source": "TechCrunch",
       "category": "Tech News",
@@ -22,7 +274,7 @@
     {
       "id": "20282346e36e24d1",
       "title": "With the Echo Show 16, Amazon finally put a computer in my kitchen",
-      "description": "The Echo Show 16 is finally more tablet than smart display.\t\n\nAmazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me a",
+      "description": "The Echo Show 16 is now more tablet than smart display.\t\n\nAmazon's new Echo Show 16 shows just what you can do with a family computer in your kitchen. The newest smart display is better at helping keep my family organized, serving as a smart home control panel, showing my photos, and giving me acces",
       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/LR6B7300.jpeg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
       "url": "https://www.theverge.com/tech/1062769/echo-show-16-review-amazon-alexa-plus-smart-display",
       "source": "The Verge",
@@ -32,267 +284,15 @@
     {
       "id": "077d13753d2c06a6",
       "title": "iPhone 20 Pro rumored to have these two changes compared to iPhone 18 Pro",
-      "description": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 18 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series.\nmore…",
+      "description": "A new leak today gives us another tidbit of information on what to expect from next year’s iPhone 20 Pro. According to the latest rumor, the iPhone 20 Pro phones will have larger batteries and be wider than the iPhone 18 Pro series.\nmore…",
       "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-19-20-pro-mockup-flare.jpg?quality=82&#038;strip=all&#038;w=1600",
       "url": "https://9to5mac.com/2026/12/28/iphone-20-pro-battery-wider-design/",
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-28T13:58:41.000Z"
-    },
-    {
-      "id": "392697cd030840ba",
-      "title": "I’m ready to hand my inbox over to AI",
-      "description": "If we can’t abolish email, then let’s just leave it to the robots. | Image: Cath Virginia / The Verge\t\n\nI never want to look directly into my email inbox ever again. I delete the emails, then they come right back the next day. I unsubscribe from a list, and then somehow I'm signed right back up. Man",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STK_414_AI_CHATBOT_R2_CVirginia_C.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1062169/gmail-ai-inbox-meta-muse-chatgpt-dots-agents",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T13:00:00.000Z"
-    },
-    {
-      "id": "5fb3988fe710c9f0",
-      "title": "The year AI broke our faith in the written world",
-      "description": "AI writing is everywhere: on fanfiction websites and the opinion pages of major newspapers, in small literary journals you've never heard of, and magazines you have. Publishers are pulling books whose authors have been credibly accused of using AI; literary prizes are being awarded to stories likely",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/BOOKS.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1062023/pangram-ai-writing-2026",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T12:30:00.000Z"
-    },
-    {
-      "id": "b49c654962872bc5",
-      "title": "The Pixel Tag is almost the best Android tracker around",
-      "description": "The Pixel Tag is pretty, sleek, and only available in gray.\t\n\nGoogle has always been late to smart trackers. It didn't launch its tracking network, now called Find Hub, until April 2024 - three years after Apple released the AirTag, and over a decade after the first Tile. It took it another two and ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/google-pixel-tag-7.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1059189/google-pixel-tag-review",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "id": "9ba61c17157ed1eb",
-      "title": "The AI race to where?",
-      "description": "Whatever it is we're trying to achieve with AI, it feels like we're not doing it fast enough.\nWe hear so much about the great AI race - the wonderfully versatile excuse for everything from spending extraordinary sums of money on compute and unleashing torrents of slop to relaxing safety standards an",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-RACE.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061012/ai-race-rush-openai-anthropic-win",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-28T12:00:00.000Z"
-    },
-    {
-      "id": "9996a8d59c74c7d5",
-      "title": "Why Your iPhone's Calendar May Already Show Week 1 of 2027",
-      "description": "New Year's Day is still four days away, but on an iPhone using the default U.S. calendar settings, the first week of 2027 began yesterday.\r\n\r\n\r\nTo check, open Settings, tap Apps, select Calendar, and enable \"Week Numbers.\" Open the Calendar app in month view and look at the number beside the last ro",
-      "image": "https://images.macrumors.com/article-new/2022/01/General-Calendar-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/28/why-calendar-may-already-show-week-1-2027/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T09:00:09.000Z"
-    },
-    {
-      "id": "e701de5e405ffa94",
-      "title": "Is there room in the Mac desktop lineup for an even cheaper model?",
-      "description": "When Apple introduced the redesigned M4 Mac mini in late 2024, it came in at a stellar pricetag: $499 for education, and $599 for everyone else. That was with 16GB of unified memory, and 256GB of storage. It was an incredible deal for any Apple computer.\nNow, because of the memory crisis, the M6 Mac",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/11/Mac-mini-FI.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/27/should-apple-consider-making-an-even-cheaper-mac-desktop-mac-neo/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T02:39:52.000Z"
-    },
-    {
-      "id": "095e0c5504ec7e9b",
-      "title": "Apple Music Club will air 12 exclusive DJ mixes for free on New Year’s Eve",
-      "description": "Apple Music Club will air 12 exclusive DJ mixes on New Year’s Eve. You can listen live for free, even if you don’t subscribe to Apple Music.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-music-03.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/27/apple-music-club-free-new-years-eve-dj-mixes/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-28T02:25:44.000Z"
-    },
-    {
-      "id": "6eee14789d933e29",
-      "title": "Leaker 'Confident' iPhone Duo 2 Will Get iPhone 18 Pro-Style Camera",
-      "description": "The Chinese leaker known as \"Fixed Focus Digital\" is increasingly confident that the second-generation iPhone Duo will feature a rear camera module similar to that of the iPhone 18 Pro.\r\n\r\n\r\n\"The ‌iPhone Duo‌ 2's camera module is expected to follow that of the ‌iPhone 18 Pro‌,\" Fixed Focus Digital w",
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-Duo-2-Feature-Mock.jpg",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-duo-2-will-get-iphone-18-pro-style-camera/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T22:40:13.000Z"
-    },
-    {
-      "id": "10d7404c8c81238c",
-      "title": "These are the first things I do when setting up a new Mac",
-      "description": "One of my favorite things about the Mac is just how much you can customize the experience. Over the years, I’ve developed a pretty specific set of preferences for how I like my Mac to work.\nFrom System Settings tweaks to trackpad gestures and keyboard shortcuts, these are my favorite tips for gettin",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/setting-up-a-new-mac.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/27/setting-up-a-new-mac/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T22:31:57.000Z"
-    },
-    {
-      "id": "fd8bb6307043e1d2",
-      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
-      "description": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
-      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T22:15:00.000Z"
-    },
-    {
-      "id": "109d9a1b275823fe",
-      "title": "Gmail to Lose Two Features in January",
-      "description": "In January 2027, Google will discontinue two features that allow Gmail users to receive and organize messages from other email providers.\r\n\r\n\r\nThe first is \"Check mail from other accounts,\" which automatically imports messages from another email account into Gmail on the web. Once Google removes the",
-      "image": "https://images.macrumors.com/article-new/2026/12/gmail.png",
-      "url": "https://www.macrumors.com/2026/12/27/gmail-to-lose-two-features/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T22:00:12.000Z"
-    },
-    {
-      "id": "70baaf9f640e9e38",
-      "title": "Tired of doomscrolling? Try these apps instead",
-      "description": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
-      "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T22:00:00.000Z"
-    },
-    {
-      "id": "17d754e4e96312d1",
-      "title": "iPhone 20 Pro Models Rumored to Be Wider With Bigger Batteries",
-      "description": "Apple's iPhone 20 Pro and iPhone 20 Pro Max models will be slightly wider than their predecessors and feature larger batteries, according to the Chinese leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nThe leaker provided the information in a new post on Weibo. In the United States, the iPhone 18 Pro is ",
-      "image": "https://images.macrumors.com/article-new/2026/12/iPhone-20-Pro-Nearly-Edge-to-Edge-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/27/iphone-20-pro-to-be-wider-with-bigger-battery/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T21:24:00.000Z"
-    },
-    {
-      "id": "03d58fd306057a7e",
-      "title": "Here are my five favorite accessory picks to make iPhone Duo easier to use",
-      "description": "iPhone Duo has been out for quite some time now, and accessories matter quite a bit with this phone. Kickstands are quite important with a tablet-sized device, and because of the shorter form factor, you generally need new MagSafe accessories too.\nHere are some of my favorite accessories I’ve been u",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/DSC04170.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/27/iphone-duo-top-five-accessories-magsafe-battery-wallets-folios-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T21:11:54.000Z"
-    },
-    {
-      "id": "e6692ffc2af01ab2",
-      "title": "Elizabeth Holmes has a new legal team",
-      "description": "Elizabeth Holmes’ longtime law firm says it's withdrawing as the Theranos founder’s legal counsel.",
-      "url": "https://techcrunch.com/2026/12/27/elizabeth-holmes-has-a-new-legal-team/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T20:46:37.000Z"
-    },
-    {
-      "id": "8b6a2e0b5c7d84f5",
-      "title": "Apple to Sell Limited-Edition AirTag Cases in 'Blind Boxes'",
-      "description": "Apple will begin selling limited-edition AirTag cases in Japan on January 2, with each \"blind box\" containing one of six designs at random.\r\n\r\n\r\nFor its annual New Year sale, Apple has partnered with accessory manufacturer Native Union on a zippered case shaped like a Daruma doll, a traditional Japa",
-      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Japanese-New-Year-campaign-Daruma-AirTag-Case-family.jpg",
-      "url": "https://www.macrumors.com/2026/12/27/apple-to-sell-airtag-cases-in-blind-boxes/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T20:45:25.000Z"
-    },
-    {
-      "id": "26a5e82857ac0862",
-      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
-      "description": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
-      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T19:32:22.000Z"
-    },
-    {
-      "id": "17063500ac179ab6",
-      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
-      "description": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
-      "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T17:18:49.000Z"
-    },
-    {
-      "id": "6012c9c4ca7b9042",
-      "title": "Asia-Pacific ends 2026 on high cyber alert",
-      "description": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
-      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T17:00:00.000Z"
-    },
-    {
-      "id": "f019c232fa5681af",
-      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T16:00:00.000Z"
-    },
-    {
-      "id": "8f9292ce0c9b4723",
-      "title": "Download Apple’s fun new Daruma wallpapers for iPhone, iPad, Mac, and Apple Watch",
-      "description": "Apple’s New Year sale in Japan starts January 2, but you can already download five free Daruma wallpapers for 2027. You don’t have to be in Japan, buy anything, or even sign in.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-daruma-wallpapers-iphone-macbook.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/27/apple-daruma-wallpapers-2027/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T15:30:32.000Z"
-    },
-    {
-      "id": "8cd1702c17f6a92d",
-      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T15:00:00.000Z"
-    },
-    {
-      "id": "71e0ede77624309e",
-      "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
-      "description": "The Yoto Mini comes with us everywhere, whether our son is coloring, bathing, or having his diaper changed. | Photo: Cameron Faulkner / The Verge\t\n\nThe Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-ye",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/yoto1.jpg?quality=90&#038;strip=all&#038;crop=13.6,11.040267362631,68.799993896484,78.639467684466",
-      "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T14:00:00.000Z"
-    },
-    {
-      "id": "54af4b9d055e7042",
-      "title": "How China’s EVs became an existential threat to the US",
-      "description": "A BYD cargo ship loads vehicles destined for overseas markets at Taicang Port area of Suzhou Port on December 21st, 2026, in Taicang, Jiangsu Province of China. | Photo: VCG via Getty Images\t\n\nFew people have watched the global auto industry transform from as close range as Michael Dunne. \nThe son o",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311011656.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-27T12:00:00.000Z"
-    },
-    {
-      "id": "42681dfe634f9558",
-      "title": "What the Original iPhone Rumors Got Right and Wrong 20 Years Ago",
-      "description": "Twenty years ago this month, Apple's first iPhone was rumored to have a slide-out keyboard and two batteries, one for phone calls and the other for listening to music.\r\n\r\n\r\nDigg co-founder Kevin Rose shared the details on the \"Diggnation\" podcast. He said the two batteries would share a single charg",
-      "image": "https://images.macrumors.com/article-new/2026/12/original-iphone-on-white.jpeg",
-      "url": "https://www.macrumors.com/2026/12/27/original-iphone-rumors-20-years-ago/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T09:00:00.000Z"
-    },
-    {
-      "id": "c9fb73e23c344179",
-      "title": "Apple brings blind boxes to Japan’s New Year sale with six AirTag cases",
-      "description": "Apple is bringing blind boxes to its New Year sale in Japan. Starting January 2, Apple will sell a limited-edition Daruma AirTag case from Native Union for ¥3,800 (about $23.50). You won’t know which of the six designs you bought until you open the box.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/daruma-airtag-cases-japan-wide.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-27T04:47:59.000Z"
     }
   ],
-  "lastUpdated": "2026-12-28T14:56:42.566Z",
+  "lastUpdated": "2026-12-29T01:20:03.932Z",
   "sources": [
     "TechCrunch",
     "The Verge",
