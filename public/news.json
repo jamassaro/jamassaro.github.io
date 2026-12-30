@@ -1,6 +1,124 @@
 {
   "articles": [
     {
+      "id": "a7d20ba81acc0859",
+      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
+      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-30T13:00:00.000Z"
+    },
+    {
+      "id": "d62999495c1c2e59",
+      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
+      "description": "Apple released iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri app. This marks the first time that Siri has been offered as a standalone app for iPhone users, once you opt in to Siri AI…\n",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-30T12:15:00.000Z"
+    },
+    {
+      "id": "75d44bccd11e78cf",
+      "title": "The year AI hacked it all",
+      "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-30T12:00:00.000Z"
+    },
+    {
+      "id": "2e413cf4be2134fe",
+      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
+      "description": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nIn a new post on Weibo, Fixed Focus Digital used the phrase \"slightly smaller\" when comparing the titanium \"special editio",
+      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
+      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-30T11:24:19.000Z"
+    },
+    {
+      "id": "58ac2e0f0f1ae381",
+      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
+      "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-30T11:00:48.000Z"
+    },
+    {
+      "id": "41374bc2d8a8e8a3",
+      "title": "Hacker Stole Google Gemini AI Code",
+      "description": "Google today said that it \"experienced a cyber intrusion\" on December 24 and 25. An attacker exploited a vulnerability \"involving an employee credential\" to access a cloud testing environment for Gemini models.\r\n\r\n\r\nCode from Gemini 4 Hydrogen and Gemini 4 Carbon was stolen before Google's security ",
+      "image": "https://images.macrumors.com/article-new/2026/04/gemini-for-mac-app-google.jpg",
+      "url": "https://www.macrumors.com/2026/12/29/hacker-stole-google-gemini-ai-code/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-30T00:48:39.000Z"
+    },
+    {
+      "id": "81642cae7653a2f5",
+      "title": "Apple rolls out age confirmation for new Apple Accounts in California",
+      "description": "Earlier this month, Apple detailed its plans to comply with new age assurance legislation taking effect in California. In a new support document published today, the company has officially revealed more information — and says that changes take effect today.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/Apple-Park.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-30T00:14:24.000Z"
+    },
+    {
+      "id": "e237b2cdaeb96932",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "description": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-30T00:02:26.000Z"
+    },
+    {
+      "id": "2281c3d46b4ad604",
+      "title": "Trump’s strikes on Cuba put key energy shipping routes at risk",
+      "description": "Storage tanks stand in the evening sun at the Golden Pass LNG Terminal in Sabine Pass, TX, on Thursday, April 14, 2022. | Photo: Getty Images\t\n\nThe Trump administration's attacks on Cuban military facilities this week suddenly thrust the security of major oil and gas shipping lanes into question. Th",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-1240122286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/news/1063453/cuba-us-strikes-energy-gas-shipping-costs",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-29T23:24:45.000Z"
+    },
+    {
+      "id": "763a2a47f86678fc",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "description": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-29T23:23:56.000Z"
+    },
+    {
+      "id": "9cffe2dcfd8ab950",
+      "title": "Bizarre AirPods Pro 3 bug may be stealing your iPhone storage",
+      "description": "A bizarre firmware bug affecting some AirPods Pro 3 appears to be filling up iPhone storage with repeated downloads of an update that can’t be installed.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/airpods-pro-3-table.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/29/airpods-pro-3-storage-bug-iphone/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T23:11:35.000Z"
+    },
+    {
+      "id": "1e90b722c98e4f12",
+      "title": "You can now control your self-hosted Hermes Agent from your iPhone",
+      "description": "Following a public beta on TestFlight that kicked off in late October, Nous Research has officially launched its Hermes Mobile app on the App Store, letting users control their self-hosted Hermes Agent directly from an iPhone or iPad. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/hermes-mobile.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/29/you-can-now-control-your-self-hosted-hermes-agent-from-your-iphone/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-29T23:05:08.000Z"
+    },
+    {
       "id": "e14933d909a2c4c7",
       "title": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
       "description": "Alexandr Wang, chief AI officer of Meta, speaks at the Bloomberg Tech conference in San Francisco on June 4th, 2026. | Photo: Bloomberg via Getty Images\t\n\nAlexandr Wang, Meta's 29-year-old AI chief, told a room of startup founders at a private event this year that the AI his company and others are d",
@@ -175,126 +293,9 @@
       "source": "The Verge",
       "category": "Tech News",
       "publishedAt": "2026-12-29T16:04:50.000Z"
-    },
-    {
-      "id": "b8b2f0f95df42f22",
-      "title": "The 18 top logistics and industrial startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 18 logistics and industrial Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/29/the-18-top-logistics-and-industrial-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T16:00:00.000Z"
-    },
-    {
-      "id": "a73514c6e4db054a",
-      "title": "New details arrive for iPhone 20 Pro, iPhone Air 2, and more",
-      "description": "A variety of new reports and leaks today offer updates on what to expect from the iPhone 20 Pro, iPhone Air 2, and a potential iPhone 18e upgrade.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/29/new-details-arrive-for-iphone-20-pro-iphone-air-2-and-more/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-29T15:52:03.000Z"
-    },
-    {
-      "id": "6dabd8cd07571393",
-      "title": "AI will get cheaper to use, and pricier to build, in 2027",
-      "description": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
-      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T15:45:00.000Z"
-    },
-    {
-      "id": "6d208c31caec4f1e",
-      "title": "iOS 27 has five new iPhone features I’ve been really loving",
-      "description": "iOS 27 launched this fall packed with lots of upgrades for iPhone. Here are five of my favorite new features after using iOS 27 for many months.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iphone-18-pro-black-ios-27-official-apple.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/29/ios-27-has-five-new-iphone-features-ive-been-really-loving/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-29T15:05:42.000Z"
-    },
-    {
-      "id": "898237fe97384edb",
-      "title": "The 31 top enterprise, human resources, and recruiting startups from Disrupt Startup Battlefield",
-      "description": "While only one startup is crowned the winner of TechCrunch's annual pitch contest, the rest of the Startup Battlefield 200 contenders are notable too. Here are the 31 top enterprise and HR selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/29/the-31-top-enterprise-human-resources-and-recruiting-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T15:00:00.000Z"
-    },
-    {
-      "id": "218b083aedb0276b",
-      "title": "Next-Gen iPhone 20 Screen Could Deliver Richer, Purer Colors",
-      "description": "Apple has initially approved Samsung Display's next-generation OLED material set, M17, for the 20th-anniversary iPhone, according to Korean outlet The Elec. Final approval of the finished panels is reportedly expected around May or June, ahead of the device's launch in the fall of 2027.\r\n\r\n\r\nAn OLED",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "url": "https://www.macrumors.com/2026/12/29/next-gen-iphone-20-screen-deliver-richer-purer/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-29T14:40:34.000Z"
-    },
-    {
-      "id": "3e7d9fd51e04c450",
-      "title": "Three new iPhones will launch early next year, here’s what’s coming",
-      "description": "Apple launched the iPhone 18 Pro, Pro Max, and iPhone Duo this fall, but three more new iPhone models are set to debut in early 2027. Here’s what’s coming.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/iphone-18-pro-front-dynamic-island.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/29/three-new-iphones-will-launch-early-next-year-heres-whats-coming/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-29T14:10:09.000Z"
-    },
-    {
-      "id": "d5deeb8d12e20028",
-      "title": "The Aeon Pro is an elite controller for the gamer who has everything else",
-      "description": "The Aeon Pro has a slightly less traditional button layout, allowing it to accommodate a screen at the top. | Photo: Brad Bourque / The Verge\t\n\nSteelSeries has spent the last few years focused on high-end gaming audio, so the Aeon Pro came as a bit of a surprise when it was announced in September. T",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Steelseries-Aeon-Pro-Review-2.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
-    },
-    {
-      "id": "f78c3ee8af818d0f",
-      "title": "A new app tries to redefine your relationship with phone calls",
-      "description": "Every new app or startup says they'll improve your life in some way; Catch is the rare service that sounds like it actually might. It's a phone dialer app from one of the cofounders of Clicks, and it's designed to help you find more time for calls with the people you care about. Sounds suspiciously ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Catch-Party-Call.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1062735/catch-app-phone-calls-clicks",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T14:00:00.000Z"
-    },
-    {
-      "id": "951d0588b4f82ac0",
-      "title": "PlayStation has been training AI on your personal data for months",
-      "description": "Sony may have been using personal data it automatically collects from PlayStation accounts to train its AI systems for the last few months despite informing users of the change only last week. According to a notification sent to PlayStation owners (including Verge editor Tom Warren) as of December 2",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T13:57:14.000Z"
-    },
-    {
-      "id": "1f494d0a48463898",
-      "title": "iPhone Air 2 Panel Suppliers Reportedly Close to Ramping Up Production",
-      "description": "Next year's iPhone Air 2 will feature OLED panels supplied by both Samsung Display and LG Display, according to Korean display market research firm UBI Research.\r\n\r\n\r\nLG Display will join Samsung as a main panel supplier for the next version of Apple's ultra-thin iPhone, with LG making around 3 mill",
-      "image": "https://images.macrumors.com/article-new/2026/09/iphone-air-2.jpg",
-      "url": "https://www.macrumors.com/2026/12/29/iphone-air-2-displays-split-2027/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-29T13:55:22.000Z"
-    },
-    {
-      "id": "455fa5234d2a8c6c",
-      "title": "Claude’s office suite is a logical step toward workplace slopification",
-      "description": "Prompt your way through your next PowerPoint. | Image: Anthropic / The Verge\t\n\nClaude's version of Google Docs makes perfect sense. \nIf you spend a lot of time with Claude at work, and I know people who do, then why not have a handy place to build shareable documents right alongside the chatbot? But",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-22-at-11.13.22-AM.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-29T13:00:00.000Z"
     }
   ],
-  "lastUpdated": "2026-12-29T22:54:37.693Z",
+  "lastUpdated": "2026-12-30T13:16:23.971Z",
   "sources": [
     "TechCrunch",
     "The Verge",
