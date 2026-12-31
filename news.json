@@ -1,6 +1,145 @@
 {
   "articles": [
     {
+      "id": "bea30054823af2df",
+      "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
+      "description": "A Dutch court has ruled that Apple acted unlawfully when it told Mac users in the Netherlands that co-viewing app Rave contained malware.\r\n\r\n\r\nFounded in 2016, Rave is a Canadian app that lets users watch videos together in real time while chatting. Apple removed the app from the App Store in August",
+      "image": "https://images.macrumors.com/article-new/2026/05/rave-app.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T13:24:53.000Z"
+    },
+    {
+      "id": "ef106875bec8d7df",
+      "title": "2026: a year in art on The Verge",
+      "description": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjo",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T13:00:00.000Z"
+    },
+    {
+      "id": "c09a0446fcd8e025",
+      "title": "Your Office for Mac Updates Could Stop After January 31",
+      "description": "Mac users of Microsoft's Office apps will need AutoUpdate 4.87 or later by January 31 to keep receiving app updates, including security fixes, according to Microsoft. Apple is retiring the certificate authority behind the current installer certificate on February 1, and older versions of the updater",
+      "image": "https://images.macrumors.com/article-new/2026/12/office-mac-icons-16x9-1.jpeg",
+      "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T12:35:25.000Z"
+    },
+    {
+      "id": "668f054ca89cca1a",
+      "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
+      "description": "ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac.\r\n\r\n\n\r\nWhen OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live previews that OpenAI announced on December",
+      "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T12:32:10.000Z"
+    },
+    {
+      "id": "16400a61eb775a7f",
+      "title": "iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels",
+      "description": "Apple's 20th-anniversary iPhone, expected to arrive next year, could use specially curved glass to create the illusion of a virtually bezel-free display, according to a prolific Chinese leaker.\r\n\r\n\r\nReferring to a video they shared on X (Twitter) and Chinese social media site Weibo, Ice Universe has",
+      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T12:16:45.000Z"
+    },
+    {
+      "id": "1dc57220fcf1fda6",
+      "title": "2026’s biggest power play",
+      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "c9fe2f82f0f56690",
+      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
+      "description": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8.\nDialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it'",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T12:00:00.000Z"
+    },
+    {
+      "id": "0f898c1a6f2356ae",
+      "title": "Apple TV's Second-Largest Market Gets New Local-Content Rules",
+      "description": "Brazil's government has signed a law that requires streaming platforms like Apple TV to host a number of Brazilian shows and films, while paying some of their Brazilian revenue into a levy that supports the country's film industry (via Folha de S. Paulo).\r\n\r\n\r\nAccording to the law, from December 29,",
+      "image": "https://images.macrumors.com/article-new/2026/04/New-Apple-TV-Logo.jpeg",
+      "url": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T11:33:38.000Z"
+    },
+    {
+      "id": "b7b80292ee0bfee7",
+      "title": "Apple Discontinued These Products This Year",
+      "description": "With just two weeks remaining in 2026, now is a good time to look back at some of Apple's most noteworthy product discontinuations this year.\r\n\r\n\r\nEach of these product discontinuations was unique in some way: either the product had no direct replacement, or its successor was materially different.\r\n",
+      "image": "https://images.macrumors.com/article-new/2025/07/2013-mac-pro.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/apple-discontinued-products-in-2026/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T11:00:12.000Z"
+    },
+    {
+      "id": "1153331f37d42da8",
+      "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
+      "description": "An allegedly leaked image of an iPhone 20 Pro component may provide our first look at a rumored redesign of Apple's MagSafe magnetic attachment system.\r\n\r\n\r\nIn a post on Weibo today, Chinese leaker \"Fixed Focus Digital\" shared an image of what they believe to be the MagSafe wireless charging coil as",
+      "image": "https://images.macrumors.com/article-new/2026/12/magsafe-redesign-iphone-20-pro-fixed-focus-digital@2x-scaled.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T10:33:46.000Z"
+    },
+    {
+      "id": "41ad7410620b5009",
+      "title": "26 Ways Apple Broke With the Past in 2026",
+      "description": "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief executive.\r\n\r\n\r\nThe changes extended beyond new hardware to the technology behind Siri, how customers pay for devices, and th",
+      "image": "https://images.macrumors.com/article-new/2026/03/Apple-Park-Rainbow-Arches.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/26-ways-apple-broke-with-the-past-in-2026/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T09:00:11.000Z"
+    },
+    {
+      "id": "a559d8aa70080737",
+      "title": "Look Back at Apple's 2026 With The MacRumors Show",
+      "description": "If you missed the final episode of The MacRumors Show for 2026, there's still time to listen on Apple Podcasts or watch on YouTube before midnight. We look back at the year Apple turned 50, John Ternus succeeded Tim Cook as CEO, and the iPhone Duo and the first touchscreen Mac made their debuts. We ",
+      "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/look-back-at-apple-2026/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T08:30:12.000Z"
+    },
+    {
+      "id": "82a3116b8eff6e78",
+      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
+      "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T01:04:52.000Z"
+    },
+    {
+      "id": "4dfd6f9f9ea16eb4",
+      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
+      "description": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-30T23:09:50.000Z"
+    },
+    {
       "id": "3d252aa53ce7b4f4",
       "title": "The EPA won’t pull the plug on its online archive just yet",
       "description": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images\t\n\nAfter initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says",
@@ -28,7 +167,7 @@
       "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T21:44:10.000Z"
+      "publishedAt": "2026-12-30T21:43:59.000Z"
     },
     {
       "id": "1062baac1e48ef24",
@@ -156,146 +295,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-30T15:45:10.000Z"
-    },
-    {
-      "id": "250ec5aedefb7b85",
-      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
-      "description": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
-      "url": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T15:43:18.000Z"
-    },
-    {
-      "id": "edae6a543a3ff8cd",
-      "title": "How to get the AI pop-ups in your Google Docs to go away",
-      "description": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
-      "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T15:27:00.000Z"
-    },
-    {
-      "id": "dd4b3318a6ff30f5",
-      "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
-      "description": "Snapchat has agreed to implement a 90-minute daily time limit for teens, nighttime restrictions, and new controls over its algorithmic feed as part of the child safety settlement it reached with states across the US. In an announcement on Wednesday, Snapchat says it will pay $350 million to the 39 s",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T15:23:46.000Z"
-    },
-    {
-      "id": "d4b98d66eaafc13a",
-      "title": "iOS 27.4 hints at button change on future iPhone models",
-      "description": "iOS 27.4 is currently available in beta, and leaker pdfu has discovered that it hints at a button change coming to future iPhone models.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/iphone-17-purple-hand.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-4-hints-at-button-change-on-future-iphone-models/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T15:20:41.000Z"
-    },
-    {
-      "id": "85068efc675adf36",
-      "title": "The 21 top fintech, proptech, smart cities startups from Disrupt Startup Battlefield",
-      "description": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the 21 fintech, proptech, smart cities Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "url": "https://techcrunch.com/2026/12/30/the-21-top-fintech-proptech-smart-cities-startups-from-disrupt-startup-battlefield/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T15:00:00.000Z"
-    },
-    {
-      "id": "c02db65343e0c78a",
-      "title": "New iPhone 20 Pro leak signals an unexpected size change",
-      "description": "Next year’s iPhone 20 Pro will reportedly come with larger screens, but per a new leak, the 20th anniversary models might also be slightly smaller in overall size.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-17-pro-blue-angle-two.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/new-iphone-20-pro-leak-signals-an-unexpected-size-change/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T14:58:50.000Z"
-    },
-    {
-      "id": "665389fb15d9a341",
-      "title": "Moft's Innovative Folio Case Comes to the New iPad Mini",
-      "description": "Moft's $39 Dynamic Folio, a magnetic cover that can prop up an iPad and an iPhone at the same time, is now available for the eighth-generation iPad mini.\r\n\r\n\r\nWith the ‌iPad mini‌ in landscape orientation, the cover folds back to form a ledge for an iPhone just above the tablet's display. This allow",
-      "image": "https://images.macrumors.com/article-new/2026/12/moft-ipad-mini-folio.jpg",
-      "url": "https://www.macrumors.com/2026/12/30/moft-folio-case-comes-to-new-ipad-mini/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T14:39:13.000Z"
-    },
-    {
-      "id": "1e906f6bfce8edf4",
-      "title": "Google’s Gemini AI code breach is being investigated by the FBI",
-      "description": "The FBI is reportedly investigating the cyberattack against Google that enabled hackers to steal code from two recently released Gemini AI models. Citing \"a person familiar with the matter,\" the Financial Times reports that Google is working with the agency to resolve the incident, though the extent",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T14:28:47.000Z"
-    },
-    {
-      "id": "c5ca900e9c4ee157",
-      "title": "SwitchBot’s new AI Art Frame made me rethink color E Ink",
-      "description": "The Art Frame 2 is at its best when displaying traditional paintings in bright, natural light. | Photo: Sheena Vasani / The Verge\t\n\nIhave never been a big fan of color E Ink displays. I love artwork and photographs with rich, vibrant colors, and E Ink's muted palette has never appealed to me. But af",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268907_SwitchBot_AI_Art_Frame_2_SVasani_0004.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T14:00:00.000Z"
-    },
-    {
-      "id": "a7d20ba81acc0859",
-      "title": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "description": "Neoclouds, the companies that buy Nvidia chips and rent the compute to companies developing and running AI models, are poised for a tumultuous 2027.\nThe industry was built with a great deal of support from Nvidia. The chipmaker has invested in neoclouds such as CoreWeave, Crusoe, Lambda, Nebius, Nsc",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/STKS521_AI_BUBBLE_2.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T13:00:00.000Z"
-    },
-    {
-      "id": "d62999495c1c2e59",
-      "title": "iOS 27 adds an all-new app to your iPhone’s Home Screen",
-      "description": "Apple released iOS 27 to everyone in September, including a ton of new Siri and Apple Intelligence features. One of the biggest changes here is the addition of an all-new Siri app. This marks the first time that Siri has been offered as a standalone app for iPhone users, once you opt in to Siri AI…\n",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/siri-ai-27-light.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-an-all-new-app-to-your-iphones-home-screen/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T12:15:00.000Z"
-    },
-    {
-      "id": "75d44bccd11e78cf",
-      "title": "The year AI hacked it all",
-      "description": "2026 was the year of fibermaxxing, Robert Pattinson's omnipresence, and the Knicks' historic championship run. It was also, undoubtedly, the year of AI security disasters - and the people trying to stop them.\nStarting in April, AI cybersecurity hiccups came fast and furious, with a new headline or d",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AI-HACK.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T12:00:00.000Z"
-    },
-    {
-      "id": "2e413cf4be2134fe",
-      "title": "Titanium iPhone 20 Pro Could Be 'Slightly Smaller' Than iPhone 18 Pro",
-      "description": "Apple's rumored titanium iPhone 20 Pro variant feels \"unbeatable\" in the hand and could be slightly smaller, according to the Chinese leaker known as \"Fixed Focus Digital.\"\r\n\r\n\r\nIn a new post on Weibo, Fixed Focus Digital used the phrase \"slightly smaller\" when comparing the titanium \"special editio",
-      "image": "https://images.macrumors.com/article-new/2026/11/Titanium-iPhone-15-Pro.jpg",
-      "url": "https://www.macrumors.com/2026/12/30/titanium-iphone-20-pro-could-be-slightly-smaller/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T11:24:19.000Z"
-    },
-    {
-      "id": "58ac2e0f0f1ae381",
-      "title": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "description": "After making its debut on the Pixel 10 last year, Google is now scrapping the Camera Coach feature that's designed to help you take better photos. In an email sent to Pixel users, Google says Camera Coach will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 3",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/257917_Google_Pixel_10_review_AJohnson_0005.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T11:00:48.000Z"
     }
   ],
-  "lastUpdated": "2026-12-30T23:01:30.940Z",
+  "lastUpdated": "2026-12-31T13:33:54.229Z",
   "sources": [
     "TechCrunch",
     "The Verge",
