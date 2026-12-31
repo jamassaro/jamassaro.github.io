@@ -1,303 +1,301 @@
 {
   "articles": [
     {
-      "id": "bea30054823af2df",
-      "title": "Apple Blocked an App as Malware Without Proof, Dutch Court Finds",
-      "description": "A Dutch court has ruled that Apple acted unlawfully when it told Mac users in the Netherlands that co-viewing app Rave contained malware.\r\n\r\n\r\nFounded in 2016, Rave is a Canadian app that lets users watch videos together in real time while chatting. Apple removed the app from the App Store in August",
-      "image": "https://images.macrumors.com/article-new/2026/05/rave-app.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/apple-blocked-app-malware-without-proof/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T13:24:53.000Z"
-    },
-    {
-      "id": "ef106875bec8d7df",
-      "title": "2026: a year in art on The Verge",
-      "description": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjo",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ART.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/tech/1063368/art-2026-best",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T13:00:00.000Z"
-    },
-    {
-      "id": "c09a0446fcd8e025",
-      "title": "Your Office for Mac Updates Could Stop After January 31",
-      "description": "Mac users of Microsoft's Office apps will need AutoUpdate 4.87 or later by January 31 to keep receiving app updates, including security fixes, according to Microsoft. Apple is retiring the certificate authority behind the current installer certificate on February 1, and older versions of the updater",
-      "image": "https://images.macrumors.com/article-new/2026/12/office-mac-icons-16x9-1.jpeg",
-      "url": "https://www.macrumors.com/2026/12/31/office-mac-updates-stop-after-january-31/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T12:35:25.000Z"
-    },
-    {
-      "id": "668f054ca89cca1a",
-      "title": "ChatGPT Now Lets You Build and Preview iPhone Apps Without a Mac",
-      "description": "ChatGPT users can now turn a description of an iPhone or iPad app into a working prototype and try it out without a Mac.\r\n\r\n\n\r\nWhen OpenAI brought Codex to the ChatGPT app in May, iPhone users could pick up a coding session running on a paired Mac. The live previews that OpenAI announced on December",
-      "url": "https://www.macrumors.com/2026/12/31/chatgpt-now-lets-you-build-iphone-apps/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T12:32:10.000Z"
-    },
-    {
-      "id": "16400a61eb775a7f",
-      "title": "iPhone 20 Pro Could Use an Optical Trick to Hide Its Bezels",
-      "description": "Apple's 20th-anniversary iPhone, expected to arrive next year, could use specially curved glass to create the illusion of a virtually bezel-free display, according to a prolific Chinese leaker.\r\n\r\n\r\nReferring to a video they shared on X (Twitter) and Chinese social media site Weibo, Ice Universe has",
-      "image": "https://images.macrumors.com/article-new/2026/01/Mostly-Screen-iPhone-Purple-Feature-2027.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-could-use-optical-trick/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T12:16:45.000Z"
-    },
-    {
-      "id": "1dc57220fcf1fda6",
-      "title": "2026’s biggest power play",
-      "description": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility Entergy intended to build three new gas plants to meet the energy demands of the $27 billion project. These plans ",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/POWER-DATA.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
-    },
-    {
-      "id": "c9fe2f82f0f56690",
-      "title": "Mercedes-AMG GT 55 sounds like a V8, shifts like a supercar, and burns zero gas",
-      "description": "At Formula 1's Circuit of the Americas track in Austin, Texas, the 2027 Mercedes-AMG GT 55 4-Door Coupe throbs with the unmistakable menace of AMG's famous 4.0-liter V8.\nDialed into its rear-wheel-drive Drift Mode, the Mercedes launches from a start line, laying down stripes of spent rubber like it'",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/mercedes-amg-gt-63-4-door-coupe-manufaktur-sunny-lime-magno-european-model-shown-22.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/transportation/1062000/mercedes-amg-gt-55-sounds-like-a-v8-shifts-like-a-supercar-and-burns-zero-gas",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T12:00:00.000Z"
-    },
-    {
-      "id": "0f898c1a6f2356ae",
-      "title": "Apple TV's Second-Largest Market Gets New Local-Content Rules",
-      "description": "Brazil's government has signed a law that requires streaming platforms like Apple TV to host a number of Brazilian shows and films, while paying some of their Brazilian revenue into a levy that supports the country's film industry (via Folha de S. Paulo).\r\n\r\n\r\nAccording to the law, from December 29,",
-      "image": "https://images.macrumors.com/article-new/2026/04/New-Apple-TV-Logo.jpeg",
-      "url": "https://www.macrumors.com/2026/12/31/apple-tv-new-local-content-rules/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T11:33:38.000Z"
-    },
-    {
-      "id": "b7b80292ee0bfee7",
-      "title": "Apple Discontinued These Products This Year",
-      "description": "With just two weeks remaining in 2026, now is a good time to look back at some of Apple's most noteworthy product discontinuations this year.\r\n\r\n\r\nEach of these product discontinuations was unique in some way: either the product had no direct replacement, or its successor was materially different.\r\n",
-      "image": "https://images.macrumors.com/article-new/2025/07/2013-mac-pro.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/apple-discontinued-products-in-2026/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T11:00:12.000Z"
-    },
-    {
-      "id": "1153331f37d42da8",
-      "title": "iPhone 20 Pro's Rumored MagSafe Redesign May Have Just Leaked",
-      "description": "An allegedly leaked image of an iPhone 20 Pro component may provide our first look at a rumored redesign of Apple's MagSafe magnetic attachment system.\r\n\r\n\r\nIn a post on Weibo today, Chinese leaker \"Fixed Focus Digital\" shared an image of what they believe to be the MagSafe wireless charging coil as",
-      "image": "https://images.macrumors.com/article-new/2026/12/magsafe-redesign-iphone-20-pro-fixed-focus-digital@2x-scaled.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/iphone-20-pro-rumored-magsafe-redesign-leaked/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T10:33:46.000Z"
-    },
-    {
-      "id": "41ad7410620b5009",
-      "title": "26 Ways Apple Broke With the Past in 2026",
-      "description": "Apple changed several of its most familiar routines in 2026, reshaping the iPhone's release schedule, bringing touchscreens to the Mac, and handing the company to a new chief executive.\r\n\r\n\r\nThe changes extended beyond new hardware to the technology behind Siri, how customers pay for devices, and th",
-      "image": "https://images.macrumors.com/article-new/2026/03/Apple-Park-Rainbow-Arches.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/26-ways-apple-broke-with-the-past-in-2026/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T09:00:11.000Z"
-    },
-    {
-      "id": "a559d8aa70080737",
-      "title": "Look Back at Apple's 2026 With The MacRumors Show",
-      "description": "If you missed the final episode of The MacRumors Show for 2026, there's still time to listen on Apple Podcasts or watch on YouTube before midnight. We look back at the year Apple turned 50, John Ternus succeeded Tim Cook as CEO, and the iPhone Duo and the first touchscreen Mac made their debuts. We ",
-      "image": "https://images.macrumors.com/article-new/2026/12/TMRS-223-Year-In-Apple-2026-Thumb.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/look-back-at-apple-2026/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T08:30:12.000Z"
-    },
-    {
-      "id": "82a3116b8eff6e78",
-      "title": "Basecamp and HEY maker discloses data breach affecting 76,000 accounts",
-      "description": "37signals today confirmed that someone accessed details from about 76,000 accounts across its products using an internal key the company mistakenly published in public code. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/37signals.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/basecamp-and-hey-maker-discloses-data-breach-affecting-76000-accounts/",
+      "id": "e4344e4c83efb1a8",
+      "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
+      "description": "In a year marked by AI-related headwinds, component shortages, a CEO transition, and regulatory uncertainty, Apple closed 2026 as the best-performing company among its peers. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/john-ternus-sep-2026-keynote.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/apple-stock-closes-2026-up-24-continues-longest-positive-streak-since-2014/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-31T01:04:52.000Z"
+      "publishedAt": "2026-12-31T22:27:26.000Z"
     },
     {
-      "id": "4dfd6f9f9ea16eb4",
-      "title": "Mozilla says Europe’s DMA helped Firefox gain 8 million users",
-      "description": "In an interview with Fortune, Mozilla CEO Anthony Enzor-DeMeo said that the European Union’s Digital Markets Act has helped Firefox gain more than 8 million users. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/browser-choice-screen.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/mozilla-says-europes-dma-helped-firefox-gain-8-million-users/",
+      "id": "4295cc54d8dd5ccd",
+      "title": "Want to use a HomePod mini 2 as the default speaker for your Mac? Watch this first… [Video]",
+      "description": "One of the flagship features of the HomePod mini 2 is being able to use it as the default speaker for your Mac. In theory, this sounds like a great idea, especially for those who are aiming for a minimalistic desktop setup. In practice, though? It’s not always that straightforward.\nIn this hands-on ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/HomePod-mini-2-as-default-Mac-speakers.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/homepod-mini-2-default-mac-speaker-low-latency-troubleshooting-help-5-ghz-6-ghz-airplay-direct/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T23:09:50.000Z"
+      "publishedAt": "2026-12-31T22:22:02.000Z"
     },
     {
-      "id": "3d252aa53ce7b4f4",
-      "title": "The EPA won’t pull the plug on its online archive just yet",
-      "description": "The seal of the Environmental Protection Agency (EPA) outside the agencys headquarters in Washington, DC, US, on Tuesday, Feb. 18, 2025. | Photo: Getty Images\t\n\nAfter initially setting a December 31st deadline to shutter its searchable web archive , the Environmental Protection Agency (EPA) now says",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2199767715.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/policy/1063798/epa-web-archive-delay",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T22:59:07.000Z"
-    },
-    {
-      "id": "af8a666ebdd66c24",
-      "title": "Where iMessage stands as the NSA pushes for post-quantum encryption",
-      "description": "The NSA and four other US agencies have named the cryptographic algorithms they want companies to phase out faster in light of recent AI advances. So what does this mean for Apple? The company uses one of the technologies to verify which device sent an iMessage.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/",
+      "id": "4ba27f1284a7c230",
+      "title": "9to5Mac Overtime 096: Favorite Apple products of 2026",
+      "description": "We discuss our favorite Apple products of 2026, the iPhone Duo and the M5 MacBook Air, and look  ahead to 2027. Jeff explains using MCP servers for video editing, and we talk AI in Final Cut Pro, DIY apps, Siri’s future, new iPads, and the 20th-anniversary iPhone. Fernando finally upgrades his APS-C",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/9to5Mac-Overtime-096.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/9to5mac-overtime-096-favorite-apple-products-of-2026/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T22:56:06.000Z"
+      "publishedAt": "2026-12-31T22:05:48.000Z"
     },
     {
-      "id": "9ee21df3807db95c",
-      "title": "Everything Apple is Releasing in 2027: AI Glasses, iPhone 20, Robot HomeView and More",
-      "description": "Apple released a long list of new products in 2026, and it's looking like we could see even more new devices in 2027. Next year marks the 20th anniversary of the iPhone, so Apple has something special planned. We're also expecting Apple's first AI smart glasses to compete with the Meta glasses.\r\n\r\n\r",
-      "image": "https://images.macrumors.com/article-new/2026/12/What-to-Expect-From-Apple-in-2027-Feature.jpg",
-      "url": "https://www.macrumors.com/guide/what-to-expect-from-apple-2027/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T21:43:59.000Z"
-    },
-    {
-      "id": "1062baac1e48ef24",
-      "title": "Meta's AI Chief Apologizes for Calling Humans 'Stupid' and Using Slur",
-      "description": "Meta's chief AI officer Alexandr Wang apologized for disparaging comments about human intelligence that also included a slur. In a 45-minute discussion with startup founders over the summer, Wang suggested AI will upend the economy, leave humans jobless, and reshape society. The New York Times obtai",
-      "image": "https://images.macrumors.com/article-new/2026/12/meta-muse.jpg",
-      "url": "https://www.macrumors.com/2026/12/30/meta-ai-chief-ai-comments/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T21:15:39.000Z"
-    },
-    {
-      "id": "c50ded355e57840f",
-      "title": "Apple TV to face new Brazilian content requirements starting in 2027",
-      "description": "Brazil’s President Luiz Inácio Lula da Silva signed a new law that will require streaming services such as Apple TV to dedicate a minimum share of their catalogs in the country to Brazilian productions, among other changes. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-tv-logo-black.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/apple-tv-to-face-new-brazilian-content-requirements-starting-in-2027/",
+      "id": "0921b65afa1ffff6",
+      "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
+      "description": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T20:32:01.000Z"
+      "publishedAt": "2026-12-31T21:25:30.000Z"
     },
     {
-      "id": "522a53fb2e494311",
-      "title": "iOS 28: Three new iPhone features rumored for next year",
-      "description": "iOS 28’s unveiling will happen in early June at WWDC, a little over five months from now. Here are three new iPhone features to expect in iOS 28 per early rumors.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/ios-28.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/ios-28-three-new-iphone-features-rumored-for-next-year/",
+      "id": "e9547a118b69702d",
+      "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
+      "description": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=1600",
+      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T19:45:59.000Z"
+      "publishedAt": "2026-12-31T20:58:52.000Z"
     },
     {
-      "id": "2da5aaf6a316db07",
-      "title": "Is Kalshi stacked against the little guy?",
-      "description": "Kalshi says everyone gets a fair shake, but a Wall Street Journal investigation suggests some players have a big edge.",
-      "url": "https://techcrunch.com/2026/12/30/is-kalshi-stacked-against-the-little-guy/",
+      "id": "ab9d37bb0a8fb943",
+      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
+      "description": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T20:27:31.000Z"
+    },
+    {
+      "id": "41f1a561739dcf61",
+      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
+      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T20:03:56.000Z"
+    },
+    {
+      "id": "b0074b3a7a331821",
+      "title": "AI is coming up with math that even experts find strange",
+      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
       "source": "TechCrunch",
       "category": "Tech News",
-      "publishedAt": "2026-12-30T18:49:46.000Z"
+      "publishedAt": "2026-12-31T19:27:58.000Z"
     },
     {
-      "id": "c03c329328d859ef",
-      "title": "Anker's New Year Sale Has Low Prices on 2026's Best Charging Accessories",
-      "description": "Anker's New Year Sale is in full swing this week, offering direct discounts on the most popular charging accessories of 2026. This event also includes bundle deals and a few exclusive sale items for members.\r\n\r\nNote: MacRumors is an affiliate partner with Anker. When you click a link and make a purc",
-      "image": "https://images.macrumors.com/article-new/2026/11/anker-blue-bf.jpeg",
-      "url": "https://www.macrumors.com/2026/12/30/ankers-new-year-sale-2/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T18:49:12.000Z"
-    },
-    {
-      "id": "27877ed9b4f0dfac",
-      "title": "Apple Wallet’s Digital ID feature now more useful in these US states",
-      "description": "Apple Wallet introduced a new Digital ID feature in iOS 26 that recently got more useful in the biggest US states. Here’s how.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/06/apple-wallet-app-ios-26.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/apple-wallets-digital-id-feature-now-more-useful-in-these-us-states/",
+      "id": "2b965ec0798590bd",
+      "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
+      "description": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T18:26:34.000Z"
+      "publishedAt": "2026-12-31T19:26:08.000Z"
     },
     {
-      "id": "da4ffd8d5827b310",
-      "title": "Trump signs ban on prediction market gambling involving war and death",
-      "description": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determine",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "id": "6295ed559a00b4fa",
+      "title": "What made California storms bad enough to postpone the Rose Parade",
+      "description": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images\t\n\nCalifornia is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rai",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
       "source": "The Verge",
       "category": "Tech News",
-      "publishedAt": "2026-12-30T18:25:25.000Z"
+      "publishedAt": "2026-12-31T19:24:54.000Z"
     },
     {
-      "id": "a4ce3c15f4485ff4",
-      "title": "The worst hacks, breaches, and cyberattacks of 2026",
-      "description": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
-      "url": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T17:05:00.000Z"
-    },
-    {
-      "id": "eb4d745f9312cd0f",
-      "title": "Apple Photos in iOS 27 has four hidden features that are easy to miss",
-      "description": "Apple Photos introduced many new features in iOS 27, including four that are especially easy to miss. Here’s what’s new.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/apple-photos-app-icon-ios-27-colors.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/apple-photos-in-ios-27-has-four-hidden-features-that-are-easy-to-miss/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T16:51:19.000Z"
-    },
-    {
-      "id": "ec1dbbf0431c1e2c",
-      "title": "2026 Apple year in review",
-      "description": "Benjamin and Chance look back on everything notable from 2026, including the launch of iPhone Duo, MacBook Neo, HomeView as well as the Apple CEO transition, hard-to-stomach price increases, Apple’s 50th anniversary and so much more.\nAnd in Happy Hour Plus, Benjamin and Chance score how well they di",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2023/12/santa-happy-hour.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/happy-hour-623/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-30T16:46:44.000Z"
-    },
-    {
-      "id": "87c16e283a23925d",
-      "title": "Geothermal promises to start reshaping the grid in 2027",
-      "description": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
-      "url": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-30T16:45:00.000Z"
-    },
-    {
-      "id": "ad5087360906c8de",
-      "title": "Free App Turns Your MacBook Into an Accordion",
-      "description": "A new Mac app called Lidcordion lets you play your MacBook like an accordion, with the lid doubling as the instrument's bellows.\r\n\r\n\r\nTo play, you hold the MacBook sideways and press the keys with one hand while opening and closing the lid with the other. Pressing a key alone produces no sound. The ",
-      "image": "https://images.macrumors.com/article-new/2026/12/lidcordion-macbook-pro-app.png",
-      "url": "https://www.macrumors.com/2026/12/30/app-turns-your-macbook-into-an-accordion/",
+      "id": "f6098e4a678be852",
+      "title": "What's on Your Apple Wish List for 2027?",
+      "description": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark the occasion with a redesign.\r\n\r\n\r\nRumors suggest the \"iPhone 20 Pro\" will have glass that curves down around all four ed",
+      "image": "https://images.macrumors.com/article-new/2026/12/What-Do-You-Want-to-See-From-Apple-in-2027-Feature.jpg",
+      "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T16:00:40.000Z"
+      "publishedAt": "2026-12-31T18:57:10.000Z"
     },
     {
-      "id": "393d76960b0fd1aa",
-      "title": "iOS 27 adds new Messages app setting I instantly started using",
-      "description": "iOS 27 brought several new features to the Messages app, including a setting that’s long been a popular request: the ability to customize or turn off the audio button. Here’s how to use it.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/messages-app-icon-ios-27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/30/ios-27-adds-new-messages-app-setting-i-instantly-started-using/",
+      "id": "5ed5c40bd1b3c96e",
+      "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
+      "description": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/hbo-max-paramount-plus-apps.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
       "source": "9to5Mac",
       "category": "Apple News",
-      "publishedAt": "2026-12-30T15:45:10.000Z"
+      "publishedAt": "2026-12-31T18:42:12.000Z"
+    },
+    {
+      "id": "965a86684628b476",
+      "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
+      "description": "Disney pulled its official Star Wars app for iPhone and iPad from the US App Store on New Year’s Eve.\nThe Android version is also gone from Google Play. Disney hasn’t publicly explained why it retired the app.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/star-wars-app.webp?w=1600",
+      "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T18:31:52.000Z"
+    },
+    {
+      "id": "933686938d685ee4",
+      "title": "Hands-On With Apple's Home Collection Accessories",
+      "description": "Alongside the HomeView, Apple introduced a new \"Apple Home Collection\" of accessories made in collaboration with LG and Schneider Electric. As of early December, many of the new devices are available for purchase, so MacRumors videographer Dan Barbera picked them up to see how they compare to compet",
+      "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T18:31:00.000Z"
+    },
+    {
+      "id": "fcbdbae2b274bdff",
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+      "id": "58260bce09f10a38",
+      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
+      "description": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
+      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T18:13:23.000Z"
+    },
+    {
+      "id": "f97695f916d1c8af",
+      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
+      "description": "You can write your New Year's messages now and have your iPhone send them at midnight. Here's how to do it.\r\n\r\n\r\nApple introduced Send Later with iOS 18. The feature requires iMessage, and recipients won't see that you scheduled your greeting in advance.\r\n\r\n\r\nOpen Messages and start a new conversati",
+      "image": "https://images.macrumors.com/article-new/2025/01/General-Apps-Messages-Redux.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T18:00:12.000Z"
+    },
+    {
+      "id": "ac898c9ffb0faf29",
+      "title": "Why You Should Update Your iPhone Software Before the New Year",
+      "description": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researchers.\r\n\r\n\r\nIn a new report today filed by Reuters, mobile security firm iVerify and browser security company Report URI sai",
+      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T17:16:37.000Z"
+    },
+    {
+      "id": "b0c57463f340fb33",
+      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
+      "description": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T17:10:35.000Z"
+    },
+    {
+      "id": "f2b482d7a484198f",
+      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
+      "description": "A new theme for the free Mac app RetroMac gives the original Mac OS X desktop the look of BeOS, a rival operating system Apple considered for the Mac 30 years ago.\r\n\r\n\r\nIn 1996, Apple was looking for a replacement for the classic Mac OS. It compared two alternatives from companies led by former Appl",
+      "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
+      "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:51:37.000Z"
+    },
+    {
+      "id": "90bfebd265eb42b8",
+      "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
+      "description": "The $100 discount on Apple's new (RED) AirPods Max 2 has returned today at Amazon and Best Buy. You can get this model for $449.00, down from $549.00, with early January delivery at Best Buy.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purc",
+      "image": "https://images.macrumors.com/article-new/2026/12/airpods-max-2-product-red.jpeg",
+      "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:34:58.000Z"
+    },
+    {
+      "id": "d0a1890b5a7e88f6",
+      "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
+      "description": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list, meaning it is generally no longer eligible for hardware service.\r\n\r\n\r\nApple considers products to be obsolete once more than seven years have passed since it stopped distributing them for ",
+      "image": "https://images.macrumors.com/article-new/2019/05/15-inch-macbook-pro-2019.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:29:59.000Z"
+    },
+    {
+      "id": "9e2f45fafc2f37d7",
+      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
+      "description": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
+      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T16:10:00.000Z"
+    },
+    {
+      "id": "c5d30661dce7737a",
+      "title": "Apple Card is moving to Chase soon, here’s what we know",
+      "description": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months. \nHere’s everything we know about what this transition means for Apple Card users, as year one",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-card-chase.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:08:00.000Z"
+    },
+    {
+      "id": "5eeb6ea425b0f47d",
+      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
+      "description": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:07:38.000Z"
+    },
+    {
+      "id": "0e1c576d75bceee9",
+      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
+      "description": "WhatsApp is testing a new feature for iOS that pulls together your recently received photos, videos, and links shared over the platform into a single hub, so you don't have to remember which chat they originally appeared in.\r\n\r\n\r\nCurrently rolling out to some TestFlight users of the iOS beta, the fe",
+      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T16:06:29.000Z"
+    },
+    {
+      "id": "547c8499b0ad9308",
+      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
+      "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
+      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2026-12-31T16:00:00.000Z"
+    },
+    {
+      "id": "0599bd4c2d805d73",
+      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
+      "description": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T15:25:28.000Z"
+    },
+    {
+      "id": "4dfd6e16848b3462",
+      "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
+      "description": "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac. The settlement's website says payments are going out on a rolling basis to eligible Class Members who successfully had their first one deposited, but ",
+      "image": "https://images.macrumors.com/article-new/2021/07/siri-glow.png",
+      "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T15:04:13.000Z"
+    },
+    {
+      "id": "3c67e403f3bec623",
+      "title": "iPhone users now getting new payout from $95 million Siri settlement",
+      "description": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those same users. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/02/siri-icon-expanded.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2026-12-31T14:25:16.000Z"
     }
   ],
-  "lastUpdated": "2026-12-31T13:33:54.229Z",
+  "lastUpdated": "2026-12-31T22:55:15.281Z",
   "sources": [
     "TechCrunch",
     "The Verge",
