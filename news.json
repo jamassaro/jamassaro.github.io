@@ -1,6 +1,75 @@
 {
   "articles": [
     {
+      "id": "b51e02a3606da535",
+      "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
+      "description": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images\t\n\nThe new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in additi",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-517727286.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1063572/public-domain-2027-dracula-frankenstein",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T14:00:00.000Z"
+    },
+    {
+      "id": "14dbfe65baba9e38",
+      "title": "Meet the new tech laws of 2027",
+      "description": "As of today, AI and social media users in many states are living under new rules meant to limit online mental health hazards, rising energy costs, undisclosed AI deepfakes, and more. The laws include bans on algorithmic social media feeds for kids, demands for transparency for frontier AI model comp",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK470_AI_LAW_CVIRGINIA_D.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/policy/1062472/state-tech-ai-laws-2027",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "id": "37fcdcc94013b0af",
+      "title": "What to expect at CES 2027",
+      "description": "The biggest tech show of the year gets rolling next week, bringing the main players in the industry to Las Vegas. We'll be on-site to catch the best product demos, the most unique new gadgets, and the most confounding flops. It's the best place you can be to preview the technology these companies (m",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/268918_CES_2027_art_SHaddad.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1063871/ces-2027-what-to-expect",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T13:00:00.000Z"
+    },
+    {
+      "id": "70011f6417ed779b",
+      "title": "CarPlay Ultra's Rollout Stalled Completely in 2026",
+      "description": "In May 2025, Apple launched CarPlay Ultra, the long-awaited next-generation version of CarPlay that it first previewed in 2022. Unfortunately, it is now 2027 and CarPlay Ultra is still limited to select Aston Martin vehicles with six-figure price tags. CarPlay Ultra not expanding to any new vehicles",
+      "image": "https://images.macrumors.com/article-new/2026/02/Aston-Martin-CarPlay-Ultra-Screen.jpg",
+      "url": "https://www.macrumors.com/2027/01/01/carplay-ultra-disappointing-milestone/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T12:00:09.000Z"
+    },
+    {
+      "id": "1eb591229dc4bc48",
+      "title": "Apple Just Broke a Tradition It Held for 19 Years",
+      "description": "With 2026 now over, Apple has officially broken a 19-year tradition of releasing a new generation of its standard flagship iPhone every calendar year.\r\n\r\n\r\nFrom the original model in 2007 through the iPhone 17 in 2025, Apple introduced a new mainline generation every year. While the lineup expanded ",
+      "image": "https://images.macrumors.com/article-new/2023/09/Apple-Logo-Spotlight.jpg",
+      "url": "https://www.macrumors.com/2027/01/01/apple-just-broke-a-tradition-of-19-years/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T08:01:11.000Z"
+    },
+    {
+      "id": "835ed12c0c4ea5c7",
+      "title": "How to Turn Your 2026 Photos Into a Movie on iPhone",
+      "description": "With Apple Intelligence enabled on your iPhone, you can turn your photos and videos from 2026 into a short movie by describing the moments you want to include.\r\n\r\nPhotos app, tap \"Collections,\" then \"Memories,\" and tap \"Create.\" Type a description such as \"Weekend trips with friends in 2026, set to ",
+      "image": "https://images.macrumors.com/article-new/2025/08/iOS-26-Glass-Photos-Feature.jpg",
+      "url": "https://www.macrumors.com/2026/12/31/how-to-turn-2026-photos-into-a-movie/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T01:00:17.000Z"
+    },
+    {
+      "id": "d27b8ca2d8858d94",
+      "title": "The government squeezes in one more startup stake before 2027",
+      "description": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+      "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T00:27:13.000Z"
+    },
+    {
       "id": "e4344e4c83efb1a8",
       "title": "Apple stock closes 2026 up 24%, continues longest positive streak since 2014",
       "description": "In a year marked by AI-related headwinds, component shortages, a CEO transition, and regulatory uncertainty, Apple closed 2026 as the best-performing company among its peers. Here are the details.\nmore…",
@@ -214,7 +283,7 @@
       "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2026-12-31T16:29:59.000Z"
+      "publishedAt": "2026-12-31T16:29:48.000Z"
     },
     {
       "id": "9e2f45fafc2f37d7",
@@ -224,78 +293,9 @@
       "source": "TechCrunch",
       "category": "Tech News",
       "publishedAt": "2026-12-31T16:10:00.000Z"
-    },
-    {
-      "id": "c5d30661dce7737a",
-      "title": "Apple Card is moving to Chase soon, here’s what we know",
-      "description": "In January, Apple officially announced that Chase is set to become the new issuer of Apple Card. At the time, Apple said the the transition from Goldman Sachs to Chase will occur in approximately 24 months. \nHere’s everything we know about what this transition means for Apple Card users, as year one",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/01/apple-card-chase.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/apple-card-is-moving-to-chase-heres-everything-we-know/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:08:00.000Z"
-    },
-    {
-      "id": "5eeb6ea425b0f47d",
-      "title": "iCloud+ has new perk in iOS 27 if you pay for more storage",
-      "description": "The tentpole feature of iCloud+ is cloud storage, but Apple keeps improving and expanding the service to include other perks too. And in iOS 27, iCloud+ has a new benefit for high-storage tiers: AI features for HomeKit cameras.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/08/icloud-ios-27-blue.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/icloud-has-new-perk-in-ios-27-if-you-pay-for-more-storage/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:07:38.000Z"
-    },
-    {
-      "id": "0e1c576d75bceee9",
-      "title": "WhatsApp to Make Lost Photos and Links Easier to Find",
-      "description": "WhatsApp is testing a new feature for iOS that pulls together your recently received photos, videos, and links shared over the platform into a single hub, so you don't have to remember which chat they originally appeared in.\r\n\r\n\r\nCurrently rolling out to some TestFlight users of the iOS beta, the fe",
-      "image": "https://images.macrumors.com/article-new/2026/05/Whatsapp-Feature.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/whatsapp-make-lost-photos-and-links-easier-to-find/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:06:29.000Z"
-    },
-    {
-      "id": "547c8499b0ad9308",
-      "title": "Nearly 190 new unicorns were minted in 2026 — here they are",
-      "description": "In 2026, AI ignited an investor frenzy, with more startups achieving unicorn status every month. Here's the full list of startups that were minted as unicorns this year.",
-      "url": "https://techcrunch.com/2026/12/31/nearly-190-new-unicorns-were-minted-in-2026-here-they-are/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T16:00:00.000Z"
-    },
-    {
-      "id": "0599bd4c2d805d73",
-      "title": "iPhone 20 Pro’s new leaks cover all-glass design, MagSafe change",
-      "description": "Next year’s iPhone 20 Pro is rumored to have an all-new design, and the latest leaks offer more details on two potential updates.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/05/iphone-19-pro-20-anniversary-max.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/iphone-20-pros-new-leaks-cover-all-glass-design-magsafe-change/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T15:25:28.000Z"
-    },
-    {
-      "id": "4dfd6e16848b3462",
-      "title": "Second Payouts Begin From Apple's $95 Million Siri Privacy Settlement",
-      "description": "Apple users who claimed a share of the $95 million Siri settlement involving spying accusations are now being sent a second payment, reports 9to5Mac. The settlement's website says payments are going out on a rolling basis to eligible Class Members who successfully had their first one deposited, but ",
-      "image": "https://images.macrumors.com/article-new/2021/07/siri-glow.png",
-      "url": "https://www.macrumors.com/2026/12/31/second-payouts-begin-apple-siri-privacy-settlement/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T15:04:13.000Z"
-    },
-    {
-      "id": "3c67e403f3bec623",
-      "title": "iPhone users now getting new payout from $95 million Siri settlement",
-      "description": "Earlier this year, eligible Apple users began receiving payouts from a $95 million Siri privacy settlement. Now today, a second round of smaller payments is rolling out to those same users. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/02/siri-icon-expanded.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/iphone-users-begin-receiving-new-payout-from-95-million-siri-settlement/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T14:25:16.000Z"
     }
   ],
-  "lastUpdated": "2026-12-31T22:55:15.281Z",
+  "lastUpdated": "2027-01-01T14:01:59.899Z",
   "sources": [
     "TechCrunch",
     "The Verge",
