@@ -1,6 +1,154 @@
 {
   "articles": [
     {
+      "id": "20818299fa2d80ae",
+      "title": "Three Apple Stores Temporarily Closing Later This Month",
+      "description": "Three of Apple's retail stores will be temporarily closed for renovations later this month: Apple King of Prussia (Philadelphia area) starting January 10, Apple Manchester Arndale (Manchester) starting January 17, and Apple Southdale (Minneapolis area) starting January 24. The stores will likely rem",
+      "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
+      "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T21:49:50.000Z"
+    },
+    {
+      "id": "51777a6b118c9520",
+      "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+      "description": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. \nPlaud is one of the most popular brands o",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T21:08:31.000Z"
+    },
+    {
+      "id": "7cf079b8c9605960",
+      "title": "20 Years Ago, Apple Teased the Biggest Product Launch in Its History",
+      "description": "Twenty years ago, Apple greeted visitors to its website with an 11-word message just eight days before Steve Jobs unveiled the original iPhone.\r\n\r\n\r\n\"The first 30 years were just the beginning. Welcome to 2007,\" read the message above a backlit Apple logo on January 1, 2007.\r\n\r\npointed out at the ti",
+      "image": "https://images.macrumors.com/article-new/2026/12/welcome-to-2007.png",
+      "url": "https://www.macrumors.com/2027/01/01/20-years-ago-apple-teased-iphone-launch/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T20:00:12.000Z"
+    },
+    {
+      "id": "9cb8e4672ac9d03e",
+      "title": "HomeKit Weekly: Aqara’s new smart lights bring Adaptive Lighting indoors and out",
+      "description": "Adaptive Lighting is one of my favorite features in Apple Home, and it’s still frustrating that so few third-party lights support it. Once you get used to it, a lamp stuck at one color temperature all day feels broken. Aqara’s new smart lighting lineup includes six new products with plenty of great ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Aqara-adaptive-lighting.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2027/01/01/homekit-weekly-aqaras-new-smart-lights-bring-adaptive-lighting-indoors-and-out/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T19:58:00.000Z"
+    },
+    {
+      "id": "639bf4c43973f4a3",
+      "title": "Google raises Pixel 11 prices by up to $350",
+      "description": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 to ",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/08/Google-Pixel-11-Pro-review-photos-5.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T18:03:32.000Z"
+    },
+    {
+      "id": "af5bae9139eeb63c",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "description": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T18:00:00.000Z"
+    },
+    {
+      "id": "6a31cfcd48399c5b",
+      "title": "My Apple Watch tips for New Year’s Day, from setup to closing your rings",
+      "description": "Apple Watch (from $199, reg. $249) can be a great motivator if getting more active is one of your New Year’s resolutions for 2027. Whether you’re setting up your first Apple Watch or giving one you already own another shot, here are some of my favorite tips for getting started and making it your own",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/apple-watch-modular-ultra-new-years-day-2027.webp.png?w=1600",
+      "url": "https://9to5mac.com/2027/01/01/apple-watch-tips-new-years-day-2027/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T17:38:59.000Z"
+    },
+    {
+      "id": "9a3e3afaa7fb13bb",
+      "title": "SPACs are back, and robot makers are lining up to use them",
+      "description": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+      "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+      "source": "TechCrunch",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T17:00:00.000Z"
+    },
+    {
+      "id": "0f7af0a6bc72eee1",
+      "title": "Apple's New Year Blowout: Record Low Mac Mini and Studio Prices Kick Off 2027 Sales",
+      "description": "It's 2027, and we're kicking off the New Year with all of the best Apple-related discounts you can find online this week. Many of these are matching (or beating) the low prices we saw over the holidays, including Apple Watch Series 12, MacBook Air, Mac mini, and more.\r\n\r\nNote: MacRumors is an affili",
+      "image": "https://images.macrumors.com/article-new/2025/12/best-apple-deals-hero-glitter-blue.jpeg",
+      "url": "https://www.macrumors.com/2027/01/01/apples-new-year-blowout/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T16:59:14.000Z"
+    },
+    {
+      "id": "d80d413ff7f4ab79",
+      "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+      "description": "Anthropic said it \"unintentionally\" sent Claude chat titles and location data to the third-party fraud prevention platform, Sift, for more than two years. In an update on Friday, Anthropic wrote that \"Sift doesn't need all this data, and we shouldn't have sent it,\" as reported earlier by Axios and B",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+      "source": "The Verge",
+      "category": "Tech News",
+      "publishedAt": "2027-01-01T16:56:47.000Z"
+    },
+    {
+      "id": "40d641859226d946",
+      "title": "Apple Wallet Driver's Licenses on iPhone Coming to These U.S. States in 2027",
+      "description": "iPhone driver's licenses in the Apple Wallet app are currently available in 16 U.S. states, and the feature should expand to more states in 2027.\r\n\r\n\r\nStarting this year, residents of Connecticut will be able to add their driver's license or state ID to the Apple Wallet app on the iPhone and Apple W",
+      "image": "https://images.macrumors.com/article-new/2024/04/apple-wallet-drivers-license-feature-iPhone-15-pro.jpg",
+      "url": "https://www.macrumors.com/2027/01/01/apple-wallet-ids-2027-states/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T16:15:18.000Z"
+    },
+    {
+      "id": "1a8a2e451d4e2a80",
+      "title": "Security Bite: Apple threat landscape review (December)",
+      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
+      "url": "https://9to5mac.com/2027/01/01/security-bite-apple-threat-landscape-review-december/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T15:35:55.000Z"
+    },
+    {
+      "id": "0645bba12270cc84",
+      "title": "Plaud discloses data breach, says recordings, transcriptions, and AI summaries were accessed",
+      "description": "AI note-taking company Plaud is alerting users about a cybersecurity incident that affected a subset of its customer workspaces. Here are the details.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/plaud.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2027/01/01/plaud-discloses-data-breach-says-recordings-transcriptions-and-ai-summaries-were-accessed/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T15:31:51.000Z"
+    },
+    {
+      "id": "715b72194b408f03",
+      "title": "These Will Be Apple's First New Products of 2027",
+      "description": "Happy New Year! Now that the calendar has turned to 2027, it is a fitting time to look at Apple's first new products expected this year.\r\n\r\n\r\nIn his Power On newsletter, Bloomberg's Mark Gurman said he expected Apple's first new products in 2027 to be an iPhone 18e, iPhone 18, updated entry-level iP",
+      "image": "https://images.macrumors.com/article-new/2026/12/Apple-Logo-Glow.jpg",
+      "url": "https://www.macrumors.com/2027/01/01/apple-first-2027-products/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T14:59:19.000Z"
+    },
+    {
+      "id": "a5ec096ff52f2123",
+      "title": "Here’s everything new Apple TV has coming in January",
+      "description": "Apple TV kicks off the new year with three big series premieres in January, including the highly anticipated sci-fi epic Neuromancer. Here’s everything new coming to Apple TV in January.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2025/12/apple-tv-logo-mountains.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T14:17:10.000Z"
+    },
+    {
       "id": "b51e02a3606da535",
       "title": "Bela Lugosi’s Dracula and Boris Karloff’s Frankenstein are now in the public domain",
       "description": "Bela Lugosi as the titular vampire in the 1931 film Dracula. | Image: Getty Images\t\n\nThe new year marks a new beginning - not only for you and me, but also for the trove of copyrighted works entering the public domain. This year, several notable films, books, songs, and artworks from 1931, in additi",
@@ -147,155 +295,9 @@
       "source": "TechCrunch",
       "category": "Tech News",
       "publishedAt": "2026-12-31T19:27:58.000Z"
-    },
-    {
-      "id": "2b965ec0798590bd",
-      "title": "Car Keys in Apple Wallet rolling out for two major new vehicle brands",
-      "description": "Car Keys in Apple Wallet keep expanding to more vehicles, and the latest rollouts include vehicles from two popular new brands: Chevrolet and GMC.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-wallet-27.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/car-keys-in-apple-wallet-rolling-out-for-two-major-new-vehicle-brands/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T19:26:08.000Z"
-    },
-    {
-      "id": "6295ed559a00b4fa",
-      "title": "What made California storms bad enough to postpone the Rose Parade",
-      "description": "Traffic moves along the 405 Freeway during a downpour of rain in Los Angeles, on December 30, 2026. | Photo: Getty Images\t\n\nCalifornia is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rai",
-      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2311456333.jpg?quality=90&#038;strip=all&#038;crop=0,0,100,100",
-      "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
-      "source": "The Verge",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T19:24:54.000Z"
-    },
-    {
-      "id": "f6098e4a678be852",
-      "title": "What's on Your Apple Wish List for 2027?",
-      "description": "From what we've heard so far, 2027 is going to be an interesting year for Apple. The iPhone will celebrate its 20th anniversary, and as with the 10th anniversary, Apple will mark the occasion with a redesign.\r\n\r\n\r\nRumors suggest the \"iPhone 20 Pro\" will have glass that curves down around all four ed",
-      "image": "https://images.macrumors.com/article-new/2026/12/What-Do-You-Want-to-See-From-Apple-in-2027-Feature.jpg",
-      "url": "https://www.macrumors.com/guide/2027-apple-wishlist/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T18:57:10.000Z"
-    },
-    {
-      "id": "5ed5c40bd1b3c96e",
-      "title": "HBO Max, Paramount+ subscribers can now access select shows from both streamers",
-      "description": "Skydance is the new owner of both HBO Max and Paramount+, with plans to eventually merge the services. As a first step, select shows from each streaming service are now available across both.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/03/hbo-max-paramount-plus-apps.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/hbo-max-paramount-subscribers-can-now-access-select-shows-from-both-streamers/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T18:42:12.000Z"
-    },
-    {
-      "id": "965a86684628b476",
-      "title": "Disney pulls its Star Wars app for iPhone and iPad after 11 years",
-      "description": "Disney pulled its official Star Wars app for iPhone and iPad from the US App Store on New Year’s Eve.\nThe Android version is also gone from Google Play. Disney hasn’t publicly explained why it retired the app.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/star-wars-app.webp?w=1600",
-      "url": "https://9to5mac.com/2026/12/31/disney-pulls-star-wars-app-iphone-ipad/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T18:31:52.000Z"
-    },
-    {
-      "id": "933686938d685ee4",
-      "title": "Hands-On With Apple's Home Collection Accessories",
-      "description": "Alongside the HomeView, Apple introduced a new \"Apple Home Collection\" of accessories made in collaboration with LG and Schneider Electric. As of early December, many of the new devices are available for purchase, so MacRumors videographer Dan Barbera picked them up to see how they compare to compet",
-      "url": "https://www.macrumors.com/2026/12/31/apple-home-collection-hands-on/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T18:31:00.000Z"
-    },
-    {
-      "id": "fcbdbae2b274bdff",
-      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
-      "description": "From Apple's repeatedly delayed Siri AI to OpenAI's messy \"super app\" launch, here's a look at the AI projects that shut down or missed expectations.",
-      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T18:30:00.000Z"
-    },
-    {
-      "id": "58260bce09f10a38",
-      "title": "Elizabeth Holmes heads into 2027 still fighting her conviction",
-      "description": "Elizabeth Holmes wants a do-over, but she'll have to wait until the new year to find out if she gets one.",
-      "url": "https://techcrunch.com/2026/12/31/elizabeth-holmes-heads-into-2027-still-fighting-her-conviction/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T18:13:23.000Z"
-    },
-    {
-      "id": "f97695f916d1c8af",
-      "title": "How to Schedule New Year's Messages for Midnight on Your iPhone",
-      "description": "You can write your New Year's messages now and have your iPhone send them at midnight. Here's how to do it.\r\n\r\n\r\nApple introduced Send Later with iOS 18. The feature requires iMessage, and recipients won't see that you scheduled your greeting in advance.\r\n\r\n\r\nOpen Messages and start a new conversati",
-      "image": "https://images.macrumors.com/article-new/2025/01/General-Apps-Messages-Redux.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/how-to-schedule-new-years-messages-for-midnight-on-your-iphone/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T18:00:12.000Z"
-    },
-    {
-      "id": "ac898c9ffb0faf29",
-      "title": "Why You Should Update Your iPhone Software Before the New Year",
-      "description": "iPhone hackers are rapidly developing software exploits that could give them access to users' online accounts without a download or even a tap on a website, according to researchers.\r\n\r\n\r\nIn a new report today filed by Reuters, mobile security firm iVerify and browser security company Report URI sai",
-      "image": "https://images.macrumors.com/article-new/2026/03/apple-lock-security-bug-vulnerability-fix-privacy.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/why-should-update-iphone-before-new-year/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T17:16:37.000Z"
-    },
-    {
-      "id": "b0c57463f340fb33",
-      "title": "iOS 27.4 features and later: Here’s what Apple has announced is coming",
-      "description": "Apple has already announced several new iOS 27 features that haven’t yet launched publicly, but will soon. Here’s what we know is coming in iOS 27.4 and later updates.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/iOS-27.4-hero-02.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/ios-27-4-features-and-later-heres-what-apple-has-announced-is-coming/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T17:10:35.000Z"
-    },
-    {
-      "id": "f2b482d7a484198f",
-      "title": "What macOS Would Look Like if Apple Had Bought Be Instead of NeXT",
-      "description": "A new theme for the free Mac app RetroMac gives the original Mac OS X desktop the look of BeOS, a rival operating system Apple considered for the Mac 30 years ago.\r\n\r\n\r\nIn 1996, Apple was looking for a replacement for the classic Mac OS. It compared two alternatives from companies led by former Appl",
-      "image": "https://images.macrumors.com/article-new/2026/12/retromac-mac-os-x-beos.png",
-      "url": "https://www.macrumors.com/2026/12/31/what-macos-would-look-like-if-apple-bought-be/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:51:37.000Z"
-    },
-    {
-      "id": "90bfebd265eb42b8",
-      "title": "Missed Out at Christmas? (RED) AirPods Max 2 $100 Discount is Back",
-      "description": "The $100 discount on Apple's new (RED) AirPods Max 2 has returned today at Amazon and Best Buy. You can get this model for $449.00, down from $549.00, with early January delivery at Best Buy.\r\n\r\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purc",
-      "image": "https://images.macrumors.com/article-new/2026/12/airpods-max-2-product-red.jpeg",
-      "url": "https://www.macrumors.com/2026/12/31/airpods-max-2-100-back/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:34:58.000Z"
-    },
-    {
-      "id": "d0a1890b5a7e88f6",
-      "title": "Apple Declares the Last 15-Inch MacBook Pro Obsolete",
-      "description": "Apple has added the 2019 15-inch MacBook Pro to the obsolete section of its vintage and obsolete products list, meaning it is generally no longer eligible for hardware service.\r\n\r\n\r\nApple considers products to be obsolete once more than seven years have passed since it stopped distributing them for ",
-      "image": "https://images.macrumors.com/article-new/2019/05/15-inch-macbook-pro-2019.jpg",
-      "url": "https://www.macrumors.com/2026/12/31/apple-declares-last-15-inch-macbook-pro-obsolete/",
-      "source": "MacRumors",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T16:29:48.000Z"
-    },
-    {
-      "id": "9e2f45fafc2f37d7",
-      "title": "The next wave of fusion power startups promises to do it cheaper and faster",
-      "description": "AI promises to enable a new wave of fusion startups to make rapid progress on their plans to make commercial power plants.",
-      "url": "https://techcrunch.com/2026/12/31/the-next-wave-of-fusion-power-startups-promise-to-do-it-cheaper-and-faster/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T16:10:00.000Z"
     }
   ],
-  "lastUpdated": "2027-01-01T14:01:59.899Z",
+  "lastUpdated": "2027-01-01T22:58:39.662Z",
   "sources": [
     "TechCrunch",
     "The Verge",
