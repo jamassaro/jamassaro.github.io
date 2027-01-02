@@ -1,14 +1,64 @@
 {
   "articles": [
     {
+      "id": "101be8651ad418ca",
+      "title": "Apple New Year deals: MacBook Air $300 off, Series 12 $100 off, Mac Studio all-time low, AirPods, more",
+      "description": "We are bringing in the New Year with a host of price drops on Apple gear, starting with the return of Amazon all-time lows on Apple Watch Series 12 at $100 off, as well as AirPods Pro 3 at $50 off and AirPods Max 2 at $100 off.\nBut another serious headliner here, and one that might not stick around ",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2027/01/Apple-New-Years-2027-deals.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2027/01/02/apple-new-year-deals-macbook-air-300-off-series-12-100-off-mac-studio-all-time-low-airpods-more/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-02T12:21:30.000Z"
+    },
+    {
+      "id": "0b7906ba8e5dbe05",
+      "title": "Gmail Is Losing Two Features This Month: Here's What to Do",
+      "description": "You can still read your Gmail and Yahoo Mail messages in one inbox on your iPhone when Google discontinues two features this month.\r\n\r\n\r\nGmail will stop fetching messages from other email providers using POP. Google is also dropping Gmailify, which lets Gmail sort messages and filter out spam for li",
+      "image": "https://images.macrumors.com/article-new/2026/12/gmail.png",
+      "url": "https://www.macrumors.com/2027/01/02/gmail-losing-two-features-this-month/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-02T12:00:04.000Z"
+    },
+    {
+      "id": "6cea9add6f284c93",
+      "title": "Your iPhone Can Show You Where You Went in 2026",
+      "description": "If you can't remember the name of a restaurant you visited on vacation in 2026, Apple Maps may have saved it even if you never asked for directions. Open Maps on your iPhone, tap Places, then tap Visited Places. Tap All Visits to browse your history, or narrow your search by city, category, or date.",
+      "image": "https://images.macrumors.com/article-new/2025/07/iOS-26-Maps-Glass.jpg",
+      "url": "https://www.macrumors.com/2027/01/02/iphone-can-show-you-where-you-went/",
+      "source": "MacRumors",
+      "category": "Apple News",
+      "publishedAt": "2027-01-02T06:00:11.000Z"
+    },
+    {
+      "id": "99104b591a8f6406",
+      "title": "iOS 27 basically turns your iPhone and AirPods into an Apple Watch at the gym",
+      "description": "GymKit has been one of Apple Watch’s smartest fitness features since it launched in 2017. Tap your watch to compatible gym equipment, and Apple Watch shares your heart rate while the machine sends back metrics like distance, incline, pace, and calories.\nWith iOS 27, Apple is expanding that idea beyo",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/06/iOS-27-GymKit-iPhone.webp?w=1600",
+      "url": "https://9to5mac.com/2027/01/01/ios-27-basically-turns-your-iphone-and-airpods-into-an-apple-watch-at-the-gym/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-02T04:32:46.000Z"
+    },
+    {
+      "id": "1d6f018c3b036b74",
+      "title": "Apple kicks off New Year sale in Japan with bigger gift cards and free AirTags",
+      "description": "Apple’s four-day New Year sale is live in Japan, where it’s already January 2. Select Macs come with an Apple Gift Card worth up to ¥48,000 (about $295). Four iPhone models qualify for both a gift card and a free limited-edition AirTag.\nmore…",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/apple-japan-new-year-daruma-airtag-2027.jpg?quality=82&#038;strip=all&#038;w=1600",
+      "url": "https://9to5mac.com/2027/01/01/apple-new-year-sale-japan-2027/",
+      "source": "9to5Mac",
+      "category": "Apple News",
+      "publishedAt": "2027-01-01T23:35:10.000Z"
+    },
+    {
       "id": "20818299fa2d80ae",
       "title": "Three Apple Stores Temporarily Closing Later This Month",
-      "description": "Three of Apple's retail stores will be temporarily closed for renovations later this month: Apple King of Prussia (Philadelphia area) starting January 10, Apple Manchester Arndale (Manchester) starting January 17, and Apple Southdale (Minneapolis area) starting January 24. The stores will likely rem",
+      "description": "Three of Apple's retail stores will be temporarily closed for renovations later this month: Apple King of Prussia (Philadelphia area) starting January 10, Apple Manchester Arndale (England) starting January 17, and Apple Southdale (Minneapolis area) starting January 24. The stores will likely remain",
       "image": "https://images.macrumors.com/article-new/2026/11/Wooden-Apple-Logo-Feature.jpg",
       "url": "https://www.macrumors.com/2027/01/01/three-apple-stores-temporarily-closing/",
       "source": "MacRumors",
       "category": "Apple News",
-      "publishedAt": "2027-01-01T21:49:50.000Z"
+      "publishedAt": "2027-01-01T21:49:40.000Z"
     },
     {
       "id": "51777a6b118c9520",
@@ -246,58 +296,9 @@
       "source": "9to5Mac",
       "category": "Apple News",
       "publishedAt": "2026-12-31T22:05:48.000Z"
-    },
-    {
-      "id": "0921b65afa1ffff6",
-      "title": "Every 15-inch MacBook Pro with a Touch Bar is now obsolete",
-      "description": "Apple today updated its list of vintage and obsolete products, moving the 2019 15-inch MacBook Pro to the latter category. Here’s what that means.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/Screenshot-2026-12-31-at-18.23.49.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/every-15-inch-macbook-pro-with-a-touch-bar-is-now-obsolete/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T21:25:30.000Z"
-    },
-    {
-      "id": "e9547a118b69702d",
-      "title": "SpaceX launches Grok 5 beta, here’s who can try it now",
-      "description": "SpaceX has launched the Grok 5 beta for Ultra subscribers and invited testers. The company says its new AI model delivers the first reply in Grok Bot about 60% faster.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/grok-5.png?w=1600",
-      "url": "https://9to5mac.com/2026/12/31/grok-5-beta-access/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T20:58:52.000Z"
-    },
-    {
-      "id": "ab9d37bb0a8fb943",
-      "title": "Apple pushes back as OpenAI seeks more time to turn over documents",
-      "description": "In a new court filing, Apple says OpenAI is refusing to conduct a court-mandated search for documents it had previously agreed to look for. Here are the details.\nmore…",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/10/apple-vs-openai-01.jpg?quality=82&#038;strip=all&#038;w=1600",
-      "url": "https://9to5mac.com/2026/12/31/apple-pushes-back-as-openai-seeks-more-time-to-turn-over-documents/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T20:27:31.000Z"
-    },
-    {
-      "id": "41f1a561739dcf61",
-      "title": "Security Bite Podcast: 2026 recap, the biggest stories in Apple security and privacy",
-      "description": "9to5Mac Security Bite is exclusively brought to you by Mosyle, the only Apple Unified Platform. Making Apple devices work-ready and enterprise-safe is all we do. Our unique integrated approach to management and security combines state-of-the-art Apple-specific security solutions for fully automated ",
-      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/07/sb-lg-27-dark.webp?w=1500",
-      "url": "https://9to5mac.com/2026/12/31/security-bite-podcast-2026-recap-the-biggest-stories-in-apple-security-and-privacy/",
-      "source": "9to5Mac",
-      "category": "Apple News",
-      "publishedAt": "2026-12-31T20:03:56.000Z"
-    },
-    {
-      "id": "b0074b3a7a331821",
-      "title": "AI is coming up with math that even experts find strange",
-      "description": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
-      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
-      "source": "TechCrunch",
-      "category": "Tech News",
-      "publishedAt": "2026-12-31T19:27:58.000Z"
     }
   ],
-  "lastUpdated": "2027-01-01T22:58:39.662Z",
+  "lastUpdated": "2027-01-02T12:44:19.370Z",
   "sources": [
     "TechCrunch",
     "The Verge",
